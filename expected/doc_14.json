@@ -1,0 +1,19 @@
+{
+  "invoice_number": "QR-3318",
+  "supplier_name": "Quillon & Rhys Architects",
+  "invoice_date": "2026-03-24",
+  "due_date": null,
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {"description": "Concept design phase 1", "quantity": 1, "unit_price": 900.0, "amount": 900.0},
+    {"description": "Technical drawings (sheets A1 to A3)", "quantity": 10, "unit_price": 65.0, "amount": 650.0},
+    {"description": "Site visit (half day)", "quantity": 1, "unit_price": 300.0, "amount": 300.0}
+  ],
+  "subtotal": 1850.0,
+  "tax": 0.0,
+  "total": 1850.0,
+  "payment_terms": "Balance due within 21 days of invoice date",
+  "calculated_total": 1850.0,
+  "conflict_detected": false
+}

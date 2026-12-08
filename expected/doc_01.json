@@ -6,12 +6,14 @@
   "po_number": "PO-77812",
   "currency": "USD",
   "line_items": [
-    {"description": "A4 copy paper (box of 5 reams)", "quantity": 10, "unit_price": 42.50, "amount": 425.00},
-    {"description": "Ballpoint pens, blue (box of 50)", "quantity": 4, "unit_price": 18.75, "amount": 75.00},
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 10, "unit_price": 42.5, "amount": 425.0},
+    {"description": "Ballpoint pens, blue (box of 50)", "quantity": 4, "unit_price": 18.75, "amount": 75.0},
     {"description": "Desk organiser, bamboo", "quantity": 3, "unit_price": 24.99, "amount": 74.97}
   ],
   "subtotal": 574.97,
-  "tax": 46.00,
+  "tax": 46.0,
   "total": 620.97,
-  "payment_terms": "Net 30"
+  "payment_terms": "Net 30",
+  "calculated_total": 620.97,
+  "conflict_detected": false
 }

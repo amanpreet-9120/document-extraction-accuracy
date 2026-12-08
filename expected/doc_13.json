@@ -1,0 +1,19 @@
+{
+  "invoice_number": "NM-6150",
+  "supplier_name": "Nordhaven Maritime Supplies GmbH",
+  "invoice_date": "2026-03-20",
+  "due_date": "2026-04-19",
+  "po_number": "NM/PO/2210",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Marine rope", "quantity": 4, "unit_price": 62.5, "amount": 250.0},
+    {"description": "Fenders", "quantity": 6, "unit_price": 24.0, "amount": 144.0},
+    {"description": "Early settlement discount (5%)", "quantity": null, "unit_price": null, "amount": -19.7}
+  ],
+  "subtotal": 374.3,
+  "tax": 71.12,
+  "total": 445.42,
+  "payment_terms": "Net 30",
+  "calculated_total": 445.42,
+  "conflict_detected": false
+}

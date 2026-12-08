@@ -18,15 +18,18 @@ EXPECTED = ROOT / "expected"
 RUNS = ROOT / "runs"
 
 STRING_FIELDS = ["invoice_number", "supplier_name", "po_number", "currency", "invoice_date", "due_date"]
-NUMBER_FIELDS = ["subtotal", "tax", "total"]
+NUMBER_FIELDS = ["subtotal", "tax", "total", "calculated_total"]
+BOOL_FIELDS = ["conflict_detected"]
 FIELDS = [
     "invoice_number", "supplier_name", "invoice_date", "due_date", "po_number", "currency",
     "line_items", "subtotal", "tax", "total", "payment_terms",
+    "calculated_total", "conflict_detected",
 ]
 SHORT = {
     "invoice_number": "inv#", "supplier_name": "supplier", "invoice_date": "date",
     "due_date": "due", "po_number": "po", "currency": "cur", "line_items": "lines",
     "subtotal": "subtot", "tax": "tax", "total": "total", "payment_terms": "terms",
+    "calculated_total": "calc", "conflict_detected": "confl",
 }
 
 
@@ -49,6 +52,8 @@ def values_equal(field, exp, got):
         return norm_str(str(exp)) == norm_str(str(got))
     if field in NUMBER_FIELDS:
         return cents(exp) == cents(got)
+    if field in BOOL_FIELDS:
+        return exp is got
     if field == "payment_terms":
         e, g = norm_terms(exp), norm_terms(got)
         return e in g or g in e
@@ -158,6 +163,34 @@ def main(argv):
     print(f"MISSES: {len(misses)}")
     for d, f in misses:
         print(f"  {d}  {f}")
+
+    # --- conflicts --------------------------------------------------------
+    print("\nCONFLICTS")
+    keys = {d: json.loads((EXPECTED / f"{Path(d).stem}.json").read_text()) for d in invoices}
+    real = [d for d in invoices if keys[d]["conflict_detected"] is True]
+    exts = {d: (results.get(d) or {}).get("extraction") or {} for d in invoices}
+    found = [d for d in real if exts[d].get("conflict_detected") is True]
+    false_alarms = [d for d in invoices if not keys[d]["conflict_detected"] and exts[d].get("conflict_detected") is True]
+    print(f"  found by the model: {len(found)}/{len(real)}  ({', '.join(found) or '-'})")
+    missed = [d for d in real if d not in found]
+    if missed:
+        print(f"  missed by the model: {', '.join(missed)}")
+    print(f"  model false alarms: {len(false_alarms)}  ({', '.join(false_alarms) or '-'})")
+    vals = {d: (results.get(d) or {}).get("validation") for d in invoices}
+    with_val = [d for d in invoices if vals[d]]
+    agree = [d for d in with_val if vals[d]["agree"]]
+    disagree = [d for d in with_val if not vals[d]["agree"]]
+    print(f"  code check and model agree: {len(agree)}/{len(with_val)}"
+          + (f"  (disagree: {', '.join(disagree)})" if disagree else ""))
+    code_extra = [d for d in with_val if vals[d]["code_conflict"] and not keys[d]["conflict_detected"]]
+    print(f"  code check flagged, not a conflict in the keys: {len(code_extra)}  ({', '.join(code_extra) or '-'})")
+    failed_val = [d for d in with_val if not vals[d]["passed"]]
+    print(f"  validation failed: {len(failed_val)}/{len(with_val)}")
+    for d in failed_val:
+        for f in vals[d]["failures"]:
+            print(f"    {d}  {f}")
+    if len(with_val) < len(invoices):
+        print(f"  (no validation block for: {', '.join(d for d in invoices if not vals[d])})")
 
     stray = [d for d, t in index.items() if t != "invoice" and (results.get(d) or {}).get("extraction")]
     if stray:

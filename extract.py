@@ -11,6 +11,8 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
+import validate
+
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
 RUNS = ROOT / "runs"
@@ -28,7 +30,15 @@ EXTRACT_PROMPT_STRICT = (
     "general knowledge. A value the document explicitly states as zero, for example "
     "'no VAT charged', is 0, not null."
 )
-EXTRACT_PROMPT = EXTRACT_PROMPT_STRICT
+# Strict rule (scored in runs/20261208-184649) plus the stated-total / conflict rule.
+EXTRACT_PROMPT_CONFLICT = (
+    EXTRACT_PROMPT_STRICT + " "
+    "Report the total exactly as stated on the document and never correct it. Also compute "
+    "calculated_total as the sum of the line amounts plus tax (null tax counts as 0), and set "
+    "conflict_detected to true if the stated total differs from calculated_total, or if any "
+    "line's amount differs from its quantity times unit price."
+)
+EXTRACT_PROMPT = EXTRACT_PROMPT_CONFLICT
 
 CLASSIFY_SCHEMA = {
     "type": "object",
@@ -70,10 +80,13 @@ INVOICE_SCHEMA = {
         "tax": NULLABLE_NUM,
         "total": NULLABLE_NUM,
         "payment_terms": NULLABLE_STR,
+        "calculated_total": NULLABLE_NUM,
+        "conflict_detected": {"type": "boolean"},
     },
     "required": [
         "invoice_number", "supplier_name", "invoice_date", "due_date", "po_number",
         "currency", "line_items", "subtotal", "tax", "total", "payment_terms",
+        "calculated_total", "conflict_detected",
     ],
     "additionalProperties": False,
 }
@@ -128,6 +141,7 @@ def process(path: Path, out_dir: Path) -> dict:
         "doc_type": classification["doc_type"],
         "reason": classification["reason"],
         "extraction": extraction,
+        "validation": validate.validate(extraction) if extraction else None,
         "cost_usd": round(cost, 6),
     }
     (out_dir / f"{path.name}.json").write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n")

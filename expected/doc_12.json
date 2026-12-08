@@ -1,0 +1,19 @@
+{
+  "invoice_number": "KV-0907",
+  "supplier_name": "Kestrel Valley Catering Co.",
+  "invoice_date": "2026-03-19",
+  "due_date": null,
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {"description": "Lunch buffet", "quantity": 12, "unit_price": 15.5, "amount": 168.0},
+    {"description": "Coffee service", "quantity": 1, "unit_price": 45.0, "amount": 45.0},
+    {"description": "Room setup fee", "quantity": 1, "unit_price": 30.0, "amount": 30.0}
+  ],
+  "subtotal": 243.0,
+  "tax": 0.0,
+  "total": 243.0,
+  "payment_terms": "Due within 10 days",
+  "calculated_total": 243.0,
+  "conflict_detected": true
+}

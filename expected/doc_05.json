@@ -6,13 +6,15 @@
   "po_number": "SHP-55120",
   "currency": "USD",
   "line_items": [
-    {"description": "Linehaul freight, Chicago IL to Denver CO", "quantity": 1, "unit_price": 1840.00, "amount": 1840.00},
-    {"description": "Fuel surcharge", "quantity": 1, "unit_price": 257.60, "amount": 257.60},
-    {"description": "Liftgate service (pickup and delivery)", "quantity": 2, "unit_price": 75.00, "amount": 150.00},
-    {"description": "Detention at consignee (hours)", "quantity": 3, "unit_price": 65.00, "amount": 195.00}
+    {"description": "Linehaul freight, Chicago IL to Denver CO", "quantity": 1, "unit_price": 1840.0, "amount": 1840.0},
+    {"description": "Fuel surcharge", "quantity": 1, "unit_price": 257.6, "amount": 257.6},
+    {"description": "Liftgate service (pickup and delivery)", "quantity": 2, "unit_price": 75.0, "amount": 150.0},
+    {"description": "Detention at consignee (hours)", "quantity": 3, "unit_price": 65.0, "amount": 195.0}
   ],
-  "subtotal": 2442.60,
+  "subtotal": 2442.6,
   "tax": null,
-  "total": 2442.60,
-  "payment_terms": "Pay within 45 days of delivery"
+  "total": 2442.6,
+  "payment_terms": "Pay within 45 days of delivery",
+  "calculated_total": 2442.6,
+  "conflict_detected": false
 }

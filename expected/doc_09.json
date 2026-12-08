@@ -6,11 +6,13 @@
   "po_number": "PO 3310-A",
   "currency": "USD",
   "line_items": [
-    {"description": "TaskLedger Pro annual license, per seat", "quantity": 12, "unit_price": 180.00, "amount": 2160.00},
-    {"description": "Remote onboarding and admin training session", "quantity": 1, "unit_price": 500.00, "amount": 500.00}
+    {"description": "TaskLedger Pro annual license, per seat", "quantity": 12, "unit_price": 180.0, "amount": 2160.0},
+    {"description": "Remote onboarding and admin training session", "quantity": 1, "unit_price": 500.0, "amount": 500.0}
   ],
-  "subtotal": 2660.00,
+  "subtotal": 2660.0,
   "tax": null,
-  "total": 2660.00,
-  "payment_terms": "Net 30"
+  "total": 2660.0,
+  "payment_terms": "Net 30",
+  "calculated_total": 2660.0,
+  "conflict_detected": false
 }

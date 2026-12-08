@@ -1,0 +1,20 @@
+Nordhaven Maritime Supplies GmbH
+Kaiweg 21 · 27999 Nordhaven · Deutschland
+USt-IdNr.: DE000000000
+
+RECHNUNG / INVOICE   NM-6150
+
+Datum / Date:              2026-03-20
+Bestellnummer / PO:        NM/PO/2210
+Zahlungsziel / Terms:      Net 30
+Fällig / Due:              2026-04-19
+Kunde / Customer:          Harbourside Sailing Club e.V.
+
+Pos  Beschreibung / Description            Menge   Preis (EUR)   Betrag (EUR)
+1    Marine rope                               4         62.50         250.00
+2    Fenders                                   6         24.00         144.00
+3    Early settlement discount (5%)                                    -19.70
+                                                          ----------------
+     Zwischensumme / Subtotal                                         374.30
+     MwSt. / VAT 19%                                                   71.12
+     Gesamtbetrag / Total                                             445.42

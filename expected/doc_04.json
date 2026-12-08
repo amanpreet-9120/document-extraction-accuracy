@@ -6,11 +6,13 @@
   "po_number": null,
   "currency": "GBP",
   "line_items": [
-    {"description": "Facilitation of one-day process mapping workshop (6 March 2026)", "quantity": 1, "unit_price": 1250.00, "amount": 1250.00},
-    {"description": "Travel expenses (return rail journey)", "quantity": null, "unit_price": null, "amount": 86.40}
+    {"description": "Facilitation of one-day process mapping workshop (6 March 2026)", "quantity": 1, "unit_price": 1250.0, "amount": 1250.0},
+    {"description": "Travel expenses (return rail journey)", "quantity": null, "unit_price": null, "amount": 86.4}
   ],
   "subtotal": null,
   "tax": 0,
-  "total": 1336.40,
-  "payment_terms": "Due on receipt"
+  "total": 1336.4,
+  "payment_terms": "Due on receipt",
+  "calculated_total": 1336.4,
+  "conflict_detected": false
 }

@@ -1,0 +1,19 @@
+{
+  "invoice_number": "MP-2291",
+  "supplier_name": "Marlowe Print & Packaging Ltd",
+  "invoice_date": "2026-03-17",
+  "due_date": "2026-03-31",
+  "po_number": "PO-MP-5520",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Corrugated mailer boxes", "quantity": 200, "unit_price": 1.8, "amount": 360.0},
+    {"description": "Branded tissue paper (500 sheets)", "quantity": 1, "unit_price": 95.0, "amount": 95.0},
+    {"description": "Packing tape rolls", "quantity": 30, "unit_price": 4.5, "amount": 135.0}
+  ],
+  "subtotal": 590.0,
+  "tax": 118.0,
+  "total": 780.0,
+  "payment_terms": "Net 14",
+  "calculated_total": 708.0,
+  "conflict_detected": true
+}

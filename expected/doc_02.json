@@ -6,11 +6,13 @@
   "po_number": "4500-2291",
   "currency": "EUR",
   "line_items": [
-    {"description": "Nitrile gloves, size M (box of 100)", "quantity": 20, "unit_price": 9.80, "amount": 196.00},
-    {"description": "Pipette tips 200 µl, racked (96/rack)", "quantity": 15, "unit_price": 12.40, "amount": 186.00}
+    {"description": "Nitrile gloves, size M (box of 100)", "quantity": 20, "unit_price": 9.8, "amount": 196.0},
+    {"description": "Pipette tips 200 µl, racked (96/rack)", "quantity": 15, "unit_price": 12.4, "amount": 186.0}
   ],
-  "subtotal": 382.00,
+  "subtotal": 382.0,
   "tax": 72.58,
   "total": 454.58,
-  "payment_terms": "2/10 net 30"
+  "payment_terms": "2/10 net 30",
+  "calculated_total": 454.58,
+  "conflict_detected": false
 }

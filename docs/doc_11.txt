@@ -1,0 +1,26 @@
+MARLOWE PRINT & PACKAGING LTD
+Unit 3, Canal Wharf Trading Estate, Ashby Fold, AF4 7ZZ
+VAT Reg: GB 000 0000 00
+
+INVOICE
+
+Invoice No:     MP-2291
+Invoice Date:   17 March 2026
+Your PO:        PO-MP-5520
+Terms:          Net 14
+Due Date:       31 March 2026
+
+Customer: Wrenfield Home Goods Ltd
+
++--------------------------------------+-------+------------+------------+
+| Description                          |  Qty  | Unit (GBP) | Amount     |
++--------------------------------------+-------+------------+------------+
+| Corrugated mailer boxes              |  200  |       1.80 |     360.00 |
+| Branded tissue paper (500 sheets)    |    1  |      95.00 |      95.00 |
+| Packing tape rolls                   |   30  |       4.50 |     135.00 |
++--------------------------------------+-------+------------+------------+
+                                         Subtotal              590.00
+                                         VAT 20%               118.00
+                                         Total due             780.00
+
+All amounts in GBP. Please quote the invoice number with your payment.
