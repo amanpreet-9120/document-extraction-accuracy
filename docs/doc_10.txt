@@ -1,0 +1,18 @@
+Van Dijk Bloemen B.V.
+Gracht 88, 9999 ZZ Amsterveen, Nederland
+BTW-nr: NL000000000B01
+
+FACTUUR / INVOICE
+
+Factuurnummer / Invoice number:  VDB-26-0331
+Factuurdatum / Invoice date:     25 March 2026
+Vervaldatum / Due date:          24 April 2026
+Inkoopordernr. / PO number:      VD-PO-0099
+Betalingstermijn / Terms:        Net 30
+
+Omschrijving / Description                 Aantal   Prijs      Bedrag
+Weekly reception flower arrangement, March    4    € 65,00   € 260,00
+
+Subtotaal / Subtotal                                         € 260,00
+BTW / VAT 21%                                                 € 54,60
+Totaal / Total (EUR)                                         € 314,60

@@ -1,0 +1,27 @@
+=======================================================================
+              CEDAR RIDGE HAULAGE INC.  -  BILL OF CHARGES
+=======================================================================
+Bill No:            CRH-88213
+Bill Date:          12 Mar 2026
+Shipper:            Fallowmere Furniture Works, Chicago IL
+Consignee:          Aspen Row Interiors, Denver CO
+Customer Ref / PO:  SHP-55120
+Pickup:             2026-03-08          Delivered: 2026-03-10
+Currency:           USD
+
+CHARGES
+  Linehaul freight, Chicago IL to Denver CO
+      1 load  x  1,840.00 .................................  1,840.00
+  Fuel surcharge
+      1       x    257.60 .................................    257.60
+  Liftgate service (pickup and delivery)
+      2       x     75.00 .................................    150.00
+  Detention at consignee (hours)
+      3       x     65.00 .................................    195.00
+                                                           ----------
+  TOTAL CHARGES BEFORE TAX                                   2,442.60
+  AMOUNT DUE                                             USD 2,442.60
+
+PAYMENT: Pay within 45 days of delivery.
+Remit to: Cedar Ridge Haulage Inc., PO Box 0000, Joliet IL 60999
+=======================================================================

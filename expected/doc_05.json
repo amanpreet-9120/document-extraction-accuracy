@@ -1,0 +1,18 @@
+{
+  "invoice_number": "CRH-88213",
+  "supplier_name": "Cedar Ridge Haulage Inc.",
+  "invoice_date": "2026-03-12",
+  "due_date": null,
+  "po_number": "SHP-55120",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Linehaul freight, Chicago IL to Denver CO", "quantity": 1, "unit_price": 1840.00, "amount": 1840.00},
+    {"description": "Fuel surcharge", "quantity": 1, "unit_price": 257.60, "amount": 257.60},
+    {"description": "Liftgate service (pickup and delivery)", "quantity": 2, "unit_price": 75.00, "amount": 150.00},
+    {"description": "Detention at consignee (hours)", "quantity": 3, "unit_price": 65.00, "amount": 195.00}
+  ],
+  "subtotal": 2442.60,
+  "tax": null,
+  "total": 2442.60,
+  "payment_terms": "Pay within 45 days of delivery"
+}

@@ -1,0 +1,15 @@
+{
+  "invoice_number": "VDB-26-0331",
+  "supplier_name": "Van Dijk Bloemen B.V.",
+  "invoice_date": "2026-03-25",
+  "due_date": "2026-04-24",
+  "po_number": "VD-PO-0099",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Weekly reception flower arrangement, March", "quantity": 4, "unit_price": 65.00, "amount": 260.00}
+  ],
+  "subtotal": 260.00,
+  "tax": 54.60,
+  "total": 314.60,
+  "payment_terms": "Net 30"
+}

@@ -1,0 +1,25 @@
+Thistledown Catering Ltd
+"Good food, well served"
+14 Bramble Court, Kelsworth, KW2 4ZZ
+VAT Reg No: GB 000 0000 00
+
+TAX INVOICE
+
+Invoice:   TDC-2026-114
+Issued:    2026-03-20
+Pay by:    2026-04-19
+Terms:     Net 30
+
+Customer:  Fenwick & Shaw Solicitors - Spring client breakfast, 18 March 2026
+
+  Item                                  Qty    Each (GBP)    Line (GBP)
+  ------------------------------------  ---    ----------    ----------
+  Buffet lunch, per guest                40         14.50        580.00
+  Tea and coffee service, per guest      40          3.25        130.00
+  Serving staff (hours)                   6         22.00        132.00
+
+  Net total                                                    842.00
+  VAT @ 20%                                                    168.40
+  Invoice total                                              1,010.40
+
+Please make cheques payable to Thistledown Catering Ltd.

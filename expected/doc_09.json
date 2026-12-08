@@ -1,0 +1,16 @@
+{
+  "invoice_number": "BG-20419",
+  "supplier_name": "Bluegate Software Services LLC",
+  "invoice_date": "2026-03-23",
+  "due_date": "2026-04-22",
+  "po_number": "PO 3310-A",
+  "currency": "USD",
+  "line_items": [
+    {"description": "TaskLedger Pro annual license, per seat", "quantity": 12, "unit_price": 180.00, "amount": 2160.00},
+    {"description": "Remote onboarding and admin training session", "quantity": 1, "unit_price": 500.00, "amount": 500.00}
+  ],
+  "subtotal": 2660.00,
+  "tax": null,
+  "total": 2660.00,
+  "payment_terms": "Net 30"
+}

@@ -1,0 +1,16 @@
+{
+  "invoice_number": "RE-2026-0318",
+  "supplier_name": "Kessler Laborbedarf GmbH",
+  "invoice_date": "2026-03-09",
+  "due_date": "2026-04-08",
+  "po_number": "4500-2291",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Nitrile gloves, size M (box of 100)", "quantity": 20, "unit_price": 9.80, "amount": 196.00},
+    {"description": "Pipette tips 200 µl, racked (96/rack)", "quantity": 15, "unit_price": 12.40, "amount": 186.00}
+  ],
+  "subtotal": 382.00,
+  "tax": 72.58,
+  "total": 454.58,
+  "payment_terms": "2/10 net 30"
+}

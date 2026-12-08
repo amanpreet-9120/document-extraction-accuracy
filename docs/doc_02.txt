@@ -1,0 +1,26 @@
+Kessler Laborbedarf GmbH
+Industriestrasse 14 | 70999 Neuhausen | Deutschland
+USt-IdNr.: DE000000000
+
+RECHNUNG / INVOICE
+
+Rechnungsnummer / Invoice no. ....... RE-2026-0318
+Rechnungsdatum / Invoice date ....... 2026-03-09
+Fällig am / Due date ................ 2026-04-08
+Ihre Bestellung / Your PO ........... 4500-2291
+
+Kunde / Customer: Halvorsen Biotech AS, Forskningsveien 3, Bergen
+
+Pos | Artikel / Item                          | Menge | Einzelpreis | Gesamt
+----+-----------------------------------------+-------+-------------+---------
+ 1  | Nitrile gloves, size M (box of 100)     |   20  |   EUR 9.80  | EUR 196.00
+ 2  | Pipette tips 200 µl, racked (96/rack)   |   15  |  EUR 12.40  | EUR 186.00
+
+Nettobetrag / Net amount:            EUR 382.00
+MwSt. / VAT 19 %:                     EUR 72.58
+Gesamtbetrag / Total due:            EUR 454.58
+
+Zahlungsbedingungen / Payment terms: 2/10 net 30
+(2 % discount if paid within 10 days; otherwise net amount due within 30 days)
+
+Bankverbindung: Musterbank Neuhausen, IBAN DE00 0000 0000 0000 0000 00

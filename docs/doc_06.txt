@@ -1,0 +1,23 @@
+ATELIER MOREAU SARL
+Studio de design graphique
+9 rue des Tisserands, 69999 Lyon, France
+TVA intracom.: FR00000000000
+
+FACTURE / INVOICE          No. F-2026-0212
+Date: 17 March 2026        Échéance / Due: 16 April 2026
+Bon de commande / PO: PO-FR-3381
+Client: Ostrander & Vale Ltd
+
+| # | Description                      | Qty | Unit price (EUR) | Amount (EUR) |
+|---|----------------------------------|-----|------------------|--------------|
+| 1 | Brand identity workshop          |  1  |         2,400.00 |     2,400.00 |
+| 2 | Logo design (3 concepts, final)  |  1  |         1,800.00 |     1,800.00 |
+| 3 | Business card design             |  1  |           350.00 |       350.00 |
+| 4 | Stationery templates             |  3  |           120.00 |       360.00 |
+| 5 | Print-ready file preparation (h) |  4  |            85.00 |       340.00 |
+
+                                   Total HT / Subtotal:   5,250.00 EUR
+                                   TVA / VAT 20%:         1,050.00 EUR
+                                   Total TTC / Total:     6,300.00 EUR
+
+Conditions de paiement / Payment terms: Net 30

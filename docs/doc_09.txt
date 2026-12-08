@@ -1,0 +1,21 @@
+BLUEGATE SOFTWARE SERVICES LLC
+400 Meridian Plaza, Floor 9, Lakeport, OH 43999
+
+Invoice #BG-20419
+
+  Date issued ..... March 23, 2026
+  Payment due ..... April 22, 2026
+  Terms ........... Net 30
+  Your PO ......... PO 3310-A
+
+  Billed to: Quillfeather Publishing Inc., Accounts Payable
+
+  1. TaskLedger Pro annual license, per seat
+     Qty 12  @ $180.00 each                               $2,160.00
+  2. Remote onboarding and admin training session
+     Qty 1   @ $500.00 each                                 $500.00
+
+  Subtotal                                                $2,660.00
+  Total due (USD)                                         $2,660.00
+
+  Questions? ar@bluegate-software.example

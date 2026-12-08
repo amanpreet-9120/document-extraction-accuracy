@@ -1,0 +1,17 @@
+{
+  "invoice_number": "INV-1001",
+  "supplier_name": "Pinecrest Office Supply Co.",
+  "invoice_date": "2026-03-04",
+  "due_date": "2026-04-03",
+  "po_number": "PO-77812",
+  "currency": "USD",
+  "line_items": [
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 10, "unit_price": 42.50, "amount": 425.00},
+    {"description": "Ballpoint pens, blue (box of 50)", "quantity": 4, "unit_price": 18.75, "amount": 75.00},
+    {"description": "Desk organiser, bamboo", "quantity": 3, "unit_price": 24.99, "amount": 74.97}
+  ],
+  "subtotal": 574.97,
+  "tax": 46.00,
+  "total": 620.97,
+  "payment_terms": "Net 30"
+}

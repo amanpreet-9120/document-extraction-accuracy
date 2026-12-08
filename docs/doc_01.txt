@@ -1,0 +1,30 @@
+PINECREST OFFICE SUPPLY CO.
+1180 Harbor View Road, Suite 4
+Port Alder, WA 98999
+billing@pinecrest-office.example
+
+                                INVOICE
+
+Invoice Number:   INV-1001
+Invoice Date:     4 March 2026
+Due Date:         3 April 2026
+PO Number:        PO-77812
+Terms:            Net 30
+
+Bill To:
+  Larkspur Design Studio
+  22 Mill Lane
+  Port Alder, WA 98998
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ A4 copy paper (box of 5 reams)       10         $42.50       $425.00
+ Ballpoint pens, blue (box of 50)      4         $18.75        $75.00
+ Desk organiser, bamboo                3         $24.99        $74.97
+-----------------------------------------------------------------------
+                                           Subtotal:          $574.97
+                                           Sales Tax (8%):     $46.00
+                                           TOTAL (USD):       $620.97
+
+Thank you for your business!

@@ -1,0 +1,19 @@
+{
+  "invoice_number": "F-2026-0212",
+  "supplier_name": "Atelier Moreau SARL",
+  "invoice_date": "2026-03-17",
+  "due_date": "2026-04-16",
+  "po_number": "PO-FR-3381",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Brand identity workshop", "quantity": 1, "unit_price": 2400.00, "amount": 2400.00},
+    {"description": "Logo design (3 concepts, final)", "quantity": 1, "unit_price": 1800.00, "amount": 1800.00},
+    {"description": "Business card design", "quantity": 1, "unit_price": 350.00, "amount": 350.00},
+    {"description": "Stationery templates", "quantity": 3, "unit_price": 120.00, "amount": 360.00},
+    {"description": "Print-ready file preparation (h)", "quantity": 4, "unit_price": 85.00, "amount": 340.00}
+  ],
+  "subtotal": 5250.00,
+  "tax": 1050.00,
+  "total": 6300.00,
+  "payment_terms": "Net 30"
+}
