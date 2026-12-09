@@ -1,0 +1,30 @@
+{
+  "governing_law": {
+    "value": "State of Delaware",
+    "section": "22"
+  },
+  "termination": {
+    "for_convenience": true,
+    "notice_days": 30,
+    "sections": [
+      "15"
+    ]
+  },
+  "liability_cap": {
+    "has_cap": false,
+    "amount": null,
+    "currency": null,
+    "basis": null,
+    "section": null
+  },
+  "auto_renewal": {
+    "auto_renews": false,
+    "renewal_term_months": null,
+    "opt_out_notice_days": null,
+    "section": "3"
+  },
+  "confidentiality": {
+    "term_years": null,
+    "section": "12"
+  }
+}

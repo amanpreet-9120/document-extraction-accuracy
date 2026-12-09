@@ -1,0 +1,28 @@
+{
+  "governing_law": {
+    "value": "Germany",
+    "section": "20"
+  },
+  "termination": {
+    "for_convenience": false,
+    "notice_days": null,
+    "sections": []
+  },
+  "liability_cap": {
+    "has_cap": true,
+    "amount": null,
+    "currency": null,
+    "basis": "twice the annual fees paid",
+    "section": "11"
+  },
+  "auto_renewal": {
+    "auto_renews": false,
+    "renewal_term_months": null,
+    "opt_out_notice_days": null,
+    "section": "3"
+  },
+  "confidentiality": {
+    "term_years": 8,
+    "section": "9"
+  }
+}

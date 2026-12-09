@@ -1,0 +1,79 @@
+FRAMEWORK AGREEMENT ON MAINTENANCE SERVICES
+
+dated 1 September 2026 (the "Effective Date")
+
+between
+
+Rheinwerk Anlagenbau GmbH, Industriestrasse 14, 40221 Duesseldorf, Germany
+- hereinafter the "Contractor" -
+
+and
+
+Velmont Packaging GmbH, Hafenweg 3, 20457 Hamburg, Germany
+- hereinafter the "Client" -
+
+§ 1 Subject Matter
+The Contractor maintains and repairs the packaging lines of the Client listed in Annex 1.
+
+§ 2 Scope of Services
+Services comprise inspections, remote diagnosis and repairs.
+
+§ 3 Term
+This Agreement has a fixed term of 24 months from the Effective Date. It ends automatically when that term expires, without any notice being required.
+
+§ 4 Response Times
+The Contractor attends on site within 8 working hours of a fault report.
+
+§ 5 Remuneration
+The Client pays the fees set out in Annex 2. The Contractor invoices quarterly in arrears.
+
+§ 6 Duties of the Client
+The Client grants the Contractor's technicians access to the lines.
+
+§ 7 Acceptance
+Repairs are deemed accepted unless a defect is reported promptly.
+
+§ 8 Warranty
+Repairs follow the manufacturer's specifications.
+
+§ 9 Confidentiality
+Each party shall treat the other party's business information as confidential. This obligation continues for eight (8) years after the end of this Agreement.
+
+§ 10 Data Protection
+Each party complies with the GDPR.
+
+§ 11 Liability
+The total liability of each party under this Agreement is limited to twice the annual fees paid by the Client in the contract year in which the damage occurs. This limitation does not apply to damage caused intentionally or by gross negligence.
+
+§ 12 Insurance
+The Contractor maintains business liability insurance.
+
+§ 13 Subcontractors
+The Contractor may use subcontractors only with the Client's prior written consent.
+
+§ 14 Force Majeure
+Neither party is responsible for delays outside its control.
+
+§ 15 Termination for Cause
+Either party may terminate this Agreement for cause without notice. Cause exists in particular if the other party materially breaches this Agreement and fails to remedy the breach within 14 days of a written warning. Ordinary termination is excluded during the fixed term.
+
+§ 16 Notices
+Notices must be given in text form to the addresses stated above.
+
+§ 17 Assignment
+Neither party may assign rights without consent.
+
+§ 18 Amendments
+Amendments to this Agreement must be made in writing.
+
+§ 19 Severability
+Invalid provisions do not affect the rest.
+
+§ 20 Governing Law and Place of Jurisdiction
+This Agreement is governed by the laws of Germany, excluding the UN Convention on Contracts for the International Sale of Goods. The place of jurisdiction is Duesseldorf.
+
+Duesseldorf, ________________          Hamburg, ________________
+
+______________________________          ______________________________
+Rheinwerk Anlagenbau GmbH               Velmont Packaging GmbH
+Dr. Katrin Vossberg, Managing Director  Jonas Elbrecht, Managing Director

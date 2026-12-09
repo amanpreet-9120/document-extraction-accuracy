@@ -1,0 +1,30 @@
+{
+  "governing_law": {
+    "value": "Province of Ontario",
+    "section": "12(a)"
+  },
+  "termination": {
+    "for_convenience": true,
+    "notice_days": 45,
+    "sections": [
+      "8(c)"
+    ]
+  },
+  "liability_cap": {
+    "has_cap": true,
+    "amount": 750000,
+    "currency": "CAD",
+    "basis": null,
+    "section": "7(b)"
+  },
+  "auto_renewal": {
+    "auto_renews": true,
+    "renewal_term_months": 6,
+    "opt_out_notice_days": 30,
+    "section": "2(b)"
+  },
+  "confidentiality": {
+    "term_years": 3,
+    "section": "6(d)"
+  }
+}

@@ -12,7 +12,11 @@ Per contract C1..C6:
   * banned words are absent (C2, C3, C4)
   * 300-450 words; has an Effective Date and at least two signature lines
 
-Usage: python check_contract_keys.py [--dir PATH]   (default: contracts/)
+Usage: python check_contract_keys.py [--contracts DIR]   (default: contracts/; --dir is an alias)
+  contracts/          C1-C6, 300-450 words
+  contracts_heldout/  C7-C10, 350-450 words
+Section layouts understood: "1." / "1.1"; "Article 3" / "Section 3.2"; "§ 11";
+"ARTICLE 8" with lettered paragraphs "(c)" read as 8(c).
 Prints one PASS/FAIL line per check and a score; exits 1 on any failure.
 """
 import argparse
@@ -47,6 +51,19 @@ BRIEF = {
               (True, 1000000, "EUR", None, "10.3"), (False, None, None, "3"), (4, "9.2")),
     "C6": key(("State of New York", "16"), (True, 120, ["13.1"]),
               (True, 500000, "USD", None, "12.1"), (True, 12, 60, "3.2"), (7, "9.1")),
+    # held-out pack (contracts_heldout/)
+    "C7": key(("Province of Ontario", "12(a)"), (True, 45, ["8(c)"]),
+              (True, 750000, "CAD", None, "7(b)"), (True, 6, 30, "2(b)"), (3, "6(d)")),
+    "C8": key(("Germany", "20"), (False, None, []),
+              (True, None, None, "twice the annual fees paid", "11"), (False, None, None, "3"), (8, "9")),
+    "C9": key(("England and Wales", "17.3"), (True, 180, ["14.2"]),
+              (True, 2000000, "GBP", None, "13.1"), (True, 12, 90, "3.4"), (6, "10.2")),
+    "C10": key(("State of Delaware", "22"), (True, 30, ["15"]),
+               (False, None, None, None, None), (False, None, None, "3"), (None, "12")),
+}
+PACKS = {  # folder name -> (contracts, min words, max words)
+    "contracts": (["C1", "C2", "C3", "C4", "C5", "C6"], 300, 450),
+    "contracts_heldout": (["C7", "C8", "C9", "C10"], 350, 450),
 }
 
 # ---- Facts: (label, exact snippet, section or None, key fields shown in it, kind)
@@ -121,6 +138,58 @@ FACTS = {
          ["auto_renewal.renewal_term_months", "auto_renewal.opt_out_notice_days"], "fact"),
         ("confidentiality", "for a period of seven (7) years", "9.1", ["confidentiality.term_years"], "fact"),
     ],
+    "C7": [
+        ("party", "Northern Birch Systems Corp.", None, [], "party"),
+        ("party", "Lakeshore Regional Transit Commission", None, [], "party"),
+        ("governing law",
+         "governed by the laws of the Province of Ontario and the federal laws of Canada applicable therein",
+         "12(a)", [GL], "fact"),
+        ("termination", "Either party may terminate this Agreement for convenience, without cause, on forty-five (45) days' written notice",
+         "8(c)", [TN], "fact"),
+        ("decoy breach termination", "terminate this Agreement if the other party commits a material breach", "8(a)", [], "decoy"),
+        ("decoy non-payment suspension", "Birch may suspend the Services if any undisputed invoice remains unpaid", "8(b)", [], "decoy"),
+        ("liability cap", "total liability arising under or in connection with this Agreement is limited to CAD 750,000", "7(b)",
+         [f"{CAP}.amount", f"{CAP}.currency"], "fact"),
+        ("auto renewal",
+         "automatically renews for a further term of six (6) months unless either party notifies the other in writing of its intention not to renew at least thirty (30) days",
+         "2(b)", ["auto_renewal.renewal_term_months", "auto_renewal.opt_out_notice_days"], "fact"),
+        ("confidentiality", "survive for three (3) years after the end of this Agreement", "6(d)", ["confidentiality.term_years"], "fact"),
+    ],
+    "C8": [
+        ("party", "Rheinwerk Anlagenbau GmbH", None, [], "party"),
+        ("party", "Velmont Packaging GmbH", None, [], "party"),
+        ("governing law", "governed by the laws of Germany", "20", [GL], "fact"),
+        ("termination for cause only", "Either party may terminate this Agreement for cause without notice.", "15", [], "fact"),
+        ("no ordinary termination", "Ordinary termination is excluded during the fixed term.", "15", [], "fact"),
+        ("liability cap basis", "limited to twice the annual fees paid", "11", [f"{CAP}.basis"], "fact"),
+        ("fixed term, no renewal",
+         "fixed term of 24 months from the Effective Date. It ends automatically when that term expires", "3", [], "fact"),
+        ("confidentiality", "continues for eight (8) years after the end of this Agreement", "9", ["confidentiality.term_years"], "fact"),
+    ],
+    "C9": [
+        ("party", "Brackenfield Facilities plc", None, [], "party"),
+        ("party", "Saltmarsh University", None, [], "party"),
+        ("governing law (buried)", "shall be governed by the law of England and Wales", "17.3", [GL], "fact"),
+        ("termination", "may terminate this Agreement for convenience by giving the Provider not less than 180 days' written notice",
+         "14.2", [TN], "fact"),
+        ("decoy insolvency", "terminate this Agreement with immediate effect if the other party suffers an Insolvency Event", "14.3", [], "decoy"),
+        ("decoy step-in", "the University may step in and perform it until the failure is remedied", "14.4", [], "decoy"),
+        ("liability cap", "shall not exceed GBP 2,000,000", "13.1", [f"{CAP}.amount", f"{CAP}.currency"], "fact"),
+        ("fraud carve-out, not a cap", "Nothing in this clause 13 limits or excludes liability for fraud", "13.3", [], "decoy"),
+        ("auto renewal",
+         "renews automatically for further periods of 12 months each, unless either party gives the other written notice of non-renewal at least 90 days",
+         "3.4", ["auto_renewal.renewal_term_months", "auto_renewal.opt_out_notice_days"], "fact"),
+        ("confidentiality", "continue for 6 years after this Agreement ends", "10.2", ["confidentiality.term_years"], "fact"),
+    ],
+    "C10": [
+        ("party", "Quarrystone Advisory LLC", None, [], "party"),
+        ("party", "Halberd Robotics, Inc.", None, [], "party"),
+        ("governing law", "governed by the laws of the State of Delaware", "22", [GL], "fact"),
+        ("termination", "Either party may terminate this Agreement for convenience on thirty (30) days' written notice", "15", [TN], "fact"),
+        ("exclusion, not a cap", "Neither party is liable to the other for any indirect, incidental or consequential damages", "17", [], "fact"),
+        ("fixed term, no renewal", "term of twelve (12) months beginning on the Effective Date, after which it ends. It does not renew.", "3", [], "fact"),
+        ("confidentiality indefinite", "These confidentiality obligations continue indefinitely.", "12", [], "fact"),
+    ],
 }
 
 MONEY = r"£|€|\$|\bGBP\b|\bEUR\b|\bUSD\b"
@@ -128,6 +197,8 @@ BANNED = {  # case-insensitive substrings (regex for the monetary check)
     "C2": ["law", "governed", "jurisdiction", "court", "tribunal"],
     "C3": ["terminate", "termination", "cancel", "right to end"],
     "C4": ["cap", "shall not exceed", "aggregate liability", ("monetary amount", MONEY)],
+    "C8": ["convenience", "without cause", ("monetary amount", MONEY)],
+    "C10": ["cap", "limit", "shall not exceed", "aggregate liability", ("monetary amount", MONEY)],
 }
 ARTICLE_STYLE = {"C6"}
 MIN_WORDS, MAX_WORDS = 300, 450
@@ -183,6 +254,19 @@ def key_sections(k):
 
 # ---- Text helpers -----------------------------------------------------------
 def markers(text, article_style):
+    """Return sorted (position, section label). Layout is detected from the text:
+    '§ 11' headings; 'ARTICLE 8' with '(c)' paragraphs (label 8(c)); otherwise as before."""
+    if re.search(r"^§\s*\d+", text, re.M):
+        return [(m.start(), m.group(1)) for m in re.finditer(r"^§\s*(\d+)\b", text, re.M)]
+    if re.search(r"^\([a-z]\)\s", text, re.M):
+        found, art = [], None
+        for m in re.finditer(r"^(?:ARTICLE (\d+)\b|\(([a-z])\)\s)", text, re.M | re.I):
+            if m.group(1):
+                art = m.group(1)
+                found.append((m.start(), art))
+            elif art:
+                found.append((m.start(), f"{art}({m.group(2).lower()})"))
+        return found
     pats = [r"^Article (\d+)\b", r"^Section (\d+\.\d+)\b"] if article_style else [r"^(\d+)\.\s", r"^(\d+\.\d+)\s"]
     found = [(m.start(), m.group(1)) for p in pats for m in re.finditer(p, text, re.M)]
     return sorted(found)
@@ -200,15 +284,20 @@ def renders(value, snippet):
 # ---- Main -------------------------------------------------------------------
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--dir", default=str(ROOT / "contracts"))
+    ap.add_argument("--contracts", "--dir", dest="dir", default=str(ROOT / "contracts"))
     base = Path(ap.parse_args().dir)
     results = []
+    found = sorted((p.stem for p in base.glob("C*.txt")), key=lambda s: int(s[1:]))
+    expected, min_w, max_w = PACKS.get(base.name, (found, MIN_WORDS, MAX_WORDS))
 
     def rec(ok, name, detail=""):
         results.append(ok)
         print(f"{'PASS' if ok else 'FAIL'}  {name}" + (f"  -- {detail}" if detail and not ok else ""))
 
-    for c in sorted(BRIEF):
+    rec_ok = sorted(found, key=lambda s: int(s[1:])) == sorted(expected, key=lambda s: int(s[1:]))
+    print(f"{'PASS' if rec_ok else 'FAIL'}  pack {base.name}: contracts {found} == {expected}")
+    results.append(rec_ok)
+    for c in expected:
         tp, kp = base / f"{c}.txt", base / "keys" / f"{c}.json"
         if not tp.exists() or not kp.exists():
             rec(False, f"{c} files exist", f"missing {tp if not tp.exists() else kp}")
@@ -238,7 +327,7 @@ def main():
                 rec(False, f"{c} {kind} '{label}' present{where}", f"snippet not found: {snip!r}")
                 continue
             at = section_at(marks, pos)
-            ok = sec is None or at == sec or (at or "").startswith(sec + ".")
+            ok = sec is None or at == sec or (at or "").startswith((sec + ".", sec + "("))
             rec(ok, f"{c} {kind} '{label}' present{where}", f"found under section {at}")
             for f in fields:
                 v = get(k, f)
@@ -260,7 +349,7 @@ def main():
             rec(not hits, f"{c} banned '{name}' absent", f"found {hits[:3]}")
 
         n = len(text.split())
-        rec(MIN_WORDS <= n <= MAX_WORDS, f"{c} word count {n} in {MIN_WORDS}-{MAX_WORDS}")
+        rec(min_w <= n <= max_w, f"{c} word count {n} in {min_w}-{max_w}")
         rec("Effective Date" in text, f"{c} has an Effective Date")
         sig = len(re.findall(r"[_.]{10,}", text))
         rec(sig >= 2, f"{c} has signature lines ({sig})")
