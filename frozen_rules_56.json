@@ -1,0 +1,57 @@
+{
+  "frozen_from": "heldout.py proposal text (Rule 5 / Rule 6), runs/heldout-20261209-164511.txt",
+  "note": "Frozen before the noisy_c batch (batch3/) was generated or extracted. Not to be changed after seeing it. frozen_rules.json is unchanged and still defines rules 1-4 and the frozen best.",
+  "applies_to": "invoice_number only; rules 5 and 6 never route any other field",
+  "rules": {
+    "5": {
+      "name": "repeated_identifier",
+      "parse": "In the document text, find the first line containing 'Payment reference:' (case-sensitive). The reference is the rest of that line after the colon, with leading and trailing whitespace removed.",
+      "normalise": "uppercase, then remove every whitespace character (spaces, tabs). Applied to both the extracted invoice_number and the reference.",
+      "route": "If the extracted invoice_number and the reference are both present (non-empty after normalising) and their normalised forms differ, route invoice_number.",
+      "reference_absent": "If the document has no 'Payment reference:' line, or the reference is empty, rule 5 does not route (no route). An empty extracted invoice_number also gives no route under rule 5."
+    },
+    "6": {
+      "name": "identifier_format",
+      "shape": "Strip outer whitespace and uppercase the number. Split it into maximal runs of letters [A-Z], digits [0-9] and other characters. The shape is the tuple of runs where: a letter run at the very start is kept literally (the prefix letters, e.g. 'BI'); any later letter run becomes 'L<n>'; every digit run becomes 'D<n>' (n = digit count); every run of other characters (separators) is kept literally. Examples: 'BI-1234' -> ('BI','-','D4'); '12A345' -> ('D2','L1','D3'); 'BI-12345' -> ('BI','-','D5').",
+      "history": "For each supplier, the expected shapes are the set of shapes of the TRUE invoice numbers (the answer keys' invoice_number) of that supplier's documents in batch/expected/ and batch2/expected/ only. A supplier is identified by the key's supplier_name.",
+      "supplier_lookup": "The document's supplier is the EXTRACTED supplier_name, normalised by casefolding and removing every non-alphanumeric character; it is matched against the history's supplier names normalised the same way.",
+      "route": "If the supplier has history and the shape of the extracted invoice_number is not in that supplier's set, route invoice_number. An empty extracted number has the empty shape, which is never in a set, so it routes when the supplier has history.",
+      "no_history": "If the extracted supplier name matches no supplier in the history (including a misread name), rule 6 does not route (no route)."
+    }
+  },
+  "history_known_before_freezing": {
+    "source": "batch/expected and batch2/expected (seen before this freeze; not the new batch)",
+    "us_suppliers_with_history": "20 of 20",
+    "known_false_positive_source": "Hearthstone Janitorial Co. (history only ('D2','L1','D3')) and Kettle Creek Coffee Service (history only mixed codes) have no 'XX-NNNN' shape, so rule 6 would route every normal US-layout invoice from them. The noisy_c generator therefore draws from the other 18 US suppliers; this is a design choice of the batch, not a change to the rule."
+  },
+  "evaluation": {
+    "batch": "batch3/ (segment noisy_c, 30 documents), one extraction run with extract_batch.py unchanged",
+    "error": "extracted invoice_number != answer key invoice_number (exact string comparison, as score_batch's outcome for invoice_number). No adjudication.",
+    "base": "frozen best from frozen_rules.json: confidence below 70 on any field routes that field, plus rule 3 on invoice_number",
+    "combinations": [
+      {"name": "rule 5 alone", "threshold": null, "rules": [5]},
+      {"name": "rule 6 alone", "threshold": null, "rules": [6]},
+      {"name": "frozen best (conf<70 + r3)", "threshold": 70, "rules": [3]},
+      {"name": "frozen best + rule 5", "threshold": 70, "rules": [3, 5]},
+      {"name": "frozen best + rule 6", "threshold": 70, "rules": [3, 6]},
+      {"name": "frozen best + rules 5 and 6", "threshold": 70, "rules": [3, 5, 6]}
+    ],
+    "report_per_combination": [
+      "caught errors: invoice_number errors whose field is routed",
+      "escaped errors: invoice_number errors whose field is not routed (each listed with extracted vs expected)",
+      "invoice_number fields routed",
+      "false positives: routed invoice_number fields whose extracted value was correct (each listed)",
+      "fields routed for review overall: all 13 scored fields of all 30 documents (rules 5 and 6 add only invoice_number)"
+    ],
+    "breakdowns": {
+      "by damage type": ["drop", "double", "swap", "substitute", "trap_rule5", "trap_rule6", "control"],
+      "by copy design": ["second copy correct", "identical damage", "trap (rule 5)", "trap (rule 6)", "clean control"]
+    },
+    "design_source": "batch3/design.json written by the generator; verified against texts and keys by check_batch_keys.py"
+  },
+  "expected_before_running": {
+    "rule 5": "catches a damaged extraction only when the Payment reference holds the correct number (second copy correct); every rule-5 trap is a false positive if the model extracts the invoice number correctly.",
+    "rule 6": "catches drop and double (digit count changes) whatever the second copy says; cannot see swap or substitute (same shape); every rule-6 trap is a false positive.",
+    "what_cannot_be_caught": "A swap or substitute printed identically in both copies is invisible to rules 5 and 6 (same string, same shape); only the model's own low confidence or an outside source (PO match, supplier statement, ERP lookup) could catch it. Reported, not fixed."
+  }
+}
