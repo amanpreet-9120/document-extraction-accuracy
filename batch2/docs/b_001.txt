@@ -1,0 +1,33 @@
+JUNIPER BOLT SOLUTIONS LLC
+1932 Harbor View Road
+Red Mesa, AZ 85949
+billing@juniperbolt.example
+
+                                INVOICE
+
+Invoice Number:   JB-6524
+Invoice Date:     10/15/2026
+Due Date:         11/14/2026
+PO Number:        PO-66444
+Terms:            Net 30
+
+Bill To:
+  Summit Hollow Credit Union
+  2146 Foundry Avenue
+  Fairhaven Ridge, NC 28936
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ 27-inch monitor                      2        $220.08       $440.16
+ Software licence, annual seat       11        $163.45     $1,797.95
+ Laptop docking station               2        $263.17       $526.34
+ On-site support (hours)              1        $102.59       $102.59
+ Cat6 patch cable, 3 ft (10)          6         $20.44       $122.64
+ Wireless keyboard and mouse          3         $77.35       $232.05
+-----------------------------------------------------------------------
+                                           Subtotal:          $3,221.73
+                                           Sales Tax (6%):      $193.30
+                                           TOTAL (USD):       $3,451.03
+
+Thank you for your business!

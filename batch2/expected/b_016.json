@@ -1,0 +1,22 @@
+{
+  "invoice_number": "MKJ-N9F4S",
+  "supplier_name": "Saltmarsh Lab Glass Co.",
+  "invoice_date": "2026-05-31",
+  "due_date": "2026-06-15",
+  "po_number": "PO-64688",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Microcentrifuge tubes (500)", "quantity": 4, "unit_price": 25.67, "amount": 102.68},
+    {"description": "pH buffer solution, 500 mL", "quantity": 3, "unit_price": 24.02, "amount": 72.06},
+    {"description": null, "quantity": 15, "unit_price": 16.71, "amount": 250.65},
+    {"description": "Borosilicate beaker 500 mL", "quantity": 16, "unit_price": 10.04, "amount": 160.64},
+    {"description": "Pipette tips 200uL (rack of 96)", "quantity": 11, "unit_price": 10.85, "amount": 119.35},
+    {"description": "Lab coat, white, size L", "quantity": 5, "unit_price": 32.57, "amount": 162.85}
+  ],
+  "subtotal": 868.23,
+  "tax": 62.95,
+  "total": 931.18,
+  "payment_terms": "Net 15",
+  "calculated_total": 931.18,
+  "conflict_detected": false
+}

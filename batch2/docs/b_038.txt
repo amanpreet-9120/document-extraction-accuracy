@@ -1,0 +1,14 @@
+Goldenrod Bakery & Events
+goldenrod-events.example
+
+Invoice 55C462
+Date: Jul 14, 2026
+Your ref: PO 2678
+
+To: Tidewater Community Clinic
+
+  Delivery and setup                    1 x     $65.46        $65.46
+
+  Subtotal                                                     $65.46
+  Sales tax (exempt, resale cert. on file)                      $0.00
+  TOTAL                                                        $65.46

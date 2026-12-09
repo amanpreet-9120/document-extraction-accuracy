@@ -1,0 +1,20 @@
+{
+  "invoice_number": "DC-3186",
+  "supplier_name": "Driftwood Catering Co.",
+  "invoice_date": "2026-10-01",
+  "due_date": "2026-10-31",
+  "po_number": "PO-89921",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Bottled water (case of 24)", "quantity": 5, "unit_price": 14.9, "amount": 74.5},
+    {"description": "Event staff (hours)", "quantity": 9, "unit_price": 31.48, "amount": 283.32},
+    {"description": "Delivery and setup", "quantity": 1, "unit_price": 72.45, "amount": 72.45},
+    {"description": "Lunch buffet, per person", "quantity": 22, "unit_price": 19.63, "amount": 431.86}
+  ],
+  "subtotal": 862.13,
+  "tax": 60.35,
+  "total": 922.48,
+  "payment_terms": "Net 30",
+  "calculated_total": 922.48,
+  "conflict_detected": false
+}

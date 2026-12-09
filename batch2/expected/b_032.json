@@ -1,0 +1,17 @@
+{
+  "invoice_number": "24P769",
+  "supplier_name": "Ashcombe Facilities Ltd",
+  "invoice_date": "2026-02-09",
+  "due_date": null,
+  "po_number": null,
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Window cleaning, external", "quantity": 3, "unit_price": 79.26, "amount": 237.78}
+  ],
+  "subtotal": 237.78,
+  "tax": 0.0,
+  "total": 237.78,
+  "payment_terms": "Payable within 14 days",
+  "calculated_total": 237.78,
+  "conflict_detected": false
+}

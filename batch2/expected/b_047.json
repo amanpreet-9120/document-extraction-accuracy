@@ -1,0 +1,22 @@
+{
+  "invoice_number": "GB-1614",
+  "supplier_name": "Goldenrod Bakery & Events",
+  "invoice_date": "2026-01-31",
+  "due_date": "2026-02-15",
+  "po_number": "PO-26541",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Fruit tray, large", "quantity": 4, "unit_price": 63.78, "amount": 255.12},
+    {"description": "Pastry platter (serves 12)", "quantity": 3, "unit_price": 50.06, "amount": 150.18},
+    {"description": "Delivery and setup", "quantity": 1, "unit_price": 64.98, "amount": 64.98},
+    {"description": "Bottled water (case of 24)", "quantity": 1, "unit_price": 12.22, "amount": 12.22},
+    {"description": "Coffee service, half day", "quantity": 3, "unit_price": 64.7, "amount": 194.1},
+    {"description": "Lunch buffet, per person", "quantity": 36, "unit_price": 17.16, "amount": 617.76}
+  ],
+  "subtotal": 1294.36,
+  "tax": 106.78,
+  "total": 1401.14,
+  "payment_terms": "Net 15",
+  "calculated_total": 1401.14,
+  "conflict_detected": false
+}

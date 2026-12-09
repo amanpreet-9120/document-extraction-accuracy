@@ -1,0 +1,20 @@
+{
+  "invoice_number": "47N155",
+  "supplier_name": "Hearthstone Janitorial Co.",
+  "invoice_date": "2026-09-22",
+  "due_date": null,
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {"description": "Service call-out fee", "quantity": 1, "unit_price": 129.47, "amount": 129.47},
+    {"description": "Hand soap refill, 1 gal", "quantity": 9, "unit_price": 22.36, "amount": 201.24},
+    {"description": "Floor cleaning, per visit", "quantity": 4, "unit_price": 169.08, "amount": 676.32},
+    {"description": "LED panel light, 2x4 ft", "quantity": 21, "unit_price": 81.86, "amount": 1719.06}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 2762.09,
+  "payment_terms": "Payable within 7 days",
+  "calculated_total": 2726.09,
+  "conflict_detected": true
+}

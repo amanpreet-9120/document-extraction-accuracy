@@ -1,0 +1,36 @@
+GRANITE PE;AK IT SERVICE5 LLC
+1977 Juniper Court~
+Lakeport, OH ~43927
+billing@granitepeak-it.example
+
+                                I NVOICE
+
+Invoice Number:   GP-329S
+
+
+Invoice Date: July 19, 2026
+Due Date:         August 18, 2026
+PO Number:        PO-67574
+Terms:            Net 30
+
+
+
+Bil|l To:
+  Thistledown Dental Care
+  2970 Meridian Plaza
+  Willow Bend, TX 79945
+
+-----~----------------------------------------.------------------------
+ Descrip.tion                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+
+|[illegible]                          6         $27.97       $167.82
+ Software licence, annual seat       18        $179.94     $3,238.92
+ Network switch, 24-port              3        $355.37     $1,066.11
+-------------------------------_---------------------------~-----------
+                                           Subtotal:          $4,472.85
+                                           Sales Tax (6.5%):    $290.74
+                                           TOTAL (USD):       $4,763.59
+
+
+Thank you for your business!

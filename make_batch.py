@@ -5,6 +5,16 @@ Plain Python, fixed seed (42), no model. Writes:
   batch/expected/b_001.json ... b_040.json
   batch/segments.json          {"b_001.txt": "clean", ...}
 
+Options:
+  --seed N         random seed (default 42)
+  --out DIR        output folder (default batch); the defaults regenerate batch/ identically
+  --extra-damage   add a fifth segment "noisy_b" (b_041-b_050), generated after the other four
+                   so the first 40 documents do not change: clean layout, but the invoice number
+                   is printed with a dropped digit, a doubled digit or two adjacent digits swapped.
+                   Every noisy_b document prints the number a second time ("Payment reference")
+                   at the bottom: correctly in 5 documents, with the same damage in the other 5.
+                   The key holds the true number.
+
 Segments (10 documents each, in this order):
   clean    b_001-b_010  US layout like docs/doc_01.txt, USD, sales tax, all fields present
   noisy    b_011-b_020  same content with scanner damage; keys hold the intended true values
@@ -25,6 +35,7 @@ Key conventions (same fields and shapes as expected/doc_01.json):
   * in noisy documents, a line description smudged to "[illegible]" has
     description null: the true text is not recoverable from the page
 """
+import argparse
 import json
 import random
 from datetime import date, timedelta
@@ -331,7 +342,7 @@ def us_invoice(supplier_idx, conflict):
     }
 
 
-def render_us(inv, printed_name=None, printed_number=None, illegible=None):
+def render_us(inv, printed_name=None, printed_number=None, illegible=None, payment_ref=None):
     """Return a list of (kind, text). kind: text|title|field|number|rule|row|total|blank."""
     ds = inv["date_style"]
     out = [("text", (printed_name or inv["name"].upper())),
@@ -357,6 +368,8 @@ def render_us(inv, printed_name=None, printed_number=None, illegible=None):
             ("total", right(f"Sales Tax ({rate}%):", money_us(inv["tax"]))),
             ("total", right("TOTAL (USD):", money_us(inv["total"]))), ("blank", ""),
             ("text", "Thank you for your business!")]
+    if payment_ref:
+        out += [("blank", ""), ("field", f"Payment reference: {payment_ref}")]
     return out
 
 
@@ -632,10 +645,63 @@ def sparse_doc(plan, conflict):
     return text, key
 
 
+# --------------------------------------------------------------------------- noisy_b (extra damage)
+
+# damage type -> (second print correct, second print damaged): 5 correct and 5 damaged in all
+NOISY_B_PLAN = {"drop": (2, 2), "double": (2, 1), "swap": (1, 2)}
+
+
+def damage_digits(number, kind):
+    """Damage the digit group of a PREFIX-NNNN number; None if the damage is impossible."""
+    prefix, digits = number.split("-")
+    if kind == "drop":
+        i = rng.randrange(len(digits))
+        d = digits[:i] + digits[i + 1:]
+    elif kind == "double":
+        i = rng.randrange(len(digits))
+        d = digits[:i + 1] + digits[i] + digits[i + 1:]
+    else:
+        spots = [i for i in range(len(digits) - 1) if digits[i] != digits[i + 1]]
+        if not spots:
+            return None
+        i = rng.choice(spots)
+        d = digits[:i] + digits[i + 1] + digits[i] + digits[i + 2:]
+    return f"{prefix}-{d}"
+
+
+def noisy_b_docs():
+    plan = [(kind, ok) for kind, (n_ok, n_bad) in NOISY_B_PLAN.items()
+            for ok in [True] * n_ok + [False] * n_bad]
+    rng.shuffle(plan)
+    out = []
+    for (kind, second_ok), s in zip(plan, rng.sample(range(len(US_SUPPLIERS)), 10)):
+        while True:
+            inv = us_invoice(s, conflict=False)
+            printed = damage_digits(inv["number"], kind)
+            if printed:
+                break
+            used_numbers.discard(inv["number"])
+        rows = render_us(inv, printed_number=printed,
+                         payment_ref=inv["number"] if second_ok else printed)
+        out.append(("noisy_b", "\n".join(t for _, t in rows) + "\n", us_key(inv)))
+    return out
+
+
 # --------------------------------------------------------------------------- main
 
-def main():
-    docs_dir, exp_dir = BATCH / "docs", BATCH / "expected"
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Generate a stratified invoice batch with answer keys.")
+    ap.add_argument("--seed", type=int, default=SEED)
+    ap.add_argument("--out", default=str(BATCH))
+    ap.add_argument("--extra-damage", action="store_true", help='add the "noisy_b" segment')
+    args = ap.parse_args(argv)
+    rng.seed(args.seed)
+    used_numbers.clear()
+    out_dir = Path(args.out)
+    if not out_dir.is_absolute():
+        out_dir = ROOT / out_dir
+
+    docs_dir, exp_dir = out_dir / "docs", out_dir / "expected"
     docs_dir.mkdir(parents=True, exist_ok=True)
     exp_dir.mkdir(parents=True, exist_ok=True)
     for old in list(docs_dir.glob("b_*.txt")) + list(exp_dir.glob("b_*.json")):
@@ -676,16 +742,21 @@ def main():
         text, key = sparse_doc(plan, i == conflict_at["sparse"])
         results.append(("sparse", text, key))
 
+    # noisy_b: only with --extra-damage, and last, so the first 40 documents are unaffected
+    if args.extra_damage:
+        results.extend(noisy_b_docs())
+
     segments = {}
     for n, (seg, text, key) in enumerate(results, 1):
         stem = f"b_{n:03d}"
         (docs_dir / f"{stem}.txt").write_text(text, encoding="utf-8")
         (exp_dir / f"{stem}.json").write_text(dump_key(key), encoding="utf-8")
         segments[f"{stem}.txt"] = seg
-    (BATCH / "segments.json").write_text(json.dumps(segments, indent=2) + "\n")
+    (out_dir / "segments.json").write_text(json.dumps(segments, indent=2) + "\n")
 
     conflicts = [f"b_{n:03d}" for n, (_, _, k) in enumerate(results, 1) if k["conflict_detected"]]
-    print(f"Wrote {len(results)} documents and keys to {BATCH.relative_to(ROOT)}/ (seed {SEED}).")
+    shown = out_dir.relative_to(ROOT) if out_dir.is_relative_to(ROOT) else out_dir
+    print(f"Wrote {len(results)} documents and keys to {shown}/ (seed {args.seed}).")
     print(f"Conflict documents: {', '.join(conflicts)}")
 
 

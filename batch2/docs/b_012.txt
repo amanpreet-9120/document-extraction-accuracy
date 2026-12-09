@@ -1,0 +1,37 @@
+NORT.HBROOK TO0L & FASTENER CO.
+2749 Quarry Street
+Ceda`r Hollow, OR 97959
+bi:lling@northbrook-tool.example
+
+                                I NVOICE
+
+Invoice Number:   NT-33O3
+Invoice Date: 03/13/2026
+Due Date:         04/27/2026
+PO Number: PO-87702
+
+Terms: Net 45
+Bill To:
+  Thistledown Dental Care
+  1725 Mill Lane
+  Lakeport, O^H 43970
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+
+
+ Electrician labour (hours)          11         $85.71       $942.81
+
+
+:[illegible]                          1        $137.66       $137.66
+ LED panel light, 2x4 ft             13         $76.32       $992.16
+ Hand soap refill, 1 gal              7         $16.93       $118.51
+ Floor cleaning, per visit            7        $236.72     $1,657.04
+ Paper towels (case of 12)            2         $35.15        $70.30
+-----------------------------------------------------------------------
+                                           Subtotal:          $3,918.48
+                                           Sales Tax (6.5%):    $254.70
+                                           TOTAL (USD):       $4,173.18
+
+Thank yo~u for your business!

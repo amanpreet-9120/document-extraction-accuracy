@@ -1,0 +1,18 @@
+{
+  "invoice_number": "25C605",
+  "supplier_name": "Driftwood Catering Co.",
+  "invoice_date": "2026-05-27",
+  "due_date": "2026-06-03",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {"description": "Event staff (hours)", "quantity": 7, "unit_price": 35.21, "amount": 246.47},
+    {"description": "Delivery and setup", "quantity": 1, "unit_price": 60.83, "amount": 60.83}
+  ],
+  "subtotal": 307.3,
+  "tax": 21.51,
+  "total": 328.81,
+  "payment_terms": "Payable within 7 days",
+  "calculated_total": 328.81,
+  "conflict_detected": false
+}

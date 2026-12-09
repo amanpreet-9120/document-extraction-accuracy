@@ -1,0 +1,29 @@
+MEADOWLARK SCIENTIFIC SUPPLY
+726 Kestrel Parkway
+Red Mesa, AZ 85958
+billing@meadowlark-sci.example
+
+                                INVOICE
+
+Invoice Number:   MS-7893
+Invoice Date:     06/11/2026
+Due Date:         07/11/2026
+PO Number:        PO-18184
+Terms:            Net 30
+
+Bill To:
+  Cobalt Ferry Brewing Co.
+  293 Orchard Way
+  Fairhaven Ridge, NC 28925
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ pH buffer solution, 500 mL           6         $24.61       $147.66
+ Microcentrifuge tubes (500)          4         $28.20       $112.80
+-----------------------------------------------------------------------
+                                           Subtotal:            $260.46
+                                           Sales Tax (8.875%):   $23.12
+                                           TOTAL (USD):         $283.58
+
+Thank you for your business!

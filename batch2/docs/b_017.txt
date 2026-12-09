@@ -1,0 +1,35 @@
+IRONBARK OFF1CE FURNITURE CO.
+744 Commerce Drive
+Millbrook Falls, MN 55936
+billing@ironbark-furniture.example
+                                INV0ICE
+Invoice Number:   IO-8O17
+Invoice Date:     February 17, 2026
+Due Date:         March 4, 2026
+PO Number:        PO-60777
+Terms:            Net 15
+
+Bill To:
+  Harrow & Finch Archite'cts
+  598 Kestrel Parkwa,y
+  Willow Bend, TX 79941
+
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+
+
+-----------------------------------------------------------------------
+'[illegible]                          7         $16.11       $112.77
+
+
+-----_-.---------------------- ------------------------------_-------.-
+                                           Subtotal:            $112.77
+
+
+                                           Sales Tax (9.5%):     $10.71
+                                           TOTAL (USD):         $123.48
+
+Thank you for your business!
+
+

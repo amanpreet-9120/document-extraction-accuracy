@@ -1,0 +1,25 @@
+Moosbach Laborgeräte AG
+Am Bachufer 9 · 88999 Moosbach · Germany
+invoices@moosbach-labor.example
+
+INVOICE
+
+Invoice no.:      RE-2026-0774M
+Invoice date:     03.03.2026
+Your order no.:   4500883474
+Terms:            Payment within 30 days
+
+Customer: Stadtwerke Kranichsee
+
+Item  Description                     Qty   Unit price (EUR)   Amount (EUR)
+------------------------------------------------------------------------------
+1     Laboratory centrifuge rotor         1           1.033,81       1.033,81
+2     Pallet freight, Hamburg-Lyon        2             408,41         816,82
+3     Customs documentation fee           1              78,78          78,78
+4     Printed catalogues (250)            3             433,60       1.300,80
+------------------------------------------------------------------------------
+                                      Net amount                      3.230,21
+                                      VAT 19%                           613,74
+                                      Total amount due (EUR)          3.843,95
+
+Please quote the invoice number with your payment.

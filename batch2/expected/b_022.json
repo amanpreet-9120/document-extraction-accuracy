@@ -1,0 +1,17 @@
+{
+  "invoice_number": "HP/1582",
+  "supplier_name": "Hollin & Pike Ltd",
+  "invoice_date": "2026-06-16",
+  "due_date": "2026-06-30",
+  "po_number": "PO/8829",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Sandwich platter (serves 10)", "quantity": 3, "unit_price": 44.23, "amount": 132.69}
+  ],
+  "subtotal": 132.69,
+  "tax": 26.54,
+  "total": 159.32,
+  "payment_terms": "Payment within 14 days",
+  "calculated_total": 159.23,
+  "conflict_detected": true
+}

@@ -1,0 +1,21 @@
+{
+  "invoice_number": "PD/3296",
+  "supplier_name": "Pellow & Daughters Catering Ltd",
+  "invoice_date": "2026-05-08",
+  "due_date": null,
+  "po_number": "PO/9721",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Sandwich platter (serves 10)", "quantity": 6, "unit_price": 42.69, "amount": 256.14},
+    {"description": "Toner cartridge, black", "quantity": 6, "unit_price": 68.56, "amount": 411.36},
+    {"description": "Office deep clean (per visit)", "quantity": 4, "unit_price": 225.02, "amount": 900.08},
+    {"description": "Window cleaning, external", "quantity": 1, "unit_price": 113.03, "amount": 113.03},
+    {"description": "A4 copier paper (box)", "quantity": 5, "unit_price": 30.38, "amount": 151.9}
+  ],
+  "subtotal": 1832.51,
+  "tax": 366.5,
+  "total": 2199.01,
+  "payment_terms": "30 days from date of invoice",
+  "calculated_total": 2199.01,
+  "conflict_detected": false
+}

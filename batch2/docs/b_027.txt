@@ -1,0 +1,27 @@
+Brandauer Werkzeug GmbH
+Industriestraße 14 · 70999 Neuweiler · Germany
+invoices@brandauer-werkzeug.example
+
+INVOICE
+
+Invoice no.:      RE-2026-0294B
+Invoice date:     05.10.2026
+Due date:         19.10.2026
+Your order no.:   4500931221
+Terms:            Payment within 14 days
+
+Customer: Stadtwerke Kranichsee
+
+Item  Description                     Qty   Unit price (EUR)   Amount (EUR)
+------------------------------------------------------------------------------
+1     Installation labour (hours)         3              76,63         229,89
+2     Printed catalogues (250)            3             454,80       1.364,40
+3     Cordless drill 18V                  3             133,77         401,31
+4     Laboratory centrifuge rotor         2           1.068,52       2.137,04
+5     Pallet freight, Hamburg-Lyon        2             471,47         942,94
+------------------------------------------------------------------------------
+                                      Net amount                      5.075,58
+                                      VAT 19%                           964,36
+                                      Total amount due (EUR)          6.039,94
+
+Please quote the invoice number with your payment.

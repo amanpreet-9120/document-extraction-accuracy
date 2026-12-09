@@ -1,0 +1,21 @@
+{
+  "invoice_number": "RE-2026-0294B",
+  "supplier_name": "Brandauer Werkzeug GmbH",
+  "invoice_date": "2026-10-05",
+  "due_date": "2026-10-19",
+  "po_number": "4500931221",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Installation labour (hours)", "quantity": 3, "unit_price": 76.63, "amount": 229.89},
+    {"description": "Printed catalogues (250)", "quantity": 3, "unit_price": 454.8, "amount": 1364.4},
+    {"description": "Cordless drill 18V", "quantity": 3, "unit_price": 133.77, "amount": 401.31},
+    {"description": "Laboratory centrifuge rotor", "quantity": 2, "unit_price": 1068.52, "amount": 2137.04},
+    {"description": "Pallet freight, Hamburg-Lyon", "quantity": 2, "unit_price": 471.47, "amount": 942.94}
+  ],
+  "subtotal": 5075.58,
+  "tax": 964.36,
+  "total": 6039.94,
+  "payment_terms": "Payment within 14 days",
+  "calculated_total": 6039.94,
+  "conflict_detected": false
+}

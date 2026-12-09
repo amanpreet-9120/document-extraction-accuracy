@@ -1,0 +1,22 @@
+{
+  "invoice_number": "NT-3303",
+  "supplier_name": "Northbrook Tool & Fastener Co.",
+  "invoice_date": "2026-03-13",
+  "due_date": "2026-04-27",
+  "po_number": "PO-87702",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Electrician labour (hours)", "quantity": 11, "unit_price": 85.71, "amount": 942.81},
+    {"description": null, "quantity": 1, "unit_price": 137.66, "amount": 137.66},
+    {"description": "LED panel light, 2x4 ft", "quantity": 13, "unit_price": 76.32, "amount": 992.16},
+    {"description": "Hand soap refill, 1 gal", "quantity": 7, "unit_price": 16.93, "amount": 118.51},
+    {"description": "Floor cleaning, per visit", "quantity": 7, "unit_price": 236.72, "amount": 1657.04},
+    {"description": "Paper towels (case of 12)", "quantity": 2, "unit_price": 35.15, "amount": 70.3}
+  ],
+  "subtotal": 3918.48,
+  "tax": 254.7,
+  "total": 4173.18,
+  "payment_terms": "Net 45",
+  "calculated_total": 4173.18,
+  "conflict_detected": false
+}

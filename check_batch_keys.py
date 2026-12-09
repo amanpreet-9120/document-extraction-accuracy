@@ -1,7 +1,14 @@
-"""Check the generated batch (batch/) without any model.
+"""Check a generated batch without any model.
 
-Prints PASS or FAIL per check and exits non-zero if any check fails.
+Usage:
+    python3 check_batch_keys.py               # batch/
+    python3 check_batch_keys.py --dir batch2  # another batch, e.g. one made with --extra-damage
+
+Runs the same 13 checks on every batch. When segments.json has a "noisy_b" segment, the
+document count becomes 50 and two more checks cover it. Prints PASS or FAIL per check and
+exits non-zero if any check fails.
 """
+import argparse
 import json
 import re
 import sys
@@ -72,16 +79,48 @@ def is_ambiguous(true, printed):
     return False
 
 
-def main():
-    docs = sorted((BATCH / "docs").glob("b_*.txt"))
-    keys = sorted((BATCH / "expected").glob("b_*.json"))
-    segments = json.loads((BATCH / "segments.json").read_text())
-    names = [f"b_{i:03d}" for i in range(1, 41)]
+def damage_kind(true, printed):
+    """How the printed invoice number differs from the true one: 'drop' (one character missing),
+    'double' (one character repeated), 'swap' (two adjacent characters exchanged), or None."""
+    if len(printed) == len(true) - 1 and any(true[:i] + true[i + 1:] == printed for i in range(len(true))):
+        return "drop"
+    if len(printed) == len(true) + 1 and any(printed[i] == printed[i + 1] and printed[:i] + printed[i + 1:] == true
+                                             for i in range(len(printed) - 1)):
+        return "double"
+    if len(printed) == len(true):
+        diffs = [i for i in range(len(true)) if true[i] != printed[i]]
+        if len(diffs) == 2 and diffs[1] == diffs[0] + 1 and \
+                true[diffs[0]] == printed[diffs[1]] and true[diffs[1]] == printed[diffs[0]]:
+            return "swap"
+    return None
 
-    report("40 documents", [p.stem for p in docs] == names, f"found {len(docs)}")
-    report("40 keys", [p.stem for p in keys] == names, f"found {len(keys)}")
-    counts = {s: sum(1 for v in segments.values() if v == s) for s in SEGMENTS}
-    report("segments.json covers all 40 files, 10 per segment",
+
+def printed_numbers(text):
+    """(number on the 'Invoice Number:' line, number on the 'Payment reference:' line)."""
+    m1 = re.search(r"Invoice Number:\s*(\S+)", text)
+    m2 = re.search(r"Payment reference:\s*(\S+)", text)
+    return (m1.group(1) if m1 else None), (m2.group(1) if m2 else None)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dir", default=str(BATCH))
+    batch = Path(ap.parse_args(argv).dir)
+    batch = batch if batch.is_absolute() else ROOT / batch
+    print(f"Batch: {batch.relative_to(ROOT) if batch.is_relative_to(ROOT) else batch}")
+
+    docs = sorted((batch / "docs").glob("b_*.txt"))
+    keys = sorted((batch / "expected").glob("b_*.json"))
+    segments = json.loads((batch / "segments.json").read_text())
+    extra = "noisy_b" in segments.values()
+    all_segs = SEGMENTS + (("noisy_b",) if extra else ())
+    n_docs = 10 * len(all_segs)
+    names = [f"b_{i:03d}" for i in range(1, n_docs + 1)]
+
+    report(f"{n_docs} documents", [p.stem for p in docs] == names, f"found {len(docs)}")
+    report(f"{n_docs} keys", [p.stem for p in keys] == names, f"found {len(keys)}")
+    counts = {s: sum(1 for v in segments.values() if v == s) for s in all_segs}
+    report(f"segments.json covers all {n_docs} files, 10 per segment",
            set(segments) == {f"{n}.txt" for n in names} and all(c == 10 for c in counts.values()), str(counts))
 
     K = {p.stem: json.loads(p.read_text()) for p in keys}
@@ -109,7 +148,7 @@ def main():
            or cents(d(K[n]["calculated_total"])) != true_sum(K[n])]
     report("conflict keys: total differs from calculated_total (= lines + tax)", not bad, ", ".join(bad))
     per_seg = sorted(seg[n] for n in conflicts)
-    report("exactly 4 conflicts, one per segment", per_seg == sorted(SEGMENTS),
+    report("exactly 4 conflicts, one per original segment (none in noisy_b)", per_seg == sorted(SEGMENTS),
            ", ".join(f"{n} ({seg[n]})" for n in conflicts))
 
     bad = [n for n, k in K.items()
@@ -145,8 +184,28 @@ def main():
 
     # cross-check: each key's stated total is printed in its document; non-noisy numbers appear verbatim
     bad = [n for n, k in K.items() if not any(f in T[n] for f in money_forms(k["total"]))]
-    bad += [n for n, k in K.items() if seg[n] != "noisy" and k["invoice_number"] not in T[n]]
-    report("stated total (and invoice number, outside noisy) appear in each document", not bad, ", ".join(bad))
+    bad += [n for n, k in K.items() if seg[n] not in ("noisy", "noisy_b") and k["invoice_number"] not in T[n]]
+    report("stated total (and invoice number, outside noisy/noisy_b) appear in each document", not bad, ", ".join(bad))
+
+    if extra:
+        nb = sorted(n for n in K if seg[n] == "noisy_b")
+        kinds, bad = {}, []
+        for n in nb:
+            first, _ = printed_numbers(T[n])
+            kind = damage_kind(K[n]["invoice_number"], first) if first else None
+            if kind is None or "[illegible]" in T[n] or K[n]["conflict_detected"]:
+                bad.append(n)
+            kinds[kind] = kinds.get(kind, 0) + 1
+        report("noisy_b: each invoice number is printed with exactly one drop/double/adjacent swap, "
+               "all three types present, no other damage or conflict",
+               not bad and all(kinds.get(k, 0) >= 2 for k in ("drop", "double", "swap")),
+               ", ".join(f"{k} {v}" for k, v in sorted(kinds.items(), key=str)) + (f"; bad: {bad}" if bad else ""))
+        correct = [n for n in nb if printed_numbers(T[n])[1] == K[n]["invoice_number"]]
+        same = [n for n in nb if printed_numbers(T[n])[1] is not None
+                and printed_numbers(T[n])[1] == printed_numbers(T[n])[0] != K[n]["invoice_number"]]
+        report("noisy_b: 'Payment reference' repeats the number correctly in 5 and with the same damage in 5",
+               len(correct) == 5 and len(same) == 5 and len(correct) + len(same) == len(nb),
+               f"correct {len(correct)}, damaged {len(same)}")
 
     failed = results.count(False)
     print(f"\n{len(results) - failed}/{len(results)} checks passed.")
@@ -154,4 +213,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))

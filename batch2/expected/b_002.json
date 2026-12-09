@@ -1,0 +1,17 @@
+{
+  "invoice_number": "ES-9635",
+  "supplier_name": "Elm Street Print Works",
+  "invoice_date": "2026-10-17",
+  "due_date": "2026-11-16",
+  "po_number": "PO-99762",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Window decal, custom", "quantity": 11, "unit_price": 45.0, "amount": 495.0}
+  ],
+  "subtotal": 495.0,
+  "tax": 43.93,
+  "total": 538.93,
+  "payment_terms": "Net 30",
+  "calculated_total": 538.93,
+  "conflict_detected": false
+}

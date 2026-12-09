@@ -1,0 +1,18 @@
+{
+  "invoice_number": "LB-9510",
+  "supplier_name": "Lodestone Building Services",
+  "invoice_date": "2026-04-09",
+  "due_date": "2026-05-09",
+  "po_number": "PO-19645",
+  "currency": "USD",
+  "line_items": [
+    {"description": null, "quantity": 13, "unit_price": 109.76, "amount": 1426.88},
+    {"description": "Service call-out fee", "quantity": 1, "unit_price": 117.15, "amount": 117.15}
+  ],
+  "subtotal": 1544.03,
+  "tax": 100.36,
+  "total": 1644.39,
+  "payment_terms": "Net 30",
+  "calculated_total": 1644.39,
+  "conflict_detected": false
+}

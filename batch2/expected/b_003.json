@@ -1,0 +1,19 @@
+{
+  "invoice_number": "CE-8977",
+  "supplier_name": "Copperline Electrical LLC",
+  "invoice_date": "2026-05-15",
+  "due_date": "2026-06-14",
+  "po_number": "PO-86834",
+  "currency": "USD",
+  "line_items": [
+    {"description": "HVAC filter replacement", "quantity": 2, "unit_price": 37.85, "amount": 75.7},
+    {"description": "Paper towels (case of 12)", "quantity": 8, "unit_price": 44.72, "amount": 357.76},
+    {"description": "Hand soap refill, 1 gal", "quantity": 7, "unit_price": 14.91, "amount": 104.37}
+  ],
+  "subtotal": 537.83,
+  "tax": 38.99,
+  "total": 576.82,
+  "payment_terms": "Net 30",
+  "calculated_total": 576.82,
+  "conflict_detected": false
+}

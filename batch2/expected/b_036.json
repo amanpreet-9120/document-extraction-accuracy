@@ -1,0 +1,17 @@
+{
+  "invoice_number": "16D167",
+  "supplier_name": "Goldenrod Bakery & Events",
+  "invoice_date": "2026-08-21",
+  "due_date": null,
+  "po_number": "PO 3722",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Account balance for August 2026", "quantity": null, "unit_price": null, "amount": 4657.26}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 4657.26,
+  "payment_terms": "Due on receipt",
+  "calculated_total": 4657.26,
+  "conflict_detected": false
+}

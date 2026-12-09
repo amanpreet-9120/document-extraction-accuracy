@@ -1,0 +1,33 @@
+BOULDER RIDGE OFFICE OUTFITTERS
+2030 Orchard Way
+Stonebridge, CO 80937
+billing@boulderridge.example
+
+                                INVOICE
+
+Invoice Number:   BR-1673
+Invoice Date:     June 7, 2026
+Due Date:         June 22, 2026
+PO Number:        PO-53355
+Terms:            Net 15
+
+Bill To:
+  Ravenwood Veterinary Group
+  1206 Orchard Way
+  Cedar Hollow, OR 97927
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Stapler, heavy duty                  6         $21.74       $130.44
+ Filing cabinet, 3-drawer             3        $215.29       $645.87
+ Ballpoint pens, black (box of 50)    2         $16.55        $33.10
+ Whiteboard markers (set of 12)      10         $13.97       $139.70
+-----------------------------------------------------------------------
+                                           Subtotal:            $949.11
+                                           Sales Tax (8.25%):    $78.30
+                                           TOTAL (USD):       $1,027.41
+
+Thank you for your business!
+
+Payment reference: BR-1673

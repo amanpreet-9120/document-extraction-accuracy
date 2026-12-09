@@ -1,0 +1,17 @@
+{
+  "invoice_number": "76C283",
+  "supplier_name": "Goldenrod Bakery & Events",
+  "invoice_date": "2026-01-31",
+  "due_date": null,
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {"description": "Services as agreed, January 2026", "quantity": null, "unit_price": null, "amount": 392.75}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 392.75,
+  "payment_terms": null,
+  "calculated_total": 392.75,
+  "conflict_detected": false
+}

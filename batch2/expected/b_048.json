@@ -1,0 +1,22 @@
+{
+  "invoice_number": "BI-7893",
+  "supplier_name": "Bluegill Industrial Supply Inc.",
+  "invoice_date": "2026-07-21",
+  "due_date": "2026-09-19",
+  "po_number": "PO-87943",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Sticky notes, assorted (24 pads)", "quantity": 7, "unit_price": 14.51, "amount": 101.57},
+    {"description": "Filing cabinet, 3-drawer", "quantity": 3, "unit_price": 218.1, "amount": 654.3},
+    {"description": "Ergonomic task chair", "quantity": 3, "unit_price": 278.31, "amount": 834.93},
+    {"description": "Desk organiser, bamboo", "quantity": 6, "unit_price": 25.33, "amount": 151.98},
+    {"description": "Stapler, heavy duty", "quantity": 3, "unit_price": 34.54, "amount": 103.62},
+    {"description": "Ballpoint pens, black (box of 50)", "quantity": 7, "unit_price": 17.01, "amount": 119.07}
+  ],
+  "subtotal": 1965.47,
+  "tax": 137.58,
+  "total": 2103.05,
+  "payment_terms": "Net 60",
+  "calculated_total": 2103.05,
+  "conflict_detected": false
+}

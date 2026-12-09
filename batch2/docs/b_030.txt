@@ -1,0 +1,25 @@
+PELLOW & DAUGHTERS CATERING LTD
+3 Quayside Mews
+Porthallow, Kernow KR2 8AJ
+accounts@pellow-catering.example
+
+SALES INVOICE
+
+Invoice No:   PD/3296
+Tax point:    8/5/2026
+Customer PO:  PO/9721
+
+To: Northgate Rowing Club
+
+Description                         Qty        Unit          Net
+Sandwich platter (serves 10)          6      £42.69      £256.14
+Toner cartridge, black                6      £68.56      £411.36
+Office deep clean (per visit)         4     £225.02      £900.08
+Window cleaning, external             1     £113.03      £113.03
+A4 copier paper (box)                 5      £30.38      £151.90
+
+                              Net total                £1,832.51
+                              VAT @ 20%                  £366.50
+                              Total due (GBP)          £2,199.01
+
+Terms: 30 days from date of invoice. Cheques payable to Pellow & Daughters Catering Ltd.

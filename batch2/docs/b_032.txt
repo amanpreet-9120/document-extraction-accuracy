@@ -1,0 +1,17 @@
+Ashcombe Facilities Ltd
+ashcombe-fm.example
+
+Invoice 24P769
+Date: 9 February 2026
+
+To: Fenwick & Shaw Solicitors LLP
+
+  Window cleaning, external             3 x     £79.26       £237.78
+
+  Net                                                         £237.78
+  VAT 0% - reverse charge                                       £0.00
+  TOTAL                                                       £237.78
+
+Terms: Payable within 14 days
+
+Customer to account for VAT under the reverse charge.

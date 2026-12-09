@@ -1,0 +1,16 @@
+Boulder Ridge Office Outfitters
+boulderridge.example
+
+Invoice 13C525
+Date: Oct 11, 2026
+Due: Oct 25, 2026
+Your ref: PO 7656
+
+To: Quillfeather Publishing Inc.
+
+  Filing cabinet, 3-drawer                                    $423.74
+  Ergonomic task chair                                      $1,341.35
+  Stapler, heavy duty                                          $61.64
+  Sticky notes, assorted (24 pads)                            $134.46
+
+  TOTAL                                                     $1,961.19

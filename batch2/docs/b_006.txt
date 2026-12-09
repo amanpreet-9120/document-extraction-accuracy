@@ -1,0 +1,29 @@
+GRANITE PEAK IT SERVICES LLC
+2588 Mill Lane
+Cedar Hollow, OR 97985
+billing@granitepeak-it.example
+
+                                INVOICE
+
+Invoice Number:   GP-7344
+Invoice Date:     3 October 2026
+Due Date:         2 November 2026
+PO Number:        PO-80113
+Terms:            Net 30
+
+Bill To:
+  Amberline Robotics Inc.
+  1780 Harbor View Road
+  Stonebridge, CO 80927
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Wireless keyboard and mouse         13         $79.21     $1,029.73
+ Network switch, 24-port              2        $469.74       $939.48
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,969.21
+                                           Sales Tax (7%):      $137.84
+                                           TOTAL (USD):       $2,107.05
+
+Thank you for your business!

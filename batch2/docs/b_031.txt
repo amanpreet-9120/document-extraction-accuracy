@@ -1,0 +1,17 @@
+Driftwood Catering Co.
+driftwood-catering.example
+
+Invoice 25C605
+Date: May 27, 2026
+Due: Jun 3, 2026
+
+To: Wrenfield Middle School
+
+  Event staff (hours)                   7 x     $35.21       $246.47
+  Delivery and setup                    1 x     $60.83        $60.83
+
+  Subtotal                                                    $307.30
+  Sales tax 7%                                                 $21.51
+  TOTAL                                                       $328.81
+
+Terms: Payable within 7 days

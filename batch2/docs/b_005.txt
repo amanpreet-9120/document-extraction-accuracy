@@ -1,0 +1,31 @@
+LANTERN BAY SIGNAGE LLC
+273 Mill Lane
+Stonebridge, CO 80957
+billing@lanternbay-signs.example
+
+                                INVOICE
+
+Invoice Number:   LB-8097
+Invoice Date:     January 5, 2026
+Due Date:         March 6, 2026
+PO Number:        PO-93771
+Terms:            Net 60
+
+Bill To:
+  Thistledown Dental Care
+  331 Harbor View Road
+  Millbrook Falls, MN 55976
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Business cards (box of 500)          6         $42.75       $256.50
+ Design proof revision                4         $46.35       $185.40
+ Window decal, custom                 9         $37.71       $339.39
+ Courier delivery, local              2         $25.13        $50.26
+-----------------------------------------------------------------------
+                                           Subtotal:            $831.55
+                                           Sales Tax (6%):       $49.89
+                                           TOTAL (USD):         $881.44
+
+Thank you for your business!

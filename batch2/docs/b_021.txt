@@ -1,0 +1,24 @@
+Moosbach Laborgeräte AG
+Am Bachufer 9 · 88999 Moosbach
+rechnung@moosbach-labor.example
+
+RECHNUNG
+
+Rechnungsnummer:  RE-2026-0887M
+Rechnungsdatum:   10.01.2026
+Bestellnummer:    4500336695
+Zahlungsbedingungen: Zahlungsziel 30 Tage
+
+Rechnungsempfänger: Lindqvist Consulting GmbH
+
+Pos   Bezeichnung                     Menge   Einzelpreis        Betrag
+------------------------------------------------------------------------------
+1     Montagearbeiten (Std.)              8            94,46 €       755,68 €
+2     Flyer DIN lang (1.000 Stk.)         3           157,57 €       472,71 €
+3     Laborflasche 1000 ml                6            10,09 €        60,54 €
+------------------------------------------------------------------------------
+                                      Zwischensumme                 1.288,93 €
+                                      MwSt. 19 %                      244,90 €
+                                      Gesamtbetrag (EUR)            1.533,83 €
+
+IBAN: DE00 0000 0000 0000 0000 00 · Bitte Rechnungsnummer angeben.

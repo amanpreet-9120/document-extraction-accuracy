@@ -1,0 +1,35 @@
+GOLDENROD BAKERY & EVENTS
+723 Foundry Avenue
+Port Alder, WA 98911
+billing@goldenrod-events.example
+
+                                INVOICE
+
+Invoice Number:   GB-114
+Invoice Date:     01/31/2026
+Due Date:         02/15/2026
+PO Number:        PO-26541
+Terms:            Net 15
+
+Bill To:
+  Larkspur Design Studio
+  2675 Foundry Avenue
+  Willow Bend, TX 79991
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Fruit tray, large                    4         $63.78       $255.12
+ Pastry platter (serves 12)           3         $50.06       $150.18
+ Delivery and setup                   1         $64.98        $64.98
+ Bottled water (case of 24)           1         $12.22        $12.22
+ Coffee service, half day             3         $64.70       $194.10
+ Lunch buffet, per person            36         $17.16       $617.76
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,294.36
+                                           Sales Tax (8.25%):   $106.78
+                                           TOTAL (USD):       $1,401.14
+
+Thank you for your business!
+
+Payment reference: GB-114

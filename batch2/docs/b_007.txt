@@ -1,0 +1,31 @@
+OSPREY LANE STATIONERS
+2345 Commerce Drive
+Millbrook Falls, MN 55921
+billing@ospreylane.example
+
+                                INVOICE
+
+Invoice Number:   OL-8450
+Invoice Date:     01/11/2026
+Due Date:         02/10/2026
+PO Number:        PO-81494
+Terms:            Net 30
+
+Bill To:
+  Westbrook Youth Theatre
+  2083 Quarry Street
+  Red Mesa, AZ 85936
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Filing cabinet, 3-drawer             1        $187.72       $187.72
+ Stapler, heavy duty                  3         $29.57        $88.71
+ Desk organiser, bamboo               9         $25.68       $231.12
+ A4 copy paper (box of 5 reams)       6         $41.51       $249.06
+-----------------------------------------------------------------------
+                                           Subtotal:            $756.61
+                                           Sales Tax (6.5%):     $49.18
+                                           TOTAL (USD):         $805.79
+
+Thank you for your business!

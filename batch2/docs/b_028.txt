@@ -1,0 +1,24 @@
+Tannenhof Druckerei GmbH
+Lindenallee 27 · 37999 Tannenhof
+rechnung@tannenhof-druck.example
+
+RECHNUNG
+
+Rechnungsnummer:  RE-2026-0632T
+Rechnungsdatum:   23.08.2026
+Fällig am:        22.09.2026
+Bestellnummer:    4500850891
+Zahlungsbedingungen: Zahlungsziel 30 Tage
+
+Rechnungsempfänger: Fischer & Wendt Architekten
+
+Pos   Bezeichnung                     Menge   Einzelpreis        Betrag
+------------------------------------------------------------------------------
+1     Laborflasche 1000 ml               17             9,48 €       161,16 €
+2     Ordner, breit, blau                15             3,21 €        48,15 €
+------------------------------------------------------------------------------
+                                      Zwischensumme                   209,31 €
+                                      MwSt. 19 %                       39,77 €
+                                      Gesamtbetrag (EUR)              249,08 €
+
+IBAN: DE00 0000 0000 0000 0000 00 · Bitte Rechnungsnummer angeben.

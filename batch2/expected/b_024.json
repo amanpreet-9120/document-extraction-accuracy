@@ -1,0 +1,20 @@
+{
+  "invoice_number": "RO/9100",
+  "supplier_name": "Redfern Office Supplies Ltd",
+  "invoice_date": "2026-02-22",
+  "due_date": "2026-03-08",
+  "po_number": "PO/7355",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Packing tape rolls", "quantity": 32, "unit_price": 5.16, "amount": 165.12},
+    {"description": "Corrugated mailer boxes", "quantity": 344, "unit_price": 2.04, "amount": 701.76},
+    {"description": "Office deep clean (per visit)", "quantity": 3, "unit_price": 231.56, "amount": 694.68},
+    {"description": "Sandwich platter (serves 10)", "quantity": 3, "unit_price": 43.57, "amount": 130.71}
+  ],
+  "subtotal": 1692.27,
+  "tax": 338.45,
+  "total": 2030.72,
+  "payment_terms": "14 days from date of invoice",
+  "calculated_total": 2030.72,
+  "conflict_detected": false
+}

@@ -1,0 +1,28 @@
+BLUEGILL INDUSTRIAL SUPPLY INC.
+358 Canal Street
+Millbrook Falls, MN 55950
+billing@bluegill-supply.example
+
+                                INVOICE
+
+Invoice Number:   BI-6276
+Invoice Date:     05/16/2026
+Due Date:         06/30/2026
+PO Number:        PO-12249
+Terms:            Net 45
+
+Bill To:
+  Tidewater Community Clinic
+  1407 Kestrel Parkway
+  Cedar Hollow, OR 97978
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Ballpoint pens, black (box of 50)    4         $20.17        $80.68
+-----------------------------------------------------------------------
+                                           Subtotal:             $80.68
+                                           Sales Tax (7.25%):     $5.85
+                                           TOTAL (USD):          $86.53
+
+Thank you for your business!

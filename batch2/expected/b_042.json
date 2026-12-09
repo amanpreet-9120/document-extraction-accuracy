@@ -1,0 +1,17 @@
+{
+  "invoice_number": "OL-5455",
+  "supplier_name": "Osprey Lane Stationers",
+  "invoice_date": "2026-10-24",
+  "due_date": "2026-11-08",
+  "po_number": "PO-16934",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Ballpoint pens, black (box of 50)", "quantity": 4, "unit_price": 21.35, "amount": 85.4}
+  ],
+  "subtotal": 85.4,
+  "tax": 8.11,
+  "total": 93.51,
+  "payment_terms": "Net 15",
+  "calculated_total": 93.51,
+  "conflict_detected": false
+}

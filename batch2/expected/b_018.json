@@ -1,0 +1,19 @@
+{
+  "invoice_number": "BD-7407",
+  "supplier_name": "Bristlecone Data Systems LLC",
+  "invoice_date": "2026-11-17",
+  "due_date": "2027-01-01",
+  "po_number": "PO-14575",
+  "currency": "USD",
+  "line_items": [
+    {"description": null, "quantity": 13, "unit_price": 61.05, "amount": 793.65},
+    {"description": "27-inch monitor", "quantity": 4, "unit_price": 303.6, "amount": 1214.4},
+    {"description": "Network switch, 24-port", "quantity": 3, "unit_price": 418.97, "amount": 1256.91}
+  ],
+  "subtotal": 3264.96,
+  "tax": 236.71,
+  "total": 3501.67,
+  "payment_terms": "Net 45",
+  "calculated_total": 3501.67,
+  "conflict_detected": false
+}

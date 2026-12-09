@@ -1,0 +1,25 @@
+REDFERN OFFICE SUPPLIES LTD
+Brook House, 9 Mill Road
+Redfern, Anglia AG3 5RW
+accounts@redfern-office.example
+
+SALES INVOICE
+
+Invoice No:   RO/9100
+Tax point:    22/02/2026
+Due:          08/03/2026
+Customer PO:  PO/7355
+
+To: Bramblewood Primary School
+
+Description                         Qty        Unit          Net
+Packing tape rolls                   32       £5.16      £165.12
+Corrugated mailer boxes             344       £2.04      £701.76
+Office deep clean (per visit)         3     £231.56      £694.68
+Sandwich platter (serves 10)          3      £43.57      £130.71
+
+                              Net total                £1,692.27
+                              VAT @ 20%                  £338.45
+                              Total due (GBP)          £2,030.72
+
+Terms: 14 days from date of invoice. Cheques payable to Redfern Office Supplies Ltd.

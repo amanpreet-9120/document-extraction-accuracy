@@ -1,0 +1,44 @@
+MEADOWLARK SCIE|NTIFIC SUPP1Y
+1654 Meridian Plaza
+Port Alder, WA` 98930
+billing@meadowlark-sci.exam`ple
+
+
+
+                                INV0ICE
+
+Invoice Number:   WJV-4K19K
+
+
+Invoice Date:     3 October 2026
+Due Date: 2 November 2026
+PO Number:        PO-75234
+Terms:            Net 30
+
+B,ill To:
+
+
+  Larkspur| Design Studio
+  552 Commerc|e Drive
+
+  Cedar Hollow, OR 97992
+
+
+-~-------------- --_ -----~----------------- --------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ pH buffer solution, 500 mL           4         $20.56        $82.24
+
+
+ Microcentrifuge tubes (500)          9         $36.45       $328.05
+ [illegible]                         11          $8.83        $97.13
+ Safety goggles, anti-fog             7         $13.22        $92.54
+ Nitrile gloves, M (box of 100)      12         $16.19       $194.28
+ Lab coat, white, size L             12         $31.23       $374.76
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,169.00
+                                           Sales Tax (6%):       $70.14
+
+                                           TOTAL (USD):       $1,239.14
+
+Thank you for y.our business!

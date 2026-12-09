@@ -1,0 +1,19 @@
+{
+  "invoice_number": "NT-6279",
+  "supplier_name": "Northbrook Tool & Fastener Co.",
+  "invoice_date": "2026-10-21",
+  "due_date": "2026-11-05",
+  "po_number": "PO-82265",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Floor cleaning, per visit", "quantity": 5, "unit_price": 228.12, "amount": 1140.6},
+    {"description": "Hex bolts M10 (box of 100)", "quantity": 3, "unit_price": 19.03, "amount": 57.09},
+    {"description": "Paper towels (case of 12)", "quantity": 9, "unit_price": 38.29, "amount": 344.61}
+  ],
+  "subtotal": 1542.3,
+  "tax": 100.25,
+  "total": 1642.55,
+  "payment_terms": "Net 15",
+  "calculated_total": 1642.55,
+  "conflict_detected": false
+}

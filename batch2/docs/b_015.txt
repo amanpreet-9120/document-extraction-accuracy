@@ -1,0 +1,33 @@
+K`ETTLE CREEK C0FFEE SERVICE
+2997 Canal Street
+
+
+Willow Bend, TX 79998
+billing@kettlecreek-coffee.example
+                                INV0ICE
+
+Invoice Number:   MQX-VI94U
+Invoice Date:     16 August 2026
+Due Date:         30 September 2026
+
+PO Number:        PO-51984
+Terms:            Net 45
+
+Bill To:
+  Tidewater Co~mmunity Clinic
+  2736 Qu^arry Street
+  Fairhaven Ridge, NC 28914
+---.----------- -------~--------------------------~-----~-------~------
+
+
+ Description                         Qty     Unit Price        Amoun~t
+-----------------------------------------------------------------------
+'[illegible]                         10         $21.80       $218.00
+-----------------------------------------------------------------------
+                                           Subtotal:            $218.00
+
+
+                                           Sales Tax (8.25%):    $17.99
+                                           TOTAL (USD):         $239.59
+
+Thank you for your business!

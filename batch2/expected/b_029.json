@@ -1,0 +1,19 @@
+{
+  "invoice_number": "AF/3920",
+  "supplier_name": "Ashcombe Facilities Ltd",
+  "invoice_date": "2026-09-04",
+  "due_date": null,
+  "po_number": "PO/6344",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "A4 copier paper (box)", "quantity": 13, "unit_price": 32.62, "amount": 424.06},
+    {"description": "Toner cartridge, black", "quantity": 6, "unit_price": 55.91, "amount": 335.46},
+    {"description": "Process mapping workshop (day)", "quantity": 1, "unit_price": 1333.77, "amount": 1333.77}
+  ],
+  "subtotal": 2093.29,
+  "tax": 418.66,
+  "total": 2511.95,
+  "payment_terms": "14 days from date of invoice",
+  "calculated_total": 2511.95,
+  "conflict_detected": false
+}

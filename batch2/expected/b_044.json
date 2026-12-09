@@ -1,0 +1,19 @@
+{
+  "invoice_number": "BD-7898",
+  "supplier_name": "Bristlecone Data Systems LLC",
+  "invoice_date": "2026-03-23",
+  "due_date": "2026-04-22",
+  "po_number": "PO-79237",
+  "currency": "USD",
+  "line_items": [
+    {"description": "On-site support (hours)", "quantity": 3, "unit_price": 122.84, "amount": 368.52},
+    {"description": "27-inch monitor", "quantity": 5, "unit_price": 250.12, "amount": 1250.6},
+    {"description": "Wireless keyboard and mouse", "quantity": 14, "unit_price": 61.92, "amount": 866.88}
+  ],
+  "subtotal": 2486.0,
+  "tax": 236.17,
+  "total": 2722.17,
+  "payment_terms": "Net 30",
+  "calculated_total": 2722.17,
+  "conflict_detected": false
+}

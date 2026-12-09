@@ -1,0 +1,31 @@
+LODESTONE BUILD1NG SERVIC,ES
+1`489 Mill Lane
+Red Mesa, AZ 85942
+billing@lodestone-bldg.exampl:e
+                                INVOICE
+
+Invoice Number:   LB-951O
+Invoice Date:         April 9, 2026
+
+Due Date:         May 9, 2026
+PO Number:        PO-19645
+Terms:            Net 30
+Bill To:
+  Amberline Robotics ^Inc.
+  389 Canal Street
+  Stonebridge, CO 80943
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+--------.---------------------------------------------.----------------
+ [illegible]                         13        $109.76     $1,426.88
+:Service call-out fee                 1        $117.15       $117.15
+---------~-.--------------- ------------------ ---------------------_--
+                                           Subtotal:          $1,544.03
+
+                                           Sales Tax (6.5%):    $100.36
+                                           TOTAL (USD):       $1,644.39
+
+
+
+Thank you for your business!

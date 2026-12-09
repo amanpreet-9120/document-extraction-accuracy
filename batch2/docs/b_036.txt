@@ -1,0 +1,14 @@
+Goldenrod Bakery & Events
+goldenrod-events.example
+
+Invoice 16D167
+Date: Aug 21, 2026
+Your ref: PO 3722
+
+To: Cobalt Ferry Brewing Co.
+
+For: Account balance for August 2026
+
+Total due: $4,657.26
+
+Terms: Due on receipt

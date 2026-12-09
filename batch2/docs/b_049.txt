@@ -1,0 +1,32 @@
+NORTHBROOK TOOL & FASTENER CO.
+238 Harbor View Road
+Stonebridge, CO 80988
+billing@northbrook-tool.example
+
+                                INVOICE
+
+Invoice Number:   NT-629
+Invoice Date:     October 21, 2026
+Due Date:         November 5, 2026
+PO Number:        PO-82265
+Terms:            Net 15
+
+Bill To:
+  Amberline Robotics Inc.
+  2719 Meridian Plaza
+  Stonebridge, CO 80977
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Floor cleaning, per visit            5        $228.12     $1,140.60
+ Hex bolts M10 (box of 100)           3         $19.03        $57.09
+ Paper towels (case of 12)            9         $38.29       $344.61
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,542.30
+                                           Sales Tax (6.5%):    $100.25
+                                           TOTAL (USD):       $1,642.55
+
+Thank you for your business!
+
+Payment reference: NT-6279

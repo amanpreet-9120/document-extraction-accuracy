@@ -1,0 +1,27 @@
+Tannenhof Druckerei GmbH
+Lindenallee 27 · 37999 Tannenhof
+rechnung@tannenhof-druck.example
+
+RECHNUNG
+
+Rechnungsnummer:  RE-2026-0846T
+Rechnungsdatum:   17.05.2026
+Fällig am:        16.06.2026
+Bestellnummer:    4500189396
+Zahlungsbedingungen: Zahlungsziel 30 Tage
+
+Rechnungsempfänger: Grünfeld Bio-Markt eG
+
+Pos   Bezeichnung                     Menge   Einzelpreis        Betrag
+------------------------------------------------------------------------------
+1     Schutzhandschuhe (Paar)            24             5,37 €       128,88 €
+2     Laborflasche 1000 ml               11            12,93 €       142,23 €
+3     Ordner, breit, blau                 5             4,16 €        20,80 €
+4     Flyer DIN lang (1.000 Stk.)         1           133,27 €       133,27 €
+5     Kopierpapier A4 (5 Pakete)          3            25,16 €        75,48 €
+------------------------------------------------------------------------------
+                                      Zwischensumme                   500,66 €
+                                      MwSt. 19 %                       95,13 €
+                                      Gesamtbetrag (EUR)              595,79 €
+
+IBAN: DE00 0000 0000 0000 0000 00 · Bitte Rechnungsnummer angeben.

@@ -1,0 +1,20 @@
+{
+  "invoice_number": "RE-2026-0774M",
+  "supplier_name": "Moosbach Laborgeräte AG",
+  "invoice_date": "2026-03-03",
+  "due_date": null,
+  "po_number": "4500883474",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Laboratory centrifuge rotor", "quantity": 1, "unit_price": 1033.81, "amount": 1033.81},
+    {"description": "Pallet freight, Hamburg-Lyon", "quantity": 2, "unit_price": 408.41, "amount": 816.82},
+    {"description": "Customs documentation fee", "quantity": 1, "unit_price": 78.78, "amount": 78.78},
+    {"description": "Printed catalogues (250)", "quantity": 3, "unit_price": 433.6, "amount": 1300.8}
+  ],
+  "subtotal": 3230.21,
+  "tax": 613.74,
+  "total": 3843.95,
+  "payment_terms": "Payment within 30 days",
+  "calculated_total": 3843.95,
+  "conflict_detected": false
+}

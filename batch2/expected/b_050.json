@@ -1,0 +1,18 @@
+{
+  "invoice_number": "SL-3663",
+  "supplier_name": "Silverpine Logistics Inc.",
+  "invoice_date": "2026-03-10",
+  "due_date": "2026-05-09",
+  "po_number": "PO-91411",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Vinyl banner, 3x8 ft", "quantity": 1, "unit_price": 118.29, "amount": 118.29},
+    {"description": "Window decal, custom", "quantity": 1, "unit_price": 24.1, "amount": 24.1}
+  ],
+  "subtotal": 142.39,
+  "tax": 13.53,
+  "total": 155.92,
+  "payment_terms": "Net 60",
+  "calculated_total": 155.92,
+  "conflict_detected": false
+}

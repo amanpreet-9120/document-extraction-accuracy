@@ -1,0 +1,17 @@
+{
+  "invoice_number": "MP/2653",
+  "supplier_name": "Marlowe Print & Packaging Ltd",
+  "invoice_date": "2026-08-10",
+  "due_date": "2026-09-09",
+  "po_number": "PO/4632",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Corrugated mailer boxes", "quantity": 258, "unit_price": 1.17, "amount": 301.86}
+  ],
+  "subtotal": 301.86,
+  "tax": 60.37,
+  "total": 362.23,
+  "payment_terms": "Payment within 30 days",
+  "calculated_total": 362.23,
+  "conflict_detected": false
+}

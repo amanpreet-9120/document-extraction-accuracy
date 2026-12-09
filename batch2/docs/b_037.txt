@@ -1,0 +1,16 @@
+Hearthstone Janitorial Co.
+hearthstone-clean.example
+
+Invoice 47N155
+Date: Sep 22, 2026
+
+To: Tidewater Community Clinic
+
+  Service call-out fee                  1 x    $129.47       $129.47
+  Hand soap refill, 1 gal               9 x     $22.36       $201.24
+  Floor cleaning, per visit             4 x    $169.08       $676.32
+  LED panel light, 2x4 ft              21 x     $81.86     $1,719.06
+
+  TOTAL                                                     $2,762.09
+
+Terms: Payable within 7 days

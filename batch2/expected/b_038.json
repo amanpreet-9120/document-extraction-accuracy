@@ -1,0 +1,17 @@
+{
+  "invoice_number": "55C462",
+  "supplier_name": "Goldenrod Bakery & Events",
+  "invoice_date": "2026-07-14",
+  "due_date": null,
+  "po_number": "PO 2678",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Delivery and setup", "quantity": 1, "unit_price": 65.46, "amount": 65.46}
+  ],
+  "subtotal": 65.46,
+  "tax": 0.0,
+  "total": 65.46,
+  "payment_terms": null,
+  "calculated_total": 65.46,
+  "conflict_detected": false
+}

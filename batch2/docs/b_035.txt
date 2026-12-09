@@ -1,0 +1,16 @@
+Tannenhof Druckerei GmbH
+tannenhof-druck.example
+
+Invoice 12M848
+Date: 2 October 2026
+Due: 9 October 2026
+
+To: Fischer & Wendt Architekten
+
+  Laboratory centrifuge rotor           1 x  €1,177.77     €1,177.77
+
+  Net                                                       €1,177.77
+  VAT 0% - reverse charge                                       €0.00
+  TOTAL                                                     €1,177.77
+
+Customer to account for VAT under the reverse charge.

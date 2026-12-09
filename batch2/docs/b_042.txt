@@ -1,0 +1,30 @@
+OSPREY LANE STATIONERS
+2677 Canal Street
+Stonebridge, CO 80918
+billing@ospreylane.example
+
+                                INVOICE
+
+Invoice Number:   OL-4555
+Invoice Date:     October 24, 2026
+Due Date:         November 8, 2026
+PO Number:        PO-16934
+Terms:            Net 15
+
+Bill To:
+  Tidewater Community Clinic
+  1762 Meridian Plaza
+  Fairhaven Ridge, NC 28947
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Ballpoint pens, black (box of 50)    4         $21.35        $85.40
+-----------------------------------------------------------------------
+                                           Subtotal:             $85.40
+                                           Sales Tax (9.5%):      $8.11
+                                           TOTAL (USD):          $93.51
+
+Thank you for your business!
+
+Payment reference: OL-5455

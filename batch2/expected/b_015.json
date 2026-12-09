@@ -1,0 +1,17 @@
+{
+  "invoice_number": "MQX-V194U",
+  "supplier_name": "Kettle Creek Coffee Service",
+  "invoice_date": "2026-08-16",
+  "due_date": "2026-09-30",
+  "po_number": "PO-51984",
+  "currency": "USD",
+  "line_items": [
+    {"description": null, "quantity": 10, "unit_price": 21.8, "amount": 218.0}
+  ],
+  "subtotal": 218.0,
+  "tax": 17.99,
+  "total": 239.59,
+  "payment_terms": "Net 45",
+  "calculated_total": 235.99,
+  "conflict_detected": true
+}

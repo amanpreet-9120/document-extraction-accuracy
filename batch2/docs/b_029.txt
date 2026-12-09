@@ -1,0 +1,23 @@
+ASHCOMBE FACILITIES LTD
+14 Chapel Row
+Ashcombe, Mercia MC9 2LT
+accounts@ashcombe-fm.example
+
+SALES INVOICE
+
+Invoice No:   AF/3920
+Tax point:    04/09/2026
+Customer PO:  PO/6344
+
+To: Callow Hill Veterinary Surgery
+
+Description                         Qty        Unit          Net
+A4 copier paper (box)                13      £32.62      £424.06
+Toner cartridge, black                6      £55.91      £335.46
+Process mapping workshop (day)        1   £1,333.77    £1,333.77
+
+                              Net total                £2,093.29
+                              VAT @ 20%                  £418.66
+                              Total due (GBP)          £2,511.95
+
+Terms: 14 days from date of invoice. Cheques payable to Ashcombe Facilities Ltd.

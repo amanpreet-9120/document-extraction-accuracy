@@ -1,0 +1,11 @@
+Goldenrod Bakery & Events
+goldenrod-events.example
+
+Invoice 76C283
+Date: Jan 31, 2026
+
+To: Tidewater Community Clinic
+
+For: Services as agreed, January 2026
+
+Total due: $392.75

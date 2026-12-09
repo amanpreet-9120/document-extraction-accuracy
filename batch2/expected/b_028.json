@@ -1,0 +1,18 @@
+{
+  "invoice_number": "RE-2026-0632T",
+  "supplier_name": "Tannenhof Druckerei GmbH",
+  "invoice_date": "2026-08-23",
+  "due_date": "2026-09-22",
+  "po_number": "4500850891",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Laborflasche 1000 ml", "quantity": 17, "unit_price": 9.48, "amount": 161.16},
+    {"description": "Ordner, breit, blau", "quantity": 15, "unit_price": 3.21, "amount": 48.15}
+  ],
+  "subtotal": 209.31,
+  "tax": 39.77,
+  "total": 249.08,
+  "payment_terms": "Zahlungsziel 30 Tage",
+  "calculated_total": 249.08,
+  "conflict_detected": false
+}

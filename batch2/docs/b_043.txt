@@ -1,0 +1,31 @@
+COPPERLINE ELECTRICAL LLC
+2132 Meridian Plaza
+Red Mesa, AZ 85912
+billing@copperline-electric.example
+
+                                INVOICE
+
+Invoice Number:   CE-111
+Invoice Date:     10/08/2026
+Due Date:         11/07/2026
+PO Number:        PO-65186
+Terms:            Net 30
+
+Bill To:
+  Summit Hollow Credit Union
+  1224 Harbor View Road
+  Stonebridge, CO 80935
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ HVAC filter replacement              9         $34.06       $306.54
+ Service call-out fee                 1        $124.17       $124.17
+-----------------------------------------------------------------------
+                                           Subtotal:            $430.71
+                                           Sales Tax (8.25%):    $35.53
+                                           TOTAL (USD):         $466.24
+
+Thank you for your business!
+
+Payment reference: CE-111

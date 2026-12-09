@@ -1,0 +1,17 @@
+{
+  "invoice_number": "BI-6276",
+  "supplier_name": "Bluegill Industrial Supply Inc.",
+  "invoice_date": "2026-05-16",
+  "due_date": "2026-06-30",
+  "po_number": "PO-12249",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Ballpoint pens, black (box of 50)", "quantity": 4, "unit_price": 20.17, "amount": 80.68}
+  ],
+  "subtotal": 80.68,
+  "tax": 5.85,
+  "total": 86.53,
+  "payment_terms": "Net 45",
+  "calculated_total": 86.53,
+  "conflict_detected": false
+}

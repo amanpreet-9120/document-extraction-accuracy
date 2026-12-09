@@ -1,0 +1,32 @@
+BRISTLECONE DATA SYSTEMS LLC
+1052 Commerce Drive
+Fairhaven Ridge, NC 28977
+billing@bristlecone-data.example
+
+                                INVOICE
+
+Invoice Number:   BD-898
+Invoice Date:     23 March 2026
+Due Date:         22 April 2026
+PO Number:        PO-79237
+Terms:            Net 30
+
+Bill To:
+  Wrenfield Middle School
+  225 Commerce Drive
+  Millbrook Falls, MN 55996
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ On-site support (hours)              3        $122.84       $368.52
+ 27-inch monitor                      5        $250.12     $1,250.60
+ Wireless keyboard and mouse         14         $61.92       $866.88
+-----------------------------------------------------------------------
+                                           Subtotal:          $2,486.00
+                                           Sales Tax (9.5%):    $236.17
+                                           TOTAL (USD):       $2,722.17
+
+Thank you for your business!
+
+Payment reference: BD-7898

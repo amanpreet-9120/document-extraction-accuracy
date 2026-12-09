@@ -1,0 +1,28 @@
+ELM STREET PRINT WORKS
+2142 Juniper Court
+Willow Bend, TX 79957
+billing@elmstreet-print.example
+
+                                INVOICE
+
+Invoice Number:   ES-9635
+Invoice Date:     17 October 2026
+Due Date:         16 November 2026
+PO Number:        PO-99762
+Terms:            Net 30
+
+Bill To:
+  Ravenwood Veterinary Group
+  2653 Mill Lane
+  Port Alder, WA 98920
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Window decal, custom                11         $45.00       $495.00
+-----------------------------------------------------------------------
+                                           Subtotal:            $495.00
+                                           Sales Tax (8.875%):   $43.93
+                                           TOTAL (USD):         $538.93
+
+Thank you for your business!

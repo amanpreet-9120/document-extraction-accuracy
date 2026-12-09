@@ -1,0 +1,22 @@
+HOLLIN & PIKE LTD
+22 Weaver Street
+Lowmoor, Northria NR6 1DE
+accounts@hollinpike.example
+
+SALES INVOICE
+
+Invoice No:   HP/1582
+Tax point:    16/06/2026
+Due:          30/06/2026
+Customer PO:  PO/8829
+
+To: Bramblewood Primary School
+
+Description                         Qty        Unit          Net
+Sandwich platter (serves 10)          3      £44.23      £132.69
+
+                              Net total                  £132.69
+                              VAT @ 20%                   £26.54
+                              Total due (GBP)            £159.32
+
+Terms: Payment within 14 days. Cheques payable to Hollin & Pike Ltd.

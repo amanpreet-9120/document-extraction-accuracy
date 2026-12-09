@@ -1,0 +1,19 @@
+{
+  "invoice_number": "GP-3295",
+  "supplier_name": "Granite Peak IT Services LLC",
+  "invoice_date": "2026-07-19",
+  "due_date": "2026-08-18",
+  "po_number": "PO-67574",
+  "currency": "USD",
+  "line_items": [
+    {"description": null, "quantity": 6, "unit_price": 27.97, "amount": 167.82},
+    {"description": "Software licence, annual seat", "quantity": 18, "unit_price": 179.94, "amount": 3238.92},
+    {"description": "Network switch, 24-port", "quantity": 3, "unit_price": 355.37, "amount": 1066.11}
+  ],
+  "subtotal": 4472.85,
+  "tax": 290.74,
+  "total": 4763.59,
+  "payment_terms": "Net 30",
+  "calculated_total": 4763.59,
+  "conflict_detected": false
+}

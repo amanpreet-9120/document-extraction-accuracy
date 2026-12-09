@@ -1,0 +1,20 @@
+{
+  "invoice_number": "13C525",
+  "supplier_name": "Boulder Ridge Office Outfitters",
+  "invoice_date": "2026-10-11",
+  "due_date": "2026-10-25",
+  "po_number": "PO 7656",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Filing cabinet, 3-drawer", "quantity": null, "unit_price": null, "amount": 423.74},
+    {"description": "Ergonomic task chair", "quantity": null, "unit_price": null, "amount": 1341.35},
+    {"description": "Stapler, heavy duty", "quantity": null, "unit_price": null, "amount": 61.64},
+    {"description": "Sticky notes, assorted (24 pads)", "quantity": null, "unit_price": null, "amount": 134.46}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 1961.19,
+  "payment_terms": null,
+  "calculated_total": 1961.19,
+  "conflict_detected": false
+}

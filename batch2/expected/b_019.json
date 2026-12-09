@@ -1,0 +1,22 @@
+{
+  "invoice_number": "WJV-4KI9K",
+  "supplier_name": "Meadowlark Scientific Supply",
+  "invoice_date": "2026-10-03",
+  "due_date": "2026-11-02",
+  "po_number": "PO-75234",
+  "currency": "USD",
+  "line_items": [
+    {"description": "pH buffer solution, 500 mL", "quantity": 4, "unit_price": 20.56, "amount": 82.24},
+    {"description": "Microcentrifuge tubes (500)", "quantity": 9, "unit_price": 36.45, "amount": 328.05},
+    {"description": null, "quantity": 11, "unit_price": 8.83, "amount": 97.13},
+    {"description": "Safety goggles, anti-fog", "quantity": 7, "unit_price": 13.22, "amount": 92.54},
+    {"description": "Nitrile gloves, M (box of 100)", "quantity": 12, "unit_price": 16.19, "amount": 194.28},
+    {"description": "Lab coat, white, size L", "quantity": 12, "unit_price": 31.23, "amount": 374.76}
+  ],
+  "subtotal": 1169.0,
+  "tax": 70.14,
+  "total": 1239.14,
+  "payment_terms": "Net 30",
+  "calculated_total": 1239.14,
+  "conflict_detected": false
+}

@@ -1,0 +1,20 @@
+{
+  "invoice_number": "CE-7058",
+  "supplier_name": "Copperline Electrical LLC",
+  "invoice_date": "2026-08-17",
+  "due_date": "2026-09-16",
+  "po_number": "PO-66114",
+  "currency": "USD",
+  "line_items": [
+    {"description": null, "quantity": 9, "unit_price": 40.27, "amount": 362.43},
+    {"description": "Electrician labour (hours)", "quantity": 16, "unit_price": 96.26, "amount": 1540.16},
+    {"description": "Service call-out fee", "quantity": 1, "unit_price": 98.99, "amount": 98.99},
+    {"description": "Hand soap refill, 1 gal", "quantity": 4, "unit_price": 16.01, "amount": 64.04}
+  ],
+  "subtotal": 2065.62,
+  "tax": 123.94,
+  "total": 2189.56,
+  "payment_terms": "Net 30",
+  "calculated_total": 2189.56,
+  "conflict_detected": false
+}

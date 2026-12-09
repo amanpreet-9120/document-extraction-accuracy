@@ -1,0 +1,31 @@
+GRANITE PEAK IT SERVICES LLC
+2204 Kestrel Parkway
+Millbrook Falls, MN 55915
+billing@granitepeak-it.example
+
+                                INVOICE
+
+Invoice Number:   GP-38863
+Invoice Date:     August 22, 2026
+Due Date:         September 6, 2026
+PO Number:        PO-69615
+Terms:            Net 15
+
+Bill To:
+  Harrow & Finch Architects
+  2476 Kestrel Parkway
+  Port Alder, WA 98926
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Wireless keyboard and mouse          2         $78.80       $157.60
+ Laptop docking station               3        $205.86       $617.58
+-----------------------------------------------------------------------
+                                           Subtotal:            $775.18
+                                           Sales Tax (7.25%):    $56.20
+                                           TOTAL (USD):         $831.38
+
+Thank you for your business!
+
+Payment reference: GP-3863

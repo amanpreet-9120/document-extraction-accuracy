@@ -1,0 +1,33 @@
+COPPERLINE ELECTR1CAL L1C
+1965 Kestrel Parkway
+Lakeport, OH. 43915
+billing@copperli,ne-electric.example
+
+
+                                I NVOICE
+Invoice Number:   CE-7O58
+
+Invoice Date:     08/17/2026
+Due Date:         09/16/2026
+PO Number:        PO-66114
+Terms: Net 30
+
+
+
+Bill To:
+  Thistledown Dental Care
+  2229 Mill Lane
+  Willow Bend;, TX 79951
+---- -------------------------._---------------------------------------
+ Description                         Qty ^    Unit Price        Amount
+
+-----------------------------------------------------------------------
+ [illegible]                          9         $40.27       $362.43
+|Electrician labour (hours)          16         $96.26     $1,540.16
+ Service call-out fee                 1         $98.99        $98.99
+ Hand soap refill, 1 gal              4         $16.01        $64.04
+-----------------------------------------------------------------------
+                                           Subtotal:          $2,065.62
+                                           Sales Tax (6%):      $123.94
+                                           TOTAL (USD):       $2,189.56
+Th|ank you for your business!

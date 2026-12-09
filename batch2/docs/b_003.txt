@@ -1,0 +1,30 @@
+COPPERLINE ELECTRICAL LLC
+62 Commerce Drive
+Fairhaven Ridge, NC 28939
+billing@copperline-electric.example
+
+                                INVOICE
+
+Invoice Number:   CE-8977
+Invoice Date:     15 May 2026
+Due Date:         14 June 2026
+PO Number:        PO-86834
+Terms:            Net 30
+
+Bill To:
+  Quillfeather Publishing Inc.
+  2189 Kestrel Parkway
+  Stonebridge, CO 80917
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ HVAC filter replacement              2         $37.85        $75.70
+ Paper towels (case of 12)            8         $44.72       $357.76
+ Hand soap refill, 1 gal              7         $14.91       $104.37
+-----------------------------------------------------------------------
+                                           Subtotal:            $537.83
+                                           Sales Tax (7.25%):    $38.99
+                                           TOTAL (USD):         $576.82
+
+Thank you for your business!

@@ -1,0 +1,20 @@
+{
+  "invoice_number": "BR-1763",
+  "supplier_name": "Boulder Ridge Office Outfitters",
+  "invoice_date": "2026-06-07",
+  "due_date": "2026-06-22",
+  "po_number": "PO-53355",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Stapler, heavy duty", "quantity": 6, "unit_price": 21.74, "amount": 130.44},
+    {"description": "Filing cabinet, 3-drawer", "quantity": 3, "unit_price": 215.29, "amount": 645.87},
+    {"description": "Ballpoint pens, black (box of 50)", "quantity": 2, "unit_price": 16.55, "amount": 33.1},
+    {"description": "Whiteboard markers (set of 12)", "quantity": 10, "unit_price": 13.97, "amount": 139.7}
+  ],
+  "subtotal": 949.11,
+  "tax": 78.3,
+  "total": 1027.41,
+  "payment_terms": "Net 15",
+  "calculated_total": 1027.41,
+  "conflict_detected": false
+}

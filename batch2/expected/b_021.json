@@ -1,0 +1,19 @@
+{
+  "invoice_number": "RE-2026-0887M",
+  "supplier_name": "Moosbach Laborgeräte AG",
+  "invoice_date": "2026-01-10",
+  "due_date": null,
+  "po_number": "4500336695",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Montagearbeiten (Std.)", "quantity": 8, "unit_price": 94.46, "amount": 755.68},
+    {"description": "Flyer DIN lang (1.000 Stk.)", "quantity": 3, "unit_price": 157.57, "amount": 472.71},
+    {"description": "Laborflasche 1000 ml", "quantity": 6, "unit_price": 10.09, "amount": 60.54}
+  ],
+  "subtotal": 1288.93,
+  "tax": 244.9,
+  "total": 1533.83,
+  "payment_terms": "Zahlungsziel 30 Tage",
+  "calculated_total": 1533.83,
+  "conflict_detected": false
+}

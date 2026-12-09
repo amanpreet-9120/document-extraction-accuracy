@@ -1,0 +1,18 @@
+{
+  "invoice_number": "GP-3863",
+  "supplier_name": "Granite Peak IT Services LLC",
+  "invoice_date": "2026-08-22",
+  "due_date": "2026-09-06",
+  "po_number": "PO-69615",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Wireless keyboard and mouse", "quantity": 2, "unit_price": 78.8, "amount": 157.6},
+    {"description": "Laptop docking station", "quantity": 3, "unit_price": 205.86, "amount": 617.58}
+  ],
+  "subtotal": 775.18,
+  "tax": 56.2,
+  "total": 831.38,
+  "payment_terms": "Net 15",
+  "calculated_total": 831.38,
+  "conflict_detected": false
+}

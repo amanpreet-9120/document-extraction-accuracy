@@ -1,0 +1,35 @@
+BLUEGILL INDUSTRIAL SUPPLY INC.
+2798 Commerce Drive
+Lakeport, OH 43922
+billing@bluegill-supply.example
+
+                                INVOICE
+
+Invoice Number:   BI-78993
+Invoice Date:     July 21, 2026
+Due Date:         September 19, 2026
+PO Number:        PO-87943
+Terms:            Net 60
+
+Bill To:
+  Summit Hollow Credit Union
+  2914 Orchard Way
+  Willow Bend, TX 79920
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Sticky notes, assorted (24 pads)     7         $14.51       $101.57
+ Filing cabinet, 3-drawer             3        $218.10       $654.30
+ Ergonomic task chair                 3        $278.31       $834.93
+ Desk organiser, bamboo               6         $25.33       $151.98
+ Stapler, heavy duty                  3         $34.54       $103.62
+ Ballpoint pens, black (box of 50)    7         $17.01       $119.07
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,965.47
+                                           Sales Tax (7%):      $137.58
+                                           TOTAL (USD):       $2,103.05
+
+Thank you for your business!
+
+Payment reference: BI-7893

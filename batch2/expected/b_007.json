@@ -1,0 +1,20 @@
+{
+  "invoice_number": "OL-8450",
+  "supplier_name": "Osprey Lane Stationers",
+  "invoice_date": "2026-01-11",
+  "due_date": "2026-02-10",
+  "po_number": "PO-81494",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Filing cabinet, 3-drawer", "quantity": 1, "unit_price": 187.72, "amount": 187.72},
+    {"description": "Stapler, heavy duty", "quantity": 3, "unit_price": 29.57, "amount": 88.71},
+    {"description": "Desk organiser, bamboo", "quantity": 9, "unit_price": 25.68, "amount": 231.12},
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 6, "unit_price": 41.51, "amount": 249.06}
+  ],
+  "subtotal": 756.61,
+  "tax": 49.18,
+  "total": 805.79,
+  "payment_terms": "Net 30",
+  "calculated_total": 805.79,
+  "conflict_detected": false
+}

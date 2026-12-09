@@ -1,0 +1,21 @@
+{
+  "invoice_number": "RE-2026-0846T",
+  "supplier_name": "Tannenhof Druckerei GmbH",
+  "invoice_date": "2026-05-17",
+  "due_date": "2026-06-16",
+  "po_number": "4500189396",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Schutzhandschuhe (Paar)", "quantity": 24, "unit_price": 5.37, "amount": 128.88},
+    {"description": "Laborflasche 1000 ml", "quantity": 11, "unit_price": 12.93, "amount": 142.23},
+    {"description": "Ordner, breit, blau", "quantity": 5, "unit_price": 4.16, "amount": 20.8},
+    {"description": "Flyer DIN lang (1.000 Stk.)", "quantity": 1, "unit_price": 133.27, "amount": 133.27},
+    {"description": "Kopierpapier A4 (5 Pakete)", "quantity": 3, "unit_price": 25.16, "amount": 75.48}
+  ],
+  "subtotal": 500.66,
+  "tax": 95.13,
+  "total": 595.79,
+  "payment_terms": "Zahlungsziel 30 Tage",
+  "calculated_total": 595.79,
+  "conflict_detected": false
+}

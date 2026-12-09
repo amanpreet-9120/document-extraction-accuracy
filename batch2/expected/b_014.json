@@ -1,0 +1,20 @@
+{
+  "invoice_number": "BR-3359",
+  "supplier_name": "Boulder Ridge Office Outfitters",
+  "invoice_date": "2026-04-04",
+  "due_date": "2026-05-19",
+  "po_number": "PO-44497",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Ballpoint pens, black (box of 50)", "quantity": 3, "unit_price": 21.72, "amount": 65.16},
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 6, "unit_price": 46.0, "amount": 276.0},
+    {"description": "Whiteboard markers (set of 12)", "quantity": 10, "unit_price": 16.34, "amount": 163.4},
+    {"description": null, "quantity": 2, "unit_price": 186.78, "amount": 373.56}
+  ],
+  "subtotal": 878.12,
+  "tax": 77.93,
+  "total": 956.05,
+  "payment_terms": "Net 45",
+  "calculated_total": 956.05,
+  "conflict_detected": false
+}

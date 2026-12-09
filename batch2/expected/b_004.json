@@ -1,0 +1,21 @@
+{
+  "invoice_number": "NT-5713",
+  "supplier_name": "Northbrook Tool & Fastener Co.",
+  "invoice_date": "2026-09-11",
+  "due_date": "2026-10-11",
+  "po_number": "PO-66920",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Service call-out fee", "quantity": 1, "unit_price": 132.78, "amount": 132.78},
+    {"description": "Electrician labour (hours)", "quantity": 2, "unit_price": 85.41, "amount": 170.82},
+    {"description": "Hex bolts M10 (box of 100)", "quantity": 2, "unit_price": 23.66, "amount": 47.32},
+    {"description": "Paper towels (case of 12)", "quantity": 5, "unit_price": 33.42, "amount": 167.1},
+    {"description": "Hand soap refill, 1 gal", "quantity": 6, "unit_price": 18.35, "amount": 110.1}
+  ],
+  "subtotal": 628.12,
+  "tax": 50.25,
+  "total": 678.37,
+  "payment_terms": "Net 30",
+  "calculated_total": 678.37,
+  "conflict_detected": false
+}

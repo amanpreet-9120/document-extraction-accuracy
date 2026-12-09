@@ -1,0 +1,22 @@
+{
+  "invoice_number": "JB-6524",
+  "supplier_name": "Juniper Bolt Solutions LLC",
+  "invoice_date": "2026-10-15",
+  "due_date": "2026-11-14",
+  "po_number": "PO-66444",
+  "currency": "USD",
+  "line_items": [
+    {"description": "27-inch monitor", "quantity": 2, "unit_price": 220.08, "amount": 440.16},
+    {"description": "Software licence, annual seat", "quantity": 11, "unit_price": 163.45, "amount": 1797.95},
+    {"description": "Laptop docking station", "quantity": 2, "unit_price": 263.17, "amount": 526.34},
+    {"description": "On-site support (hours)", "quantity": 1, "unit_price": 102.59, "amount": 102.59},
+    {"description": "Cat6 patch cable, 3 ft (10)", "quantity": 6, "unit_price": 20.44, "amount": 122.64},
+    {"description": "Wireless keyboard and mouse", "quantity": 3, "unit_price": 77.35, "amount": 232.05}
+  ],
+  "subtotal": 3221.73,
+  "tax": 193.3,
+  "total": 3451.03,
+  "payment_terms": "Net 30",
+  "calculated_total": 3415.03,
+  "conflict_detected": true
+}

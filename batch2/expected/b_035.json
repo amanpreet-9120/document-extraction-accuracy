@@ -1,0 +1,17 @@
+{
+  "invoice_number": "12M848",
+  "supplier_name": "Tannenhof Druckerei GmbH",
+  "invoice_date": "2026-10-02",
+  "due_date": "2026-10-09",
+  "po_number": null,
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Laboratory centrifuge rotor", "quantity": 1, "unit_price": 1177.77, "amount": 1177.77}
+  ],
+  "subtotal": 1177.77,
+  "tax": 0.0,
+  "total": 1177.77,
+  "payment_terms": null,
+  "calculated_total": 1177.77,
+  "conflict_detected": false
+}

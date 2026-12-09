@@ -1,0 +1,34 @@
+BRI5TLECONE. DATA SYSTEMS LLC
+2575 Orchard W~ay
+Millbrook Falls, MN° 55945
+
+
+billing@bristlecone-data.example
+                                INV0ICE
+
+Invoice Number:   BD-74O7
+Invoice Date:     17 November 2026
+Due Date:         1 January 2027
+PO Number:         PO-14575
+Terms:            Net 45
+
+Bill To:
+  Thistledown Dental Care
+  1185 Mill Lane
+  Willow Bend, TX 79978
+
+
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+----------------_----.-------~-----------------------------------------
+
+
+ [illegible]                         13         $61.05       $793.65
+:27-inch monitor                      4        $303.60     $1,214.40
+ Network switch, 24-port              3        $418.97     $1,256.91
+-----------------------------------------------------------------------
+                                           Subtotal:          $3,264.96
+                                           Sales Tax (7.25%):   $236.71
+                                           TOTAL (USD):       $3,501.67
+Thank you fo;r your business!
