@@ -1,0 +1,14 @@
+{
+  "source_run": "runs/batch-20261209-113924.json",
+  "note": "Disputed strict errors where the model's reading is defensible and the key reflects a generator convention. The 6 noisy invoice-number errors (b_012, b_014, b_015, b_017, b_018, b_019) are real errors and are deliberately not listed.",
+  "cases": [
+    {"file": "b_034.txt", "field": "po_number", "reason": "Document prints 'Your ref: PO 2101'; model returned '2101', dropping the 'PO ' label prefix. Same reference, different convention.", "decision": "accept_model_reading"},
+    {"file": "b_036.txt", "field": "po_number", "reason": "Document prints 'Your ref: PO 4515'; model returned '4515', dropping the 'PO ' label prefix. Same reference, different convention.", "decision": "accept_model_reading"},
+    {"file": "b_038.txt", "field": "po_number", "reason": "Document prints 'Your ref: PO 3852'; model returned '3852', dropping the 'PO ' label prefix. Same reference, different convention.", "decision": "accept_model_reading"},
+    {"file": "b_040.txt", "field": "po_number", "reason": "Document prints 'Your ref: PO 7708'; model returned '7708', dropping the 'PO ' label prefix. Same reference, different convention.", "decision": "accept_model_reading"},
+    {"file": "b_036.txt", "field": "line_items", "reason": "Total-only invoice ('For: ...' plus 'Total due'). No line amount is printed, so returning no line items is a defensible reading; the key's single line with amount = total is a generator convention.", "decision": "accept_model_reading"},
+    {"file": "b_039.txt", "field": "line_items", "reason": "Total-only invoice ('For: ...' plus 'Total due'). No line amount is printed, so returning no line items is a defensible reading; the key's single line with amount = total is a generator convention.", "decision": "accept_model_reading"},
+    {"file": "b_036.txt", "field": "calculated_total", "reason": "Follows from the line_items dispute: with no line items read, null calculated_total is consistent with the model's reading.", "decision": "accept_model_reading"},
+    {"file": "b_039.txt", "field": "calculated_total", "reason": "Follows from the line_items dispute: with no line items read, null calculated_total is consistent with the model's reading.", "decision": "accept_model_reading"}
+  ]
+}
