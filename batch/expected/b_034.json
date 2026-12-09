@@ -1,0 +1,18 @@
+{
+  "invoice_number": "66A229",
+  "supplier_name": "Bluegill Industrial Supply Inc.",
+  "invoice_date": "2026-11-08",
+  "due_date": "2026-12-08",
+  "po_number": "PO 2101",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Sticky notes, assorted (24 pads)", "quantity": 8, "unit_price": 11.83, "amount": 94.64},
+    {"description": "Stapler, heavy duty", "quantity": 5, "unit_price": 22.13, "amount": 110.65}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 205.92,
+  "payment_terms": null,
+  "calculated_total": 205.29,
+  "conflict_detected": true
+}

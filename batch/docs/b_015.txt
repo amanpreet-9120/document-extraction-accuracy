@@ -1,0 +1,31 @@
+OSPREY 'LANE STAT1ONER5
+1202 Harbor View Road
+
+Willow Bend, TX 79939
+billing@ospreylane.example
+
+                                INVO ICE
+
+Invoice Number:   OL-B438
+Invoice Date:     16 May 2026
+
+Due Date:         31 May 2026
+PO Number:        PO-69048
+
+Terms:            Net 15
+
+Bill To:
+  Westbrook Youth Theatre
+  290|5 Orchard Way
+  Red Me'sa, AZ 85999
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+--------------------_---------------------_----------------------------
+ [illegible]                          9         $20.75       $186.75
+ Ballpoint pens, black (box of 50)    3         $15.02        $45.06
+.-------------_------------------------------------_------------- -----
+                                           Subtotal:            $231.81
+                                           Sales Tax (8.875%):   $20.57
+                                           TOTAL (USD):         $252.38
+Than,k you for your business!

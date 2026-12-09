@@ -1,0 +1,17 @@
+{
+  "invoice_number": "RO/8489",
+  "supplier_name": "Redfern Office Supplies Ltd",
+  "invoice_date": "2026-08-05",
+  "due_date": "2026-08-19",
+  "po_number": "PO/2029",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Corrugated mailer boxes", "quantity": 172, "unit_price": 1.48, "amount": 254.56}
+  ],
+  "subtotal": 254.56,
+  "tax": 50.91,
+  "total": 305.47,
+  "payment_terms": "14 days from date of invoice",
+  "calculated_total": 305.47,
+  "conflict_detected": false
+}

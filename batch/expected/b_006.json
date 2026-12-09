@@ -1,0 +1,21 @@
+{
+  "invoice_number": "BI-9837",
+  "supplier_name": "Bluegill Industrial Supply Inc.",
+  "invoice_date": "2026-09-29",
+  "due_date": "2026-10-14",
+  "po_number": "PO-26828",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Sticky notes, assorted (24 pads)", "quantity": 6, "unit_price": 13.95, "amount": 83.7},
+    {"description": "Desk organiser, bamboo", "quantity": 1, "unit_price": 22.45, "amount": 22.45},
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 20, "unit_price": 38.8, "amount": 776.0},
+    {"description": "Filing cabinet, 3-drawer", "quantity": 1, "unit_price": 204.95, "amount": 204.95},
+    {"description": "Stapler, heavy duty", "quantity": 4, "unit_price": 20.4, "amount": 81.6}
+  ],
+  "subtotal": 1168.7,
+  "tax": 81.81,
+  "total": 1250.51,
+  "payment_terms": "Net 15",
+  "calculated_total": 1250.51,
+  "conflict_detected": false
+}

@@ -1,0 +1,17 @@
+{
+  "invoice_number": "RE-2026-0661M",
+  "supplier_name": "Moosbach Laborgeräte AG",
+  "invoice_date": "2026-08-18",
+  "due_date": "2026-09-17",
+  "po_number": "4500862560",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Pallet freight, Hamburg-Lyon", "quantity": 3, "unit_price": 415.33, "amount": 1245.99}
+  ],
+  "subtotal": 1245.99,
+  "tax": 236.74,
+  "total": 1842.73,
+  "payment_terms": "Payment within 30 days",
+  "calculated_total": 1482.73,
+  "conflict_detected": true
+}

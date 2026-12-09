@@ -1,0 +1,25 @@
+REDFERN OFFICE SUPPLIES LTD
+Brook House, 9 Mill Road
+Redfern, Anglia AG3 5RW
+accounts@redfern-office.example
+
+SALES INVOICE
+
+Invoice No:   RO/2698
+Tax point:    17/09/2026
+Due:          17/10/2026
+Customer PO:  PO/6447
+
+To: Fenwick & Shaw Solicitors LLP
+
+Description                         Qty        Unit          Net
+Corrugated mailer boxes             179       £1.90      £340.10
+A4 copier paper (box)                 2      £30.15       £60.30
+Sandwich platter (serves 10)          1      £41.06       £41.06
+Office deep clean (per visit)         2     £245.04      £490.08
+
+                              Net total                  £931.54
+                              VAT @ 20%                  £186.31
+                              Total due (GBP)          £1,117.85
+
+Terms: Payment within 30 days. Cheques payable to Redfern Office Supplies Ltd.

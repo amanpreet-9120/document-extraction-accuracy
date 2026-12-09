@@ -1,0 +1,20 @@
+{
+  "invoice_number": "47E556",
+  "supplier_name": "Marlowe Print & Packaging Ltd",
+  "invoice_date": "2026-06-17",
+  "due_date": null,
+  "po_number": null,
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Office deep clean (per visit)", "quantity": 4, "unit_price": 188.46, "amount": 753.84},
+    {"description": "A4 copier paper (box)", "quantity": 13, "unit_price": 32.79, "amount": 426.27},
+    {"description": "Sandwich platter (serves 10)", "quantity": 4, "unit_price": 39.62, "amount": 158.48},
+    {"description": "Window cleaning, external", "quantity": 3, "unit_price": 69.69, "amount": 209.07}
+  ],
+  "subtotal": 1547.66,
+  "tax": 0.0,
+  "total": 1547.66,
+  "payment_terms": "Net 30",
+  "calculated_total": 1547.66,
+  "conflict_detected": false
+}

@@ -1,0 +1,23 @@
+Moosbach Laborgeräte AG
+Am Bachufer 9 · 88999 Moosbach · Germany
+invoices@moosbach-labor.example
+
+INVOICE
+
+Invoice no.:      RE-2026-0661M
+Invoice date:     18.08.2026
+Due date:         17.09.2026
+Your order no.:   4500862560
+Terms:            Payment within 30 days
+
+Customer: Lindqvist Consulting GmbH
+
+Item  Description                     Qty   Unit price (EUR)   Amount (EUR)
+------------------------------------------------------------------------------
+1     Pallet freight, Hamburg-Lyon        3             415,33       1.245,99
+------------------------------------------------------------------------------
+                                      Net amount                      1.245,99
+                                      VAT 19%                           236,74
+                                      Total amount due (EUR)          1.842,73
+
+Please quote the invoice number with your payment.

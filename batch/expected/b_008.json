@@ -1,0 +1,21 @@
+{
+  "invoice_number": "CE-9834",
+  "supplier_name": "Copperline Electrical LLC",
+  "invoice_date": "2026-03-09",
+  "due_date": "2026-05-08",
+  "po_number": "PO-17944",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Service call-out fee", "quantity": 1, "unit_price": 102.94, "amount": 102.94},
+    {"description": "Electrician labour (hours)", "quantity": 12, "unit_price": 102.65, "amount": 1231.8},
+    {"description": "Hand soap refill, 1 gal", "quantity": 7, "unit_price": 19.08, "amount": 133.56},
+    {"description": "HVAC filter replacement", "quantity": 7, "unit_price": 38.06, "amount": 266.42},
+    {"description": "Hex bolts M10 (box of 100)", "quantity": 6, "unit_price": 19.54, "amount": 117.24}
+  ],
+  "subtotal": 1851.96,
+  "tax": 120.38,
+  "total": 1972.34,
+  "payment_terms": "Net 60",
+  "calculated_total": 1972.34,
+  "conflict_detected": false
+}

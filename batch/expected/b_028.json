@@ -1,0 +1,20 @@
+{
+  "invoice_number": "RO/2698",
+  "supplier_name": "Redfern Office Supplies Ltd",
+  "invoice_date": "2026-09-17",
+  "due_date": "2026-10-17",
+  "po_number": "PO/6447",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Corrugated mailer boxes", "quantity": 179, "unit_price": 1.9, "amount": 340.1},
+    {"description": "A4 copier paper (box)", "quantity": 2, "unit_price": 30.15, "amount": 60.3},
+    {"description": "Sandwich platter (serves 10)", "quantity": 1, "unit_price": 41.06, "amount": 41.06},
+    {"description": "Office deep clean (per visit)", "quantity": 2, "unit_price": 245.04, "amount": 490.08}
+  ],
+  "subtotal": 931.54,
+  "tax": 186.31,
+  "total": 1117.85,
+  "payment_terms": "Payment within 30 days",
+  "calculated_total": 1117.85,
+  "conflict_detected": false
+}

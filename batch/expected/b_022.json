@@ -1,0 +1,20 @@
+{
+  "invoice_number": "RE-2026-0756K",
+  "supplier_name": "Kranichsee Bürobedarf GmbH",
+  "invoice_date": "2026-07-08",
+  "due_date": null,
+  "po_number": "4500603935",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Cordless drill 18V", "quantity": 5, "unit_price": 123.29, "amount": 616.45},
+    {"description": "Laboratory centrifuge rotor", "quantity": 1, "unit_price": 1020.87, "amount": 1020.87},
+    {"description": "Installation labour (hours)", "quantity": 10, "unit_price": 70.66, "amount": 706.6},
+    {"description": "Printed catalogues (250)", "quantity": 3, "unit_price": 318.54, "amount": 955.62}
+  ],
+  "subtotal": 3299.54,
+  "tax": 626.91,
+  "total": 3926.45,
+  "payment_terms": "Payment within 30 days",
+  "calculated_total": 3926.45,
+  "conflict_detected": false
+}

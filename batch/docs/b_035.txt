@@ -1,0 +1,18 @@
+Hafenblick Logistik GmbH
+hafenblick-logistik.example
+
+Invoice 83C642
+Date: 16 August 2026
+Due: 23 August 2026
+
+To: Grünfeld Bio-Markt eG
+
+  Cordless drill 18V                    2 x     €98.29       €196.58
+  Laboratory centrifuge rotor           1 x  €1,011.92     €1,011.92
+  Printed catalogues (250)              4 x    €394.82     €1,579.28
+
+  Net                                                       €2,787.78
+  VAT 0% - reverse charge                                       €0.00
+  TOTAL                                                     €2,787.78
+
+Customer to account for VAT under the reverse charge.

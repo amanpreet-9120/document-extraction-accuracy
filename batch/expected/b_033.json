@@ -1,0 +1,17 @@
+{
+  "invoice_number": "75T867",
+  "supplier_name": "Driftwood Catering Co.",
+  "invoice_date": "2026-07-27",
+  "due_date": null,
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {"description": "Monthly service charge, July 2026", "quantity": null, "unit_price": null, "amount": 3712.06}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 3712.06,
+  "payment_terms": null,
+  "calculated_total": 3712.06,
+  "conflict_detected": false
+}

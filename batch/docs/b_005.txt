@@ -1,0 +1,32 @@
+OSPREY LANE STATIONERS
+2571 Orchard Way
+Cedar Hollow, OR 97991
+billing@ospreylane.example
+
+                                INVOICE
+
+Invoice Number:   OL-7252
+Invoice Date:     2 November 2026
+Due Date:         17 December 2026
+PO Number:        PO-75612
+Terms:            Net 45
+
+Bill To:
+  Harrow & Finch Architects
+  636 Commerce Drive
+  Millbrook Falls, MN 55930
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Ergonomic task chair                 6        $244.73     $1,468.38
+ Filing cabinet, 3-drawer             1        $169.04       $169.04
+ A4 copy paper (box of 5 reams)      15         $39.61       $594.15
+ Sticky notes, assorted (24 pads)     9         $11.53       $103.77
+ Stapler, heavy duty                  6         $33.72       $202.32
+-----------------------------------------------------------------------
+                                           Subtotal:          $2,537.66
+                                           Sales Tax (8%):      $203.01
+                                           TOTAL (USD):       $2,740.67
+
+Thank you for your business!

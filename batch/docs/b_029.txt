@@ -1,0 +1,24 @@
+REDFERN OFFICE SUPPLIES LTD
+Brook House, 9 Mill Road
+Redfern, Anglia AG3 5RW
+accounts@redfern-office.example
+
+SALES INVOICE
+
+Invoice No:   RO/6170
+Tax point:    23/6/2026
+Customer PO:  PO/6080
+
+To: Callow Hill Veterinary Surgery
+
+Description                         Qty        Unit          Net
+Window cleaning, external             1     £102.49      £102.49
+A4 copier paper (box)                 3      £29.50       £88.50
+Packing tape rolls                   18       £3.61       £64.98
+Toner cartridge, black                2      £55.71      £111.42
+
+                              Net total                  £367.39
+                              VAT @ 20%                   £73.48
+                              Total due (GBP)            £440.87
+
+Terms: Payment within 30 days. Cheques payable to Redfern Office Supplies Ltd.

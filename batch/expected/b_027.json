@@ -1,0 +1,19 @@
+{
+  "invoice_number": "RO/9576",
+  "supplier_name": "Redfern Office Supplies Ltd",
+  "invoice_date": "2026-10-02",
+  "due_date": null,
+  "po_number": "PO/6908",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Toner cartridge, black", "quantity": 3, "unit_price": 63.85, "amount": 191.55},
+    {"description": "Corrugated mailer boxes", "quantity": 342, "unit_price": 1.48, "amount": 506.16},
+    {"description": "Process mapping workshop (day)", "quantity": 1, "unit_price": 1006.1, "amount": 1006.1}
+  ],
+  "subtotal": 1703.81,
+  "tax": 340.76,
+  "total": 2044.57,
+  "payment_terms": "Payment within 14 days",
+  "calculated_total": 2044.57,
+  "conflict_detected": false
+}

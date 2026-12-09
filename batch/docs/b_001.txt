@@ -1,0 +1,32 @@
+IRONBARK OFFICE FURNITURE CO.
+1566 Meridian Plaza
+Cedar Hollow, OR 97955
+billing@ironbark-furniture.example
+
+                                INVOICE
+
+Invoice Number:   IO-9279
+Invoice Date:     November 5, 2026
+Due Date:         November 20, 2026
+PO Number:        PO-38221
+Terms:            Net 15
+
+Bill To:
+  Amberline Robotics Inc.
+  2482 Orchard Way
+  Fairhaven Ridge, NC 28915
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Desk organiser, bamboo               4         $24.58        $98.32
+ Sticky notes, assorted (24 pads)    11         $14.34       $157.74
+ Whiteboard markers (set of 12)       1         $14.88        $14.88
+ Ergonomic task chair                 6        $258.24     $1,549.44
+ Filing cabinet, 3-drawer             2        $167.76       $335.52
+-----------------------------------------------------------------------
+                                           Subtotal:          $2,155.90
+                                           Sales Tax (7%):      $150.91
+                                           TOTAL (USD):       $2,306.81
+
+Thank you for your business!

@@ -1,0 +1,22 @@
+REDFERN OFFICE SUPPLIES LTD
+Brook House, 9 Mill Road
+Redfern, Anglia AG3 5RW
+accounts@redfern-office.example
+
+SALES INVOICE
+
+Invoice No:   RO/8489
+Tax point:    05/08/2026
+Due:          19/08/2026
+Customer PO:  PO/2029
+
+To: Northgate Rowing Club
+
+Description                         Qty        Unit          Net
+Corrugated mailer boxes             172       £1.48      £254.56
+
+                              Net total                  £254.56
+                              VAT @ 20%                   £50.91
+                              Total due (GBP)            £305.47
+
+Terms: 14 days from date of invoice. Cheques payable to Redfern Office Supplies Ltd.

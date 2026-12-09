@@ -1,0 +1,13 @@
+Hearthstone Janitorial Co.
+hearthstone-clean.example
+
+Invoice 67C830
+Date: Mar 11, 2026
+
+To: Quillfeather Publishing Inc.
+
+  HVAC filter replacement              11 x     $35.61       $391.71
+
+  TOTAL                                                       $391.71
+
+Terms: Payable within 7 days

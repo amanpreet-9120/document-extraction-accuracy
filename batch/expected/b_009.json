@@ -1,0 +1,20 @@
+{
+  "invoice_number": "SL-7912",
+  "supplier_name": "Saltmarsh Lab Glass Co.",
+  "invoice_date": "2026-04-04",
+  "due_date": "2026-05-04",
+  "po_number": "PO-62565",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Pipette tips 200uL (rack of 96)", "quantity": 2, "unit_price": 8.6, "amount": 17.2},
+    {"description": "Nitrile gloves, M (box of 100)", "quantity": 4, "unit_price": 13.92, "amount": 55.68},
+    {"description": "Microcentrifuge tubes (500)", "quantity": 3, "unit_price": 32.82, "amount": 98.46},
+    {"description": "Safety goggles, anti-fog", "quantity": 17, "unit_price": 13.67, "amount": 232.39}
+  ],
+  "subtotal": 403.73,
+  "tax": 29.27,
+  "total": 433.0,
+  "payment_terms": "Net 30",
+  "calculated_total": 433.0,
+  "conflict_detected": false
+}

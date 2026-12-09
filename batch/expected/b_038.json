@@ -1,0 +1,19 @@
+{
+  "invoice_number": "48C828",
+  "supplier_name": "Driftwood Catering Co.",
+  "invoice_date": "2026-10-05",
+  "due_date": null,
+  "po_number": "PO 3852",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Fruit tray, large", "quantity": 2, "unit_price": 47.68, "amount": 95.36},
+    {"description": "Coffee service, half day", "quantity": 2, "unit_price": 85.47, "amount": 170.94},
+    {"description": "Lunch buffet, per person", "quantity": 9, "unit_price": 18.19, "amount": 163.71}
+  ],
+  "subtotal": 430.01,
+  "tax": 0.0,
+  "total": 430.01,
+  "payment_terms": null,
+  "calculated_total": 430.01,
+  "conflict_detected": false
+}

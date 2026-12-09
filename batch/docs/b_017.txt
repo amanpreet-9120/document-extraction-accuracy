@@ -1,0 +1,36 @@
+KETT^LE CREEK C0FFEE SERV1CE
+2493 Foundry Ave,nue
+Port Alder, WA ,98946
+billing|@kettlecreek-coffee.example
+                                INVOICE
+
+Invoice Number:   YQF-3M4E1
+Invoice Date:     4 June 2026
+Due Date:         4 July 2026
+PO Number: PO-45976
+Terms:            Net 30
+
+Bill To:
+  Larks|pur Design Studio
+
+
+  2496 Commerce Drive
+  Millbrook Falls, MN 5593|8
+---- _-------------------------------- --------------------------------
+ Description                         Qty     Unit Price        Amount
+------------.------ --------------------------------_~--------_-------~
+ [illegible]                          1         $58.42        $58.42
+
+
+ Bottled water (case of 24)           6         $14.87        $89.22
+ Lunch buffet, per person            26         $21.66       $563.16
+|Coffee service, half day             3         $46.79       $140.37
+-----------------------------------------------------------------------
+
+                                           Subtotal:            $851.17
+                                           Sales Tax (8.875%):   $75.54
+                                           TOTAL (USD):         $926.71
+
+
+Thank you for your. business!
+

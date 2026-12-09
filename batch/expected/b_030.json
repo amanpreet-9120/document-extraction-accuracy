@@ -1,0 +1,18 @@
+{
+  "invoice_number": "RE-2026-0918M",
+  "supplier_name": "Moosbach Laborgeräte AG",
+  "invoice_date": "2026-05-10",
+  "due_date": null,
+  "po_number": "4500485896",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Laborflasche 1000 ml", "quantity": 3, "unit_price": 12.34, "amount": 37.02},
+    {"description": "Schutzhandschuhe (Paar)", "quantity": 22, "unit_price": 4.53, "amount": 99.66}
+  ],
+  "subtotal": 136.68,
+  "tax": 25.97,
+  "total": 162.65,
+  "payment_terms": "Zahlungsziel 14 Tage",
+  "calculated_total": 162.65,
+  "conflict_detected": false
+}

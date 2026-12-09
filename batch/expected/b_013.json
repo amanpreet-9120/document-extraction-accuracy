@@ -1,0 +1,19 @@
+{
+  "invoice_number": "CE-8140",
+  "supplier_name": "Copperline Electrical LLC",
+  "invoice_date": "2026-08-01",
+  "due_date": "2026-09-15",
+  "po_number": "PO-72518",
+  "currency": "USD",
+  "line_items": [
+    {"description": null, "quantity": 1, "unit_price": 129.41, "amount": 129.41},
+    {"description": "Hand soap refill, 1 gal", "quantity": 8, "unit_price": 20.73, "amount": 165.84},
+    {"description": "LED panel light, 2x4 ft", "quantity": 24, "unit_price": 65.3, "amount": 1567.2}
+  ],
+  "subtotal": 1862.45,
+  "tax": 165.29,
+  "total": 2027.74,
+  "payment_terms": "Net 45",
+  "calculated_total": 2027.74,
+  "conflict_detected": false
+}

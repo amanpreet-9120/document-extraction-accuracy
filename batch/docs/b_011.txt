@@ -1,0 +1,33 @@
+BOULDER RID6E OFFICE OUTFITTERS
+310 Kestrel Parkway
+Cedar Hollow, OR 97937
+
+
+billing@boulderridge.example
+
+                                INVOICE
+Invoice Number:   BR-5O02
+Invoice Date:         15 April 2026
+Due Date:         15 May 2026
+PO Number:        PO-11220
+Terms:            Net 30
+
+
+
+Bill 'To:
+  Marigold Legal Partne|rs
+`  552 Commerce Drive
+
+  Red Mesa, AZ 85918
+
+----- ---------------------------------~------.------------------------
+ Description                         Qty     Unit Price        Amount
+------------------- ~-_-------.---------------------.------------------
+ Ergonomic task chair                 2        $299.04       $598.08
+
+ [illegible]                          5         $24.67       $123.35
+-----------------------------------------------------------------------
+                                           Subtotal:            $721.43
+                                           Sales Tax (8.25%):    $59.52
+                                           TOTAL (USD):         $870.95
+Thank you ,for your business!

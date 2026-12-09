@@ -1,0 +1,13 @@
+Driftwood Catering Co.
+driftwood-catering.example
+
+Invoice 71M520
+Date: Jul 23, 2026
+Due: Aug 22, 2026
+Your ref: PO 7708
+
+To: Wrenfield Middle School
+
+  Coffee service, half day                                    $153.21
+
+  TOTAL                                                       $153.21

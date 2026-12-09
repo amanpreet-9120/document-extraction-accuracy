@@ -1,0 +1,32 @@
+BLUEGILL INDUSTRIAL SUPPLY INC.
+1095 Kestrel Parkway
+Lakeport, OH 43987
+billing@bluegill-supply.example
+
+                                INVOICE
+
+Invoice Number:   BI-9837
+Invoice Date:     09/29/2026
+Due Date:         10/14/2026
+PO Number:        PO-26828
+Terms:            Net 15
+
+Bill To:
+  Thistledown Dental Care
+  877 Kestrel Parkway
+  Stonebridge, CO 80998
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Sticky notes, assorted (24 pads)     6         $13.95        $83.70
+ Desk organiser, bamboo               1         $22.45        $22.45
+ A4 copy paper (box of 5 reams)      20         $38.80       $776.00
+ Filing cabinet, 3-drawer             1        $204.95       $204.95
+ Stapler, heavy duty                  4         $20.40        $81.60
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,168.70
+                                           Sales Tax (7%):       $81.81
+                                           TOTAL (USD):       $1,250.51
+
+Thank you for your business!

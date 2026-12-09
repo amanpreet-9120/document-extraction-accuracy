@@ -1,0 +1,21 @@
+{
+  "invoice_number": "IO-9279",
+  "supplier_name": "Ironbark Office Furniture Co.",
+  "invoice_date": "2026-11-05",
+  "due_date": "2026-11-20",
+  "po_number": "PO-38221",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Desk organiser, bamboo", "quantity": 4, "unit_price": 24.58, "amount": 98.32},
+    {"description": "Sticky notes, assorted (24 pads)", "quantity": 11, "unit_price": 14.34, "amount": 157.74},
+    {"description": "Whiteboard markers (set of 12)", "quantity": 1, "unit_price": 14.88, "amount": 14.88},
+    {"description": "Ergonomic task chair", "quantity": 6, "unit_price": 258.24, "amount": 1549.44},
+    {"description": "Filing cabinet, 3-drawer", "quantity": 2, "unit_price": 167.76, "amount": 335.52}
+  ],
+  "subtotal": 2155.9,
+  "tax": 150.91,
+  "total": 2306.81,
+  "payment_terms": "Net 15",
+  "calculated_total": 2306.81,
+  "conflict_detected": false
+}

@@ -1,0 +1,20 @@
+{
+  "invoice_number": "YQF-3M4EI",
+  "supplier_name": "Kettle Creek Coffee Service",
+  "invoice_date": "2026-06-04",
+  "due_date": "2026-07-04",
+  "po_number": "PO-45976",
+  "currency": "USD",
+  "line_items": [
+    {"description": null, "quantity": 1, "unit_price": 58.42, "amount": 58.42},
+    {"description": "Bottled water (case of 24)", "quantity": 6, "unit_price": 14.87, "amount": 89.22},
+    {"description": "Lunch buffet, per person", "quantity": 26, "unit_price": 21.66, "amount": 563.16},
+    {"description": "Coffee service, half day", "quantity": 3, "unit_price": 46.79, "amount": 140.37}
+  ],
+  "subtotal": 851.17,
+  "tax": 75.54,
+  "total": 926.71,
+  "payment_terms": "Net 30",
+  "calculated_total": 926.71,
+  "conflict_detected": false
+}

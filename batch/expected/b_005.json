@@ -1,0 +1,21 @@
+{
+  "invoice_number": "OL-7252",
+  "supplier_name": "Osprey Lane Stationers",
+  "invoice_date": "2026-11-02",
+  "due_date": "2026-12-17",
+  "po_number": "PO-75612",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Ergonomic task chair", "quantity": 6, "unit_price": 244.73, "amount": 1468.38},
+    {"description": "Filing cabinet, 3-drawer", "quantity": 1, "unit_price": 169.04, "amount": 169.04},
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 15, "unit_price": 39.61, "amount": 594.15},
+    {"description": "Sticky notes, assorted (24 pads)", "quantity": 9, "unit_price": 11.53, "amount": 103.77},
+    {"description": "Stapler, heavy duty", "quantity": 6, "unit_price": 33.72, "amount": 202.32}
+  ],
+  "subtotal": 2537.66,
+  "tax": 203.01,
+  "total": 2740.67,
+  "payment_terms": "Net 45",
+  "calculated_total": 2740.67,
+  "conflict_detected": false
+}

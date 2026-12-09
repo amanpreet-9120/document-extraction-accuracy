@@ -1,0 +1,17 @@
+{
+  "invoice_number": "67C830",
+  "supplier_name": "Hearthstone Janitorial Co.",
+  "invoice_date": "2026-03-11",
+  "due_date": null,
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {"description": "HVAC filter replacement", "quantity": 11, "unit_price": 35.61, "amount": 391.71}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 391.71,
+  "payment_terms": "Payable within 7 days",
+  "calculated_total": 391.71,
+  "conflict_detected": false
+}

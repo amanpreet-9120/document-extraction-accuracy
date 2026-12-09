@@ -1,0 +1,32 @@
+IRON8ARK OFF1CE FURNI;TURE CO.
+1587 Canal Street
+Cedar Hollow, OR ~97934
+billing@ironbark-fur|niture.example
+
+                                INVOICE
+
+Invoice Number:   WNT-731PT
+Invoice Date:     29 June 2026
+Due Date:         28 August 2026
+PO Number: PO-67199
+Terms: Net 60
+
+Bill To:
+  Summit Holl°ow Credit Union
+  191 Juniper Court
+  Red Mesa, AZ 85910~
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amo|unt
+
+-----------------------------------------------------------------------
+
+ Sticky notes, assorted (24 pads)     4         $14.21        $56.84
+ A4 copy paper (box of 5 reams)       3         $39.11       $117.33
+ [illegible]                         10         $17.69       $176.90
+ Stapler, heavy duty                  3         $33.91       $101.73
+--------------------_---------- -_-----------------------~--.---------~
+                                           Subtotal:            $452.80
+                                           Sales Tax (8.25%):    $37.36
+                                           TOTAL (USD):         $490.16
+Thank you fo'r your business!

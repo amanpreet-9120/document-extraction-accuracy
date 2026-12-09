@@ -1,0 +1,30 @@
+DRIFTWOOD CATERING CO.
+2580 Mill Lane
+Lakeport, OH 43997
+billing@driftwood-catering.example
+
+                                INVOICE
+
+Invoice Number:   DC-5040
+Invoice Date:     October 15, 2026
+Due Date:         December 14, 2026
+PO Number:        PO-21915
+Terms:            Net 60
+
+Bill To:
+  Larkspur Design Studio
+  2452 Meridian Plaza
+  Stonebridge, CO 80959
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Event staff (hours)                 11         $32.08       $352.88
+ Fruit tray, large                    3         $50.98       $152.94
+ Bottled water (case of 24)           3         $14.20        $42.60
+-----------------------------------------------------------------------
+                                           Subtotal:            $548.42
+                                           Sales Tax (9.5%):     $52.10
+                                           TOTAL (USD):         $600.52
+
+Thank you for your business!

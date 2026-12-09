@@ -1,0 +1,31 @@
+FOXGLOVE LAB SUPPLIES INC.
+676 Commerce Drive
+Fairhaven Ridge, NC 28955
+billing@foxglove-lab.example
+
+                                INVOICE
+
+Invoice Number:   FL-8527
+Invoice Date:     10/02/2026
+Due Date:         10/17/2026
+PO Number:        PO-59823
+Terms:            Net 15
+
+Bill To:
+  Wrenfield Middle School
+  2755 Orchard Way
+  Millbrook Falls, MN 55999
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Nitrile gloves, M (box of 100)      20         $13.46       $269.20
+ Lab coat, white, size L             12         $30.41       $364.92
+ Borosilicate beaker 500 mL           3          $9.58        $28.74
+ Safety goggles, anti-fog            11          $9.56       $105.16
+-----------------------------------------------------------------------
+                                           Subtotal:            $768.02
+                                           Sales Tax (7.25%):    $55.68
+                                           TOTAL (USD):         $283.70
+
+Thank you for your business!

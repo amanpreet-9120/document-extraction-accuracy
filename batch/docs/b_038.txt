@@ -1,0 +1,16 @@
+Driftwood Catering Co.
+driftwood-catering.example
+
+Invoice 48C828
+Date: Oct 5, 2026
+Your ref: PO 3852
+
+To: Ravenwood Veterinary Group
+
+  Fruit tray, large                     2 x     $47.68        $95.36
+  Coffee service, half day              2 x     $85.47       $170.94
+  Lunch buffet, per person              9 x     $18.19       $163.71
+
+  Subtotal                                                    $430.01
+  Sales tax (exempt, resale cert. on file)                      $0.00
+  TOTAL                                                       $430.01

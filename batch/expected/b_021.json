@@ -1,0 +1,18 @@
+{
+  "invoice_number": "RE-2026-0344B",
+  "supplier_name": "Brandauer Werkzeug GmbH",
+  "invoice_date": "2026-07-30",
+  "due_date": null,
+  "po_number": "4500424500",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Montagearbeiten (Std.)", "quantity": 5, "unit_price": 83.38, "amount": 416.9},
+    {"description": "Laborflasche 1000 ml", "quantity": 9, "unit_price": 14.41, "amount": 129.69}
+  ],
+  "subtotal": 546.59,
+  "tax": 103.85,
+  "total": 650.44,
+  "payment_terms": "Zahlungsziel 30 Tage",
+  "calculated_total": 650.44,
+  "conflict_detected": false
+}

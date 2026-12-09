@@ -1,0 +1,23 @@
+REDFERN OFFICE SUPPLIES LTD
+Brook House, 9 Mill Road
+Redfern, Anglia AG3 5RW
+accounts@redfern-office.example
+
+SALES INVOICE
+
+Invoice No:   RO/9576
+Tax point:    02/10/2026
+Customer PO:  PO/6908
+
+To: Callow Hill Veterinary Surgery
+
+Description                         Qty        Unit          Net
+Toner cartridge, black                3      £63.85      £191.55
+Corrugated mailer boxes             342       £1.48      £506.16
+Process mapping workshop (day)        1   £1,006.10    £1,006.10
+
+                              Net total                £1,703.81
+                              VAT @ 20%                  £340.76
+                              Total due (GBP)          £2,044.57
+
+Terms: Payment within 14 days. Cheques payable to Redfern Office Supplies Ltd.

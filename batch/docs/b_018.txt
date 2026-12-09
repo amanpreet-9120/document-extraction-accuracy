@@ -1,0 +1,32 @@
+BRI`STLECONE DATA SYSTEM5 LLC
+549 Harbor View Road
+Port Alder, WA 9.8955
+billing@bristlecone|-data.example
+                                INVOICE
+
+Invoice Number:   BD-38S4
+
+
+Invoice Date: 30 April 2026
+Due Date: 30 May 2026
+PO Number:        PO-32871
+Terms:            Net 30
+
+Bill To:
+  Quillfeather Publish`ing Inc.
+  2421 Commerce Drive
+  Millbrook Falls, MN 55912
+
+------------~--------------------------------------_-~----~------------
+ Description                         Qty     Unit Price     `   Amount
+
+----------------~------------------------------ -----------------------
+ [illegible]                          1        $135.42       $135.42
+ Cat6 patch cable, 3 ft (10)          2         $20.32        $40.64
+-----------------------------------------------------------------------
+
+
+                                           Subtotal:            $176.06
+                                           Sales Tax (8%):       $14.08
+                                           TOTAL (USD):         $190.14
+Thank you for your business!

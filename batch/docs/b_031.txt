@@ -1,0 +1,19 @@
+Northbrook Tool & Fastener Co.
+northbrook-tool.example
+
+Invoice 53C608
+Date: Aug 14, 2026
+Due: Aug 28, 2026
+
+To: Westbrook Youth Theatre
+
+  HVAC filter replacement               2 x     $37.19        $74.38
+  Hex bolts M10 (box of 100)            1 x     $23.39        $23.39
+  Paper towels (case of 12)             4 x     $44.16       $176.64
+  Floor cleaning, per visit             5 x    $186.31       $931.55
+
+  Subtotal                                                  $1,205.96
+  Sales tax 7%                                                 $84.42
+  TOTAL                                                     $1,290.38
+
+Terms: Net 14

@@ -1,0 +1,19 @@
+{
+  "invoice_number": "DC-5040",
+  "supplier_name": "Driftwood Catering Co.",
+  "invoice_date": "2026-10-15",
+  "due_date": "2026-12-14",
+  "po_number": "PO-21915",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Event staff (hours)", "quantity": 11, "unit_price": 32.08, "amount": 352.88},
+    {"description": "Fruit tray, large", "quantity": 3, "unit_price": 50.98, "amount": 152.94},
+    {"description": "Bottled water (case of 24)", "quantity": 3, "unit_price": 14.2, "amount": 42.6}
+  ],
+  "subtotal": 548.42,
+  "tax": 52.1,
+  "total": 600.52,
+  "payment_terms": "Net 60",
+  "calculated_total": 600.52,
+  "conflict_detected": false
+}

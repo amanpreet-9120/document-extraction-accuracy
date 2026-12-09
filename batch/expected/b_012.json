@@ -1,0 +1,20 @@
+{
+  "invoice_number": "WNT-73IPT",
+  "supplier_name": "Ironbark Office Furniture Co.",
+  "invoice_date": "2026-06-29",
+  "due_date": "2026-08-28",
+  "po_number": "PO-67199",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Sticky notes, assorted (24 pads)", "quantity": 4, "unit_price": 14.21, "amount": 56.84},
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 3, "unit_price": 39.11, "amount": 117.33},
+    {"description": null, "quantity": 10, "unit_price": 17.69, "amount": 176.9},
+    {"description": "Stapler, heavy duty", "quantity": 3, "unit_price": 33.91, "amount": 101.73}
+  ],
+  "subtotal": 452.8,
+  "tax": 37.36,
+  "total": 490.16,
+  "payment_terms": "Net 60",
+  "calculated_total": 490.16,
+  "conflict_detected": false
+}

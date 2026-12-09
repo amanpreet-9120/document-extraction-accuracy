@@ -1,0 +1,18 @@
+{
+  "invoice_number": "BD-3854",
+  "supplier_name": "Bristlecone Data Systems LLC",
+  "invoice_date": "2026-04-30",
+  "due_date": "2026-05-30",
+  "po_number": "PO-32871",
+  "currency": "USD",
+  "line_items": [
+    {"description": null, "quantity": 1, "unit_price": 135.42, "amount": 135.42},
+    {"description": "Cat6 patch cable, 3 ft (10)", "quantity": 2, "unit_price": 20.32, "amount": 40.64}
+  ],
+  "subtotal": 176.06,
+  "tax": 14.08,
+  "total": 190.14,
+  "payment_terms": "Net 30",
+  "calculated_total": 190.14,
+  "conflict_detected": false
+}

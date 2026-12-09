@@ -1,0 +1,29 @@
+COPPERL1NE ELECTRICA1 LLC
+1607 Juniper C'ourt
+Red Mesa, AZ 85978
+billing@copperline-electric.example
+                                INVO ICE
+Invoice Number:   CE-8l40
+Invoice Date:     08/01/2026
+Due Date:         09/15/2026
+PO Number:        PO-72518
+Terms:            Net 45
+
+Bill .To:
+  Larkspur Design Studio
+  2009 Quarry Street
+°  Millbrook Falls, MN 55944
+
+
+-------------------------------- --------------.-----------.-----------
+ De,scription                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ [illegible]                          1        $129.41       $129.41
+ Hand soap refill, 1 gal              8         $20.73       $165.84
+:LED panel light, 2x4 ft             24         $65.30     $1,567.20
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,862.45
+
+                                           Sales Tax (8.875%):  $165.29
+                                           TOTAL (USD):       $2,027.74
+Thank you for your business!

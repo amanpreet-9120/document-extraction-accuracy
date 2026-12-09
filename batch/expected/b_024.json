@@ -1,0 +1,20 @@
+{
+  "invoice_number": "RE-2026-0812B",
+  "supplier_name": "Brandauer Werkzeug GmbH",
+  "invoice_date": "2026-07-22",
+  "due_date": "2026-08-21",
+  "po_number": "4500971482",
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Akkuschrauber 18V", "quantity": 3, "unit_price": 97.11, "amount": 291.33},
+    {"description": "Schutzhandschuhe (Paar)", "quantity": 26, "unit_price": 4.64, "amount": 120.64},
+    {"description": "Montagearbeiten (Std.)", "quantity": 3, "unit_price": 66.56, "amount": 199.68},
+    {"description": "Kopierpapier A4 (5 Pakete)", "quantity": 11, "unit_price": 26.33, "amount": 289.63}
+  ],
+  "subtotal": 901.28,
+  "tax": 171.24,
+  "total": 1072.52,
+  "payment_terms": "Zahlungsziel 30 Tage",
+  "calculated_total": 1072.52,
+  "conflict_detected": false
+}

@@ -1,0 +1,18 @@
+{
+  "invoice_number": "RO/8391",
+  "supplier_name": "Redfern Office Supplies Ltd",
+  "invoice_date": "2026-02-22",
+  "due_date": "2026-03-24",
+  "po_number": "PO/6727",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Process mapping workshop (day)", "quantity": 1, "unit_price": 1236.7, "amount": 1236.7},
+    {"description": "Sandwich platter (serves 10)", "quantity": 1, "unit_price": 38.54, "amount": 38.54}
+  ],
+  "subtotal": 1275.24,
+  "tax": 255.05,
+  "total": 1530.29,
+  "payment_terms": "Payment within 30 days",
+  "calculated_total": 1530.29,
+  "conflict_detected": false
+}

@@ -1,0 +1,20 @@
+{
+  "invoice_number": "MPM-P98A4",
+  "supplier_name": "Driftwood Catering Co.",
+  "invoice_date": "2026-09-08",
+  "due_date": "2026-09-23",
+  "po_number": "PO-87656",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Pastry platter (serves 12)", "quantity": 4, "unit_price": 39.6, "amount": 158.4},
+    {"description": "Event staff (hours)", "quantity": 10, "unit_price": 37.88, "amount": 378.8},
+    {"description": null, "quantity": 5, "unit_price": 14.5, "amount": 72.5},
+    {"description": "Coffee service, half day", "quantity": 4, "unit_price": 83.08, "amount": 332.32}
+  ],
+  "subtotal": 942.02,
+  "tax": 83.6,
+  "total": 1025.62,
+  "payment_terms": "Net 15",
+  "calculated_total": 1025.62,
+  "conflict_detected": false
+}

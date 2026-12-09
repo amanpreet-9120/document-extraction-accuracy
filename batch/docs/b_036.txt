@@ -1,0 +1,14 @@
+Northbrook Tool & Fastener Co.
+northbrook-tool.example
+
+Invoice 43R556
+Date: Mar 2, 2026
+Your ref: PO 4515
+
+To: Ravenwood Veterinary Group
+
+For: Account balance for March 2026
+
+Total due: $1,647.24
+
+Terms: Net 14

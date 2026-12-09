@@ -1,0 +1,17 @@
+{
+  "invoice_number": "80C726",
+  "supplier_name": "Redfern Office Supplies Ltd",
+  "invoice_date": "2026-07-08",
+  "due_date": null,
+  "po_number": null,
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Services as agreed, July 2026", "quantity": null, "unit_price": null, "amount": 4785.99}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 4785.99,
+  "payment_terms": null,
+  "calculated_total": 4785.99,
+  "conflict_detected": false
+}

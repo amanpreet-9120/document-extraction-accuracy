@@ -1,0 +1,23 @@
+Moosbach Laborgeräte AG
+Am Bachufer 9 · 88999 Moosbach
+rechnung@moosbach-labor.example
+
+RECHNUNG
+
+Rechnungsnummer:  RE-2026-0918M
+Rechnungsdatum:   10.05.2026
+Bestellnummer:    4500485896
+Zahlungsbedingungen: Zahlungsziel 14 Tage
+
+Rechnungsempfänger: Harbourside Sailing Club e.V.
+
+Pos   Bezeichnung                     Menge   Einzelpreis        Betrag
+------------------------------------------------------------------------------
+1     Laborflasche 1000 ml                3            12,34 €        37,02 €
+2     Schutzhandschuhe (Paar)            22             4,53 €        99,66 €
+------------------------------------------------------------------------------
+                                      Zwischensumme                   136,68 €
+                                      MwSt. 19 %                       25,97 €
+                                      Gesamtbetrag (EUR)              162,65 €
+
+IBAN: DE00 0000 0000 0000 0000 00 · Bitte Rechnungsnummer angeben.

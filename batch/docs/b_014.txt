@@ -1,0 +1,36 @@
+DRIFTWOOD CATERIN6 CO.
+
+
+364 Orchard Way
+Millbrook Falls, MN 55967
+billing@driftwood-catering.example
+                                INV0ICE
+
+Invoice Number:   MPM-P9BA4
+Invoice Date:     09/08/2026
+Due Date:         09/23/2026
+PO Number:        PO-87656
+Terms:            Net 15
+
+Bill To:'
+  Wrenfield Middle School
+  1913 Canal Street
+  Millbrook Falls, MN 55988
+
+- --------------------.---------------~----------------------------- --
+ Description                         Qty     Unit Price        Amount
+
+
+------------------------------------_-----------------------_----------
+ Pastry platter (serves 12)           4         $39.60       $158.40
+ Event staff (hours)                 10         $37.88       $378.80
+
+ [illegible]                          5         $14.50        $72.50
+
+:Coffee service, half day             4         $83.08       $332.32
+---------------_------------_------------------------_-----------------
+                                           Subtotal:            $942.02
+                                           Sales Tax (8.875%):   $83.60
+                                           TOTAL (USD):       $1,025.62
+Thank you for your business!
+

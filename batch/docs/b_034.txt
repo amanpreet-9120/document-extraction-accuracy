@@ -1,0 +1,14 @@
+Bluegill Industrial Supply Inc.
+bluegill-supply.example
+
+Invoice 66A229
+Date: Nov 8, 2026
+Due: Dec 8, 2026
+Your ref: PO 2101
+
+To: Harrow & Finch Architects
+
+  Sticky notes, assorted (24 pads)      8 x     $11.83        $94.64
+  Stapler, heavy duty                   5 x     $22.13       $110.65
+
+  TOTAL                                                       $205.92

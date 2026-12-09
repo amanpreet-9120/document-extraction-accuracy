@@ -1,0 +1,11 @@
+Redfern Office Supplies Ltd
+redfern-office.example
+
+Invoice 80C726
+Date: 8 July 2026
+
+To: Callow Hill Veterinary Surgery
+
+For: Services as agreed, July 2026
+
+Total due: £4,785.99

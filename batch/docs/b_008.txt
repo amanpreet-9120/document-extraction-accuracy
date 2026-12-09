@@ -1,0 +1,32 @@
+COPPERLINE ELECTRICAL LLC
+457 Quarry Street
+Fairhaven Ridge, NC 28934
+billing@copperline-electric.example
+
+                                INVOICE
+
+Invoice Number:   CE-9834
+Invoice Date:     9 March 2026
+Due Date:         8 May 2026
+PO Number:        PO-17944
+Terms:            Net 60
+
+Bill To:
+  Cobalt Ferry Brewing Co.
+  2206 Foundry Avenue
+  Millbrook Falls, MN 55927
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Service call-out fee                 1        $102.94       $102.94
+ Electrician labour (hours)          12        $102.65     $1,231.80
+ Hand soap refill, 1 gal              7         $19.08       $133.56
+ HVAC filter replacement              7         $38.06       $266.42
+ Hex bolts M10 (box of 100)           6         $19.54       $117.24
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,851.96
+                                           Sales Tax (6.5%):    $120.38
+                                           TOTAL (USD):       $1,972.34
+
+Thank you for your business!

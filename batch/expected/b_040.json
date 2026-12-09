@@ -1,0 +1,17 @@
+{
+  "invoice_number": "71M520",
+  "supplier_name": "Driftwood Catering Co.",
+  "invoice_date": "2026-07-23",
+  "due_date": "2026-08-22",
+  "po_number": "PO 7708",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Coffee service, half day", "quantity": null, "unit_price": null, "amount": 153.21}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 153.21,
+  "payment_terms": null,
+  "calculated_total": 153.21,
+  "conflict_detected": false
+}

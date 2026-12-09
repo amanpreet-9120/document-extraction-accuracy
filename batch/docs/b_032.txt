@@ -1,0 +1,20 @@
+Marlowe Print & Packaging Ltd
+marlowe-print.example
+
+Invoice 47E556
+Date: 17 June 2026
+
+To: Wickham Parish Council
+
+  Office deep clean (per visit)         4 x    £188.46       £753.84
+  A4 copier paper (box)                13 x     £32.79       £426.27
+  Sandwich platter (serves 10)          4 x     £39.62       £158.48
+  Window cleaning, external             3 x     £69.69       £209.07
+
+  Net                                                       £1,547.66
+  VAT 0% - reverse charge                                       £0.00
+  TOTAL                                                     £1,547.66
+
+Terms: Net 30
+
+Customer to account for VAT under the reverse charge.

@@ -1,0 +1,23 @@
+REDFERN OFFICE SUPPLIES LTD
+Brook House, 9 Mill Road
+Redfern, Anglia AG3 5RW
+accounts@redfern-office.example
+
+SALES INVOICE
+
+Invoice No:   RO/8391
+Tax point:    22/2/2026
+Due:          24/3/2026
+Customer PO:  PO/6727
+
+To: Northgate Rowing Club
+
+Description                         Qty        Unit          Net
+Process mapping workshop (day)        1   £1,236.70    £1,236.70
+Sandwich platter (serves 10)          1      £38.54       £38.54
+
+                              Net total                £1,275.24
+                              VAT @ 20%                  £255.05
+                              Total due (GBP)          £1,530.29
+
+Terms: Payment within 30 days. Cheques payable to Redfern Office Supplies Ltd.

@@ -1,0 +1,36 @@
+GRAN1TE PEAK IT SERVICES LLC
+1451 Kestrel Parkway
+Port Alder, WA 98919
+billing@granitepeak-it.ex°ample
+                                I NVOICE
+
+Invoice Number:   GP-l932
+Invoice Date:     04/01/2026
+Due Date: 05/16/2026
+
+
+PO Number:        PO-92756
+Terms:            Net 45
+
+Bill °To:
+
+
+  W^renfield Middle School
+  1901 Foundry Avenue°
+  Red Mesa, AZ 859'14
+-----------------------------------------------------------------------
+ Descripti,on                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+:Software licence, annual seat       22        $142.95     $3,144.90
+ Cat6 patch cable, 3 ft (10)          6         $22.22       $133.32
+ [illegible]                          3         $63.00       $189.00
+ On-site support (hours)              2        $133.41       $266.82
+---------------------------.---------------.------------------.--------
+
+
+                                           Subtotal:          $3,734.04
+                                           Sales Tax (9.5%):    $354.73
+
+                                           TOTAL (USD):       $4,088.77
+
+Thank you for your business!

@@ -1,0 +1,30 @@
+MEADOWLARK SCIENTIFIC SUPPLY
+2090 Meridian Plaza
+Port Alder, WA 98933
+billing@meadowlark-sci.example
+
+                                INVOICE
+
+Invoice Number:   MS-8973
+Invoice Date:     March 21, 2026
+Due Date:         April 20, 2026
+PO Number:        PO-75909
+Terms:            Net 30
+
+Bill To:
+  Ravenwood Veterinary Group
+  2447 Meridian Plaza
+  Cedar Hollow, OR 97996
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Pipette tips 200uL (rack of 96)     13          $9.07       $117.91
+ Nitrile gloves, M (box of 100)      12         $12.08       $144.96
+ Lab coat, white, size L              1         $40.95        $40.95
+-----------------------------------------------------------------------
+                                           Subtotal:            $303.82
+                                           Sales Tax (9.5%):     $28.86
+                                           TOTAL (USD):         $332.68
+
+Thank you for your business!

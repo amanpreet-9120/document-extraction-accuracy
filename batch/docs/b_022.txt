@@ -1,0 +1,25 @@
+Kranichsee Bürobedarf GmbH
+Seestraße 3 · 24999 Kranichsee · Germany
+invoices@kranichsee-buero.example
+
+INVOICE
+
+Invoice no.:      RE-2026-0756K
+Invoice date:     08.07.2026
+Your order no.:   4500603935
+Terms:            Payment within 30 days
+
+Customer: Grünfeld Bio-Markt eG
+
+Item  Description                     Qty   Unit price (EUR)   Amount (EUR)
+------------------------------------------------------------------------------
+1     Cordless drill 18V                  5             123,29         616,45
+2     Laboratory centrifuge rotor         1           1.020,87       1.020,87
+3     Installation labour (hours)        10              70,66         706,60
+4     Printed catalogues (250)            3             318,54         955,62
+------------------------------------------------------------------------------
+                                      Net amount                      3.299,54
+                                      VAT 19%                           626,91
+                                      Total amount due (EUR)          3.926,45
+
+Please quote the invoice number with your payment.

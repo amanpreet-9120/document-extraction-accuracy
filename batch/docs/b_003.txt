@@ -1,0 +1,32 @@
+ELM STREET PRINT WORKS
+880 Foundry Avenue
+Fairhaven Ridge, NC 28960
+billing@elmstreet-print.example
+
+                                INVOICE
+
+Invoice Number:   ES-2169
+Invoice Date:     8 November 2026
+Due Date:         8 December 2026
+PO Number:        PO-37653
+Terms:            Net 30
+
+Bill To:
+  Summit Hollow Credit Union
+  595 Orchard Way
+  Willow Bend, TX 79927
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Foam board sign, 24x36               5         $47.49       $237.45
+ Tri-fold brochures (1,000)           3        $335.88     $1,007.64
+ Courier delivery, local              1         $22.69        $22.69
+ Window decal, custom                 1         $36.92        $36.92
+ Design proof revision                4         $55.96       $223.84
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,528.54
+                                           Sales Tax (6.5%):     $99.36
+                                           TOTAL (USD):       $1,627.90
+
+Thank you for your business!

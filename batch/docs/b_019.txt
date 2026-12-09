@@ -1,0 +1,30 @@
+JUNIPER B0LT SOLUTIONS LLC
+1401 Comme'rce Drive
+Red Mesa, AZ 85910
+billing@juniperbolt.example
+
+                                INVOICE
+
+Invoice Number:   JB-7S66
+Invoice Date:     06/29/2026
+Due Date: 08/28/2026
+PO Number:         PO-13794
+Terms:            Net 60
+
+Bil,l To:
+  Harrow & Finch Architects
+  5~96 Canal Street
+  La;keport, OH 43994
+----- --- ----------------------------------------_----~---------------
+ Description                         Qty     Unit Price        Amount
+--.------------------------------------------------~-------------------
+ [illegible]                          4        $255.12     $1,020.48
+ Network switch, 24-port              2        $357.60       $715.20
+
+:Cat6 patch cable, 3 ft (10)          5         $28.50       $142.50
+---------------------~------ -------------. ---------------------------
+                                           Subtotal:          $1,878.18
+                                           Sales Tax (8%):      $150.25
+                                           TOTAL (USD):       $2,028.43
+
+Thank you for your 'business!

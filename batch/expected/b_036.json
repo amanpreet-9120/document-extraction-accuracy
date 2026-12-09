@@ -1,0 +1,17 @@
+{
+  "invoice_number": "43R556",
+  "supplier_name": "Northbrook Tool & Fastener Co.",
+  "invoice_date": "2026-03-02",
+  "due_date": null,
+  "po_number": "PO 4515",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Account balance for March 2026", "quantity": null, "unit_price": null, "amount": 1647.24}
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 1647.24,
+  "payment_terms": "Net 14",
+  "calculated_total": 1647.24,
+  "conflict_detected": false
+}

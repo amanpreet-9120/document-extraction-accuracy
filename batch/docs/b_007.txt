@@ -1,0 +1,33 @@
+SILVERPINE LOGISTICS INC.
+300 Kestrel Parkway
+Fairhaven Ridge, NC 28940
+billing@silverpine-logistics.example
+
+                                INVOICE
+
+Invoice Number:   SL-4295
+Invoice Date:     June 9, 2026
+Due Date:         July 24, 2026
+PO Number:        PO-40007
+Terms:            Net 45
+
+Bill To:
+  Quillfeather Publishing Inc.
+  2750 Foundry Avenue
+  Red Mesa, AZ 85937
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Foam board sign, 24x36               4         $41.12       $164.48
+ Vinyl banner, 3x8 ft                 3         $90.72       $272.16
+ Window decal, custom                10         $46.68       $466.80
+ Design proof revision                2         $69.10       $138.20
+ Business cards (box of 500)          4         $32.29       $129.16
+ Courier delivery, local              1         $32.49        $32.49
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,203.29
+                                           Sales Tax (6%):       $72.20
+                                           TOTAL (USD):       $1,275.49
+
+Thank you for your business!

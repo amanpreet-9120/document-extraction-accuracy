@@ -1,0 +1,21 @@
+{
+  "invoice_number": "ES-2169",
+  "supplier_name": "Elm Street Print Works",
+  "invoice_date": "2026-11-08",
+  "due_date": "2026-12-08",
+  "po_number": "PO-37653",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Foam board sign, 24x36", "quantity": 5, "unit_price": 47.49, "amount": 237.45},
+    {"description": "Tri-fold brochures (1,000)", "quantity": 3, "unit_price": 335.88, "amount": 1007.64},
+    {"description": "Courier delivery, local", "quantity": 1, "unit_price": 22.69, "amount": 22.69},
+    {"description": "Window decal, custom", "quantity": 1, "unit_price": 36.92, "amount": 36.92},
+    {"description": "Design proof revision", "quantity": 4, "unit_price": 55.96, "amount": 223.84}
+  ],
+  "subtotal": 1528.54,
+  "tax": 99.36,
+  "total": 1627.9,
+  "payment_terms": "Net 30",
+  "calculated_total": 1627.9,
+  "conflict_detected": false
+}

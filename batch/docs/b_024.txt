@@ -1,0 +1,26 @@
+Brandauer Werkzeug GmbH
+Industriestraße 14 · 70999 Neuweiler
+rechnung@brandauer-werkzeug.example
+
+RECHNUNG
+
+Rechnungsnummer:  RE-2026-0812B
+Rechnungsdatum:   22.07.2026
+Fällig am:        21.08.2026
+Bestellnummer:    4500971482
+Zahlungsbedingungen: Zahlungsziel 30 Tage
+
+Rechnungsempfänger: Stadtwerke Kranichsee
+
+Pos   Bezeichnung                     Menge   Einzelpreis        Betrag
+------------------------------------------------------------------------------
+1     Akkuschrauber 18V                   3            97,11 €       291,33 €
+2     Schutzhandschuhe (Paar)            26             4,64 €       120,64 €
+3     Montagearbeiten (Std.)              3            66,56 €       199,68 €
+4     Kopierpapier A4 (5 Pakete)         11            26,33 €       289,63 €
+------------------------------------------------------------------------------
+                                      Zwischensumme                   901,28 €
+                                      MwSt. 19 %                      171,24 €
+                                      Gesamtbetrag (EUR)            1.072,52 €
+
+IBAN: DE00 0000 0000 0000 0000 00 · Bitte Rechnungsnummer angeben.

@@ -1,0 +1,23 @@
+Brandauer Werkzeug GmbH
+Industriestraße 14 · 70999 Neuweiler
+rechnung@brandauer-werkzeug.example
+
+RECHNUNG
+
+Rechnungsnummer:  RE-2026-0344B
+Rechnungsdatum:   30.07.2026
+Bestellnummer:    4500424500
+Zahlungsbedingungen: Zahlungsziel 30 Tage
+
+Rechnungsempfänger: Harbourside Sailing Club e.V.
+
+Pos   Bezeichnung                     Menge   Einzelpreis        Betrag
+------------------------------------------------------------------------------
+1     Montagearbeiten (Std.)              5            83,38 €       416,90 €
+2     Laborflasche 1000 ml                9            14,41 €       129,69 €
+------------------------------------------------------------------------------
+                                      Zwischensumme                   546,59 €
+                                      MwSt. 19 %                      103,85 €
+                                      Gesamtbetrag (EUR)              650,44 €
+
+IBAN: DE00 0000 0000 0000 0000 00 · Bitte Rechnungsnummer angeben.

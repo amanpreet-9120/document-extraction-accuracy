@@ -1,0 +1,20 @@
+{
+  "invoice_number": "RO/6170",
+  "supplier_name": "Redfern Office Supplies Ltd",
+  "invoice_date": "2026-06-23",
+  "due_date": null,
+  "po_number": "PO/6080",
+  "currency": "GBP",
+  "line_items": [
+    {"description": "Window cleaning, external", "quantity": 1, "unit_price": 102.49, "amount": 102.49},
+    {"description": "A4 copier paper (box)", "quantity": 3, "unit_price": 29.5, "amount": 88.5},
+    {"description": "Packing tape rolls", "quantity": 18, "unit_price": 3.61, "amount": 64.98},
+    {"description": "Toner cartridge, black", "quantity": 2, "unit_price": 55.71, "amount": 111.42}
+  ],
+  "subtotal": 367.39,
+  "tax": 73.48,
+  "total": 440.87,
+  "payment_terms": "Payment within 30 days",
+  "calculated_total": 440.87,
+  "conflict_detected": false
+}

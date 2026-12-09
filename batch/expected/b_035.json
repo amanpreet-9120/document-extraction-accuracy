@@ -1,0 +1,19 @@
+{
+  "invoice_number": "83C642",
+  "supplier_name": "Hafenblick Logistik GmbH",
+  "invoice_date": "2026-08-16",
+  "due_date": "2026-08-23",
+  "po_number": null,
+  "currency": "EUR",
+  "line_items": [
+    {"description": "Cordless drill 18V", "quantity": 2, "unit_price": 98.29, "amount": 196.58},
+    {"description": "Laboratory centrifuge rotor", "quantity": 1, "unit_price": 1011.92, "amount": 1011.92},
+    {"description": "Printed catalogues (250)", "quantity": 4, "unit_price": 394.82, "amount": 1579.28}
+  ],
+  "subtotal": 2787.78,
+  "tax": 0.0,
+  "total": 2787.78,
+  "payment_terms": null,
+  "calculated_total": 2787.78,
+  "conflict_detected": false
+}
