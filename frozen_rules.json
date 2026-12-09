@@ -1,0 +1,37 @@
+{
+  "frozen_from": "analyze_batch.py at commit 3158904 (batch 1 run runs/batch-20261209-113924.json)",
+  "note": "Frozen before batch2 was generated or extracted. Not to be changed after seeing batch2.",
+  "routing_unit": "each of the 13 scored fields of each document",
+  "field_confidence": {
+    "scalar fields": "the model's own confidence",
+    "line_items": "lowest line confidence; none if the model returned no lines",
+    "calculated_total, conflict_detected": "lowest of line confidences, tax confidence and total confidence",
+    "no confidence": "a field without a confidence cannot trigger rule 1"
+  },
+  "rules": {
+    "1": {"name": "confidence", "description": "model confidence below threshold T sends the field"},
+    "2": {"name": "code_check",
+          "description": "lines + tax != stated total (to the cent), any line quantity x unit_price != amount, an invalid ISO date, or conflict_detected true",
+          "sends": "money fields for arithmetic/conflict, the date field for an invalid date",
+          "money_fields": ["line_items", "subtotal", "tax", "total", "calculated_total", "conflict_detected"]},
+    "3": {"name": "invoice_number_confusion",
+          "description": "the extracted invoice number has a group (split on non-alphanumerics) that mixes letters and digits and contains a confusable character",
+          "confusable_chars": "012568BGIOSZl",
+          "sends": "invoice_number"},
+    "4": {"name": "damaged_scan",
+          "description": "document text contains '[illegible]' or the stray-character share exceeds the limit",
+          "stray_definition": "non-whitespace characters that are not alphanumeric and not in ordinary_punct, divided by all non-whitespace characters",
+          "ordinary_punct": "#$%&'()*+,-./:@£·€",
+          "stray_share_limit": 0.005,
+          "sends": "every field of the document"}
+  },
+  "best_on_batch1": {"threshold": 70, "rules": [3]},
+  "selection_criterion": "fewest escaped errors on the adjudicated truth, then fewest fields sent to review",
+  "combinations": [
+    {"threshold": 70, "rules": []}, {"threshold": 70, "rules": [2]}, {"threshold": 70, "rules": [3]}, {"threshold": 70, "rules": [4]}, {"threshold": 70, "rules": [2, 3, 4]},
+    {"threshold": 80, "rules": []}, {"threshold": 80, "rules": [2]}, {"threshold": 80, "rules": [3]}, {"threshold": 80, "rules": [4]}, {"threshold": 80, "rules": [2, 3, 4]},
+    {"threshold": 90, "rules": []}, {"threshold": 90, "rules": [2]}, {"threshold": 90, "rules": [3]}, {"threshold": 90, "rules": [4]}, {"threshold": 90, "rules": [2, 3, 4]},
+    {"threshold": 95, "rules": []}, {"threshold": 95, "rules": [2]}, {"threshold": 95, "rules": [3]}, {"threshold": 95, "rules": [4]}, {"threshold": 95, "rules": [2, 3, 4]}
+  ],
+  "calibration_buckets": [["under 70", 0, 69], ["70-84", 70, 84], ["85-89", 85, 89], ["90-94", 90, 94], ["95+", 95, 100]]
+}

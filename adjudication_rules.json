@@ -1,0 +1,13 @@
+{
+  "note": "Pre-registered before the batch2 run. Applied automatically; nothing else is adjudicated.",
+  "rules": [
+    {"id": "po_prefix",
+     "field": "po_number",
+     "accept_if": "the model value equals the key with a leading 'PO', 'PO-' or 'PO ' removed, or the key equals the model value with that prefix removed (comparison as in score.py: trimmed, case-insensitive)",
+     "decision": "accept_model_reading"},
+    {"id": "total_only_no_lines",
+     "fields": ["line_items", "calculated_total"],
+     "accept_if": "the key has exactly one line item with quantity null and unit_price null (a total-only invoice) and the model returned no line items",
+     "decision": "accept_model_reading"}
+  ]
+}
