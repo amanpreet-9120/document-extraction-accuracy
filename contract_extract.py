@@ -73,7 +73,7 @@ CONTRACT_SCHEMA = obj({
 
 def main(argv):
     ap = argparse.ArgumentParser()
-    ap.add_argument("contracts", nargs="*", help="e.g. C1 C3 (default: all)")
+    ap.add_argument("only", nargs="*", metavar="CONTRACT", help="e.g. C1 C3 (default: all)")
     ap.add_argument("--instruction", choices=sorted(INSTRUCTIONS), default="baseline")
     ap.add_argument("--contracts", default=str(CONTRACTS), help="folder of C*.txt (default contracts)")
     ap.add_argument("--keys", help="answer-key folder, recorded in run.json (default <contracts>/keys)")
@@ -82,8 +82,8 @@ def main(argv):
     keys_dir = Path(args.keys).resolve() if args.keys else contracts_dir / "keys"
 
     paths = sorted(contracts_dir.glob("C*.txt"), key=lambda p: int(p.stem[1:]) if p.stem[1:].isdigit() else 0)
-    if args.contracts:
-        want = {Path(c).stem for c in args.contracts}
+    if args.only:
+        want = {Path(c).stem for c in args.only}
         paths = [p for p in paths if p.stem in want]
         if len(paths) != len(want):
             raise SystemExit(f"unknown contract(s): {sorted(want - {p.stem for p in paths})}")
