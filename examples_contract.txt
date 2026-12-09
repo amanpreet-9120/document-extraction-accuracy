@@ -1,0 +1,27 @@
+Example 1 - breach termination and convenience termination side by side
+
+Contract excerpt:
+5.1 Brindle Logistics may end this agreement at once if Kestrel Paper Co. leaves a material breach uncorrected for 15 days after being told about it.
+5.2 Either party may end this agreement at any time, without giving a reason, by sending the other 50 days' written notice.
+8. This agreement shall be interpreted under the rules in force in the State of Vermont, USA.
+
+Expected JSON for the affected fields:
+{"termination": {"for_convenience": true, "notice_days": 50, "sections": ["5.2"], "quotes": ["Either party may end this agreement at any time, without giving a reason, by sending the other 50 days' written notice."]},
+ "governing_law": {"value": "State of Vermont", "section": "8", "quote": "This agreement shall be interpreted under the rules in force in the State of Vermont, USA."}}
+
+Example 2 - no liability-cap clause
+
+Contract excerpt:
+7.1 Neither Quillon Media Ltd nor Sandpiper Events Ltd is responsible to the other for lost profits or for any indirect loss.
+7.2 Each party stays fully responsible for loss caused by its own fraud.
+
+Expected JSON for the affected fields:
+{"liability_cap": {"has_cap": false, "amount": null, "currency": null, "basis": null, "section": null, "quote": null}}
+
+Example 3 - a cap expressed as a multiple of fees
+
+Contract excerpt:
+9.4 The most Corrigan Labs can be required to pay under this agreement, for all claims together, is three times the fees Hollis Pharmacy paid in the previous 12 months.
+
+Expected JSON for the affected fields:
+{"liability_cap": {"has_cap": true, "amount": null, "currency": null, "basis": "three times the fees Hollis Pharmacy paid in the previous 12 months", "section": "9.4", "quote": "The most Corrigan Labs can be required to pay under this agreement, for all claims together, is three times the fees Hollis Pharmacy paid in the previous 12 months."}}

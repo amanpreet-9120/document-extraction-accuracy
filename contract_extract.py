@@ -6,6 +6,8 @@ as for the invoice extractor.
 Usage:
     python3 contract_extract.py                       # baseline instruction, every contract
     python3 contract_extract.py --instruction strict  # strict instruction (kept for later)
+    python3 contract_extract.py --instruction examples  # strict + worked examples
+    python3 contract_extract.py --contracts contracts_heldout --instruction strict
     python3 contract_extract.py C3                    # one contract
 Writes runs/contracts-<stamp>/C1.json ... (extraction + cost) and run.json (instruction, costs).
 """
@@ -37,7 +39,17 @@ CONTRACT_PROMPT_STRICT = (
     "Do not treat payment terms, cure periods for breach or insolvency rights as termination "
     "for convenience, and do not treat exclusions of indirect loss as a liability cap."
 )
-INSTRUCTIONS = {"baseline": CONTRACT_PROMPT_BASELINE, "strict": CONTRACT_PROMPT_STRICT}
+# Strict rule + convenience-only termination sections + three worked examples
+# (examples_contract.txt, frozen before the held-out contracts existed).
+CONTRACT_PROMPT_EXAMPLES = (
+    CONTRACT_PROMPT_STRICT + " "
+    "termination.sections must list only the section(s) that give a right to terminate for "
+    "convenience (without cause), never breach, insolvency or non-payment termination."
+    " Worked examples follow.\n\n"
+    + (ROOT / "examples_contract.txt").read_text(encoding="utf-8")
+)
+INSTRUCTIONS = {"baseline": CONTRACT_PROMPT_BASELINE, "strict": CONTRACT_PROMPT_STRICT,
+                "examples": CONTRACT_PROMPT_EXAMPLES}
 
 N = lambda t: {"type": [t, "null"]}
 STR_LIST = {"type": "array", "items": {"type": "string"}}
@@ -63,9 +75,13 @@ def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument("contracts", nargs="*", help="e.g. C1 C3 (default: all)")
     ap.add_argument("--instruction", choices=sorted(INSTRUCTIONS), default="baseline")
+    ap.add_argument("--contracts", default=str(CONTRACTS), help="folder of C*.txt (default contracts)")
+    ap.add_argument("--keys", help="answer-key folder, recorded in run.json (default <contracts>/keys)")
     args = ap.parse_args(argv)
+    contracts_dir = Path(args.contracts).resolve()
+    keys_dir = Path(args.keys).resolve() if args.keys else contracts_dir / "keys"
 
-    paths = sorted(CONTRACTS.glob("C*.txt"))
+    paths = sorted(contracts_dir.glob("C*.txt"), key=lambda p: int(p.stem[1:]) if p.stem[1:].isdigit() else 0)
     if args.contracts:
         want = {Path(c).stem for c in args.contracts}
         paths = [p for p in paths if p.stem in want]
@@ -87,7 +103,9 @@ def main(argv):
 
     total = round(sum(costs.values()), 6)
     (out_dir / "run.json").write_text(json.dumps(
-        {"instruction": args.instruction, "prompt": instruction, "cost_usd": costs, "total_cost_usd": total},
+        {"instruction": args.instruction, "prompt": instruction,
+         "contracts": str(contracts_dir.relative_to(ROOT)), "keys": str(keys_dir.relative_to(ROOT)),
+         "cost_usd": costs, "total_cost_usd": total},
         indent=2) + "\n")
     print(f"\n{len(paths)} contract(s), instruction={args.instruction}, total cost ${total:.4f}, "
           f"results in {out_dir.relative_to(ROOT)}/")

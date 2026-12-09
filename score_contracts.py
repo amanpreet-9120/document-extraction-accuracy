@@ -16,9 +16,11 @@ Each field is one of:
   MISS         the key has a value and the model gave null / empty
   MISMATCH     both have a value and they differ
 
-Usage: python3 score_contracts.py [RUN_DIR]   (default: latest runs/contracts-*)
+Usage: python3 score_contracts.py [RUN_DIR] [--contracts DIR] [--keys DIR]
+       (defaults: latest runs/contracts-*, contracts/, <contracts>/keys)
 Exit 1 if any field is not correct or any quote fails the quote check.
 """
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -76,9 +78,21 @@ def classify(model, key_v, kind, group_missing):
     return "correct" if same(model, key_v, kind) else "MISMATCH"
 
 
+def rel(p):
+    p = Path(p).resolve()
+    return p.relative_to(ROOT) if p.is_relative_to(ROOT) else p
+
+
 def main(argv):
-    run_dir = Path(argv[0]) if argv else latest_run()
-    print(f"Scoring {run_dir} against {KEYS.relative_to(ROOT)}/\n")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("run_dir", nargs="?")
+    ap.add_argument("--contracts", default=str(ROOT / "contracts"))
+    ap.add_argument("--keys", help="default <contracts>/keys")
+    a = ap.parse_args(argv)
+    run_dir = Path(a.run_dir) if a.run_dir else latest_run()
+    contracts_dir = Path(a.contracts)
+    keys_dir = Path(a.keys) if a.keys else contracts_dir / "keys"
+    print(f"Scoring {run_dir} against {rel(keys_dir)}/\n")
     files = sorted(run_dir.glob("C*.json"))
     if not files:
         raise SystemExit(f"no C*.json in {run_dir}")
@@ -89,7 +103,7 @@ def main(argv):
     for fp in files:
         c = fp.stem
         rec = json.loads(fp.read_text())
-        ex, key = rec["extraction"], json.loads((KEYS / f"{c}.json").read_text())
+        ex, key = rec["extraction"], json.loads((keys_dir / f"{c}.json").read_text())
         costs[c] = rec.get("cost_usd", 0.0)
         ok = 0
         for g, f, kind in FIELDS:
@@ -124,7 +138,7 @@ def main(argv):
             print("  none")
 
     print()
-    quote_bad = print_report(check_run(run_dir, ROOT / "contracts"))
+    quote_bad = print_report(check_run(run_dir, contracts_dir))
 
     print("\nCost")
     for c, v in costs.items():
