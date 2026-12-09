@@ -1,0 +1,31 @@
+DRIFTWOOD CATERING CO.
+1347 Canal Street
+Stonebridge, CO 80980
+billing@driftwood-catering.example
+
+                                INVOICE
+
+Invoice Number:   DC-6767
+Invoice Date:     September 1, 2026
+Due Date:         October 16, 2026
+PO Number:        PO-84262
+Terms:            Net 45
+
+Bill To:
+  Harrow & Finch Architects
+  320 Juniper Court
+  Stonebridge, CO 80932
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Event staff (hours)                 11         $31.05       $341.55
+ Bottled water (case of 24)           6         $11.60        $69.60
+-----------------------------------------------------------------------
+                                           Subtotal:            $411.15
+                                           Sales Tax (8.875%):   $36.49
+                                           TOTAL (USD):         $447.64
+
+Thank you for your business!
+
+Payment reference: DC-6767

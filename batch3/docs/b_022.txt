@@ -1,0 +1,35 @@
+IRONBARK OFFICE FURNITURE CO.
+1674 Kestrel Parkway
+Red Mesa, AZ 85976
+billing@ironbark-furniture.example
+
+                                INVOICE
+
+Invoice Number:   IO-86619
+Invoice Date:     29 January 2026
+Due Date:         28 February 2026
+PO Number:        PO-59919
+Terms:            Net 30
+
+Bill To:
+  Marigold Legal Partners
+  2033 Canal Street
+  Port Alder, WA 98971
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Ballpoint pens, black (box of 50)    2         $20.33        $40.66
+ Filing cabinet, 3-drawer             3        $168.85       $506.55
+ Desk organiser, bamboo               1         $26.69        $26.69
+ Stapler, heavy duty                  6         $28.86       $173.16
+ Whiteboard markers (set of 12)       7         $18.72       $131.04
+ A4 copy paper (box of 5 reams)      11         $45.46       $500.06
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,378.16
+                                           Sales Tax (8.25%):   $113.70
+                                           TOTAL (USD):       $1,491.86
+
+Thank you for your business!
+
+Payment reference: IO-86619

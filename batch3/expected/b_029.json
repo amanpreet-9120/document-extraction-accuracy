@@ -1,0 +1,17 @@
+{
+  "invoice_number": "MS-4853",
+  "supplier_name": "Meadowlark Scientific Supply",
+  "invoice_date": "2026-05-31",
+  "due_date": "2026-07-30",
+  "po_number": "PO-28865",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Pipette tips 200uL (rack of 96)", "quantity": 10, "unit_price": 11.09, "amount": 110.9}
+  ],
+  "subtotal": 110.9,
+  "tax": 7.21,
+  "total": 118.11,
+  "payment_terms": "Net 60",
+  "calculated_total": 118.11,
+  "conflict_detected": false
+}

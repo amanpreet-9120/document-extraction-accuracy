@@ -1,0 +1,21 @@
+{
+  "invoice_number": "LB-9255",
+  "supplier_name": "Lantern Bay Signage LLC",
+  "invoice_date": "2026-01-22",
+  "due_date": "2026-02-06",
+  "po_number": "PO-94680",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Design proof revision", "quantity": 3, "unit_price": 70.79, "amount": 212.37},
+    {"description": "Foam board sign, 24x36", "quantity": 3, "unit_price": 54.72, "amount": 164.16},
+    {"description": "Business cards (box of 500)", "quantity": 6, "unit_price": 55.1, "amount": 330.6},
+    {"description": "Courier delivery, local", "quantity": 2, "unit_price": 30.91, "amount": 61.82},
+    {"description": "Window decal, custom", "quantity": 1, "unit_price": 32.72, "amount": 32.72}
+  ],
+  "subtotal": 801.67,
+  "tax": 66.14,
+  "total": 867.81,
+  "payment_terms": "Net 15",
+  "calculated_total": 867.81,
+  "conflict_detected": false
+}

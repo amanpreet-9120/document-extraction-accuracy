@@ -1,0 +1,33 @@
+GRANITE PEAK IT SERVICES LLC
+1590 Canal Street
+Stonebridge, CO 80921
+billing@granitepeak-it.example
+
+                                INVOICE
+
+Invoice Number:   GP-5631
+Invoice Date:     06/27/2026
+Due Date:         07/27/2026
+PO Number:        PO-78832
+Terms:            Net 30
+
+Bill To:
+  Quillfeather Publishing Inc.
+  1127 Canal Street
+  Lakeport, OH 43919
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ On-site support (hours)              6        $120.81       $724.86
+ Software licence, annual seat       20        $110.37     $2,207.40
+ 27-inch monitor                      4        $229.13       $916.52
+ Wireless keyboard and mouse          6         $64.48       $386.88
+-----------------------------------------------------------------------
+                                           Subtotal:          $4,235.66
+                                           Sales Tax (8%):      $338.85
+                                           TOTAL (USD):       $4,574.51
+
+Thank you for your business!
+
+Payment reference: GP-5631

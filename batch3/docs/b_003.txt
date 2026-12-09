@@ -1,0 +1,33 @@
+OSPREY LANE STATIONERS
+886 Commerce Drive
+Lakeport, OH 43994
+billing@ospreylane.example
+
+                                INVOICE
+
+Invoice Number:   OL-9407
+Invoice Date:     27 May 2026
+Due Date:         26 July 2026
+PO Number:        PO-93787
+Terms:            Net 60
+
+Bill To:
+  Thistledown Dental Care
+  405 Meridian Plaza
+  Millbrook Falls, MN 55949
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Filing cabinet, 3-drawer             2        $160.20       $320.40
+ Desk organiser, bamboo               8         $22.74       $181.92
+ Ballpoint pens, black (box of 50)    4         $21.21        $84.84
+ Whiteboard markers (set of 12)       1         $18.17        $18.17
+-----------------------------------------------------------------------
+                                           Subtotal:            $605.33
+                                           Sales Tax (8%):       $48.43
+                                           TOTAL (USD):         $653.76
+
+Thank you for your business!
+
+Payment reference: CUST8021

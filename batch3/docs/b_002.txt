@@ -1,0 +1,33 @@
+LODESTONE BUILDING SERVICES
+66 Mill Lane
+Willow Bend, TX 79913
+billing@lodestone-bldg.example
+
+                                INVOICE
+
+Invoice Number:   LB-9237
+Invoice Date:     08/03/2026
+Due Date:         08/18/2026
+PO Number:        PO-89957
+Terms:            Net 15
+
+Bill To:
+  Harrow & Finch Architects
+  2583 Commerce Drive
+  Port Alder, WA 98991
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Hand soap refill, 1 gal              6         $20.78       $124.68
+ Electrician labour (hours)          12        $105.76     $1,269.12
+ LED panel light, 2x4 ft             23         $68.19     $1,568.37
+ HVAC filter replacement              9         $29.07       $261.63
+-----------------------------------------------------------------------
+                                           Subtotal:          $3,223.80
+                                           Sales Tax (6.5%):    $209.55
+                                           TOTAL (USD):       $3,433.35
+
+Thank you for your business!
+
+Payment reference: LB-9237

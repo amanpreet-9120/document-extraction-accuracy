@@ -1,0 +1,20 @@
+{
+  "invoice_number": "LB-9237",
+  "supplier_name": "Lodestone Building Services",
+  "invoice_date": "2026-08-03",
+  "due_date": "2026-08-18",
+  "po_number": "PO-89957",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Hand soap refill, 1 gal", "quantity": 6, "unit_price": 20.78, "amount": 124.68},
+    {"description": "Electrician labour (hours)", "quantity": 12, "unit_price": 105.76, "amount": 1269.12},
+    {"description": "LED panel light, 2x4 ft", "quantity": 23, "unit_price": 68.19, "amount": 1568.37},
+    {"description": "HVAC filter replacement", "quantity": 9, "unit_price": 29.07, "amount": 261.63}
+  ],
+  "subtotal": 3223.8,
+  "tax": 209.55,
+  "total": 3433.35,
+  "payment_terms": "Net 15",
+  "calculated_total": 3433.35,
+  "conflict_detected": false
+}

@@ -1,0 +1,22 @@
+{
+  "invoice_number": "SL-9481",
+  "supplier_name": "Silverpine Logistics Inc.",
+  "invoice_date": "2026-05-26",
+  "due_date": "2026-06-25",
+  "po_number": "PO-47128",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Window decal, custom", "quantity": 9, "unit_price": 39.54, "amount": 355.86},
+    {"description": "Design proof revision", "quantity": 3, "unit_price": 45.77, "amount": 137.31},
+    {"description": "Tri-fold brochures (1,000)", "quantity": 4, "unit_price": 329.5, "amount": 1318.0},
+    {"description": "Courier delivery, local", "quantity": 3, "unit_price": 31.88, "amount": 95.64},
+    {"description": "Vinyl banner, 3x8 ft", "quantity": 4, "unit_price": 100.44, "amount": 401.76},
+    {"description": "Foam board sign, 24x36", "quantity": 7, "unit_price": 45.71, "amount": 319.97}
+  ],
+  "subtotal": 2628.54,
+  "tax": 184.0,
+  "total": 2812.54,
+  "payment_terms": "Net 30",
+  "calculated_total": 2812.54,
+  "conflict_detected": false
+}

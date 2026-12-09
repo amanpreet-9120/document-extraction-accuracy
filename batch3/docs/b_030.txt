@@ -1,0 +1,33 @@
+BLUEGILL INDUSTRIAL SUPPLY INC.
+70 Harbor View Road
+Millbrook Falls, MN 55981
+billing@bluegill-supply.example
+
+                                INVOICE
+
+Invoice Number:   BI-71114
+Invoice Date:     13 November 2026
+Due Date:         28 December 2026
+PO Number:        PO-69493
+Terms:            Net 45
+
+Bill To:
+  Summit Hollow Credit Union
+  801 Orchard Way
+  Red Mesa, AZ 85992
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Stapler, heavy duty                  3         $32.68        $98.04
+ Sticky notes, assorted (24 pads)     7         $15.30       $107.10
+ Desk organiser, bamboo              10         $20.40       $204.00
+ Whiteboard markers (set of 12)       5         $13.54        $67.70
+-----------------------------------------------------------------------
+                                           Subtotal:            $476.84
+                                           Sales Tax (8.25%):    $39.34
+                                           TOTAL (USD):         $516.18
+
+Thank you for your business!
+
+Payment reference: BI-7114

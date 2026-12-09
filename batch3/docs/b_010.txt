@@ -1,0 +1,31 @@
+GRANITE PEAK IT SERVICES LLC
+1226 Foundry Avenue
+Lakeport, OH 43957
+billing@granitepeak-it.example
+
+                                INVOICE
+
+Invoice Number:   GP-9420
+Invoice Date:     18 February 2026
+Due Date:         19 April 2026
+PO Number:        PO-52067
+Terms:            Net 60
+
+Bill To:
+  Thistledown Dental Care
+  293 Commerce Drive
+  Port Alder, WA 98942
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Network switch, 24-port              1        $505.61       $505.61
+ On-site support (hours)              6        $144.00       $864.00
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,369.61
+                                           Sales Tax (7.25%):    $99.30
+                                           TOTAL (USD):       $1,468.91
+
+Thank you for your business!
+
+Payment reference: CUST8520

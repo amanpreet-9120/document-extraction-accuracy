@@ -1,0 +1,35 @@
+DRIFTWOOD CATERING CO.
+2440 Commerce Drive
+Stonebridge, CO 80938
+billing@driftwood-catering.example
+
+                                INVOICE
+
+Invoice Number:   DC-97740
+Invoice Date:     June 17, 2026
+Due Date:         July 2, 2026
+PO Number:        PO-42553
+Terms:            Net 15
+
+Bill To:
+  Westbrook Youth Theatre
+  524 Mill Lane
+  Fairhaven Ridge, NC 28948
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Fruit tray, large                    2         $56.08       $112.16
+ Lunch buffet, per person            25         $17.84       $446.00
+ Pastry platter (serves 12)           4         $49.32       $197.28
+ Bottled water (case of 24)           5         $13.17        $65.85
+ Coffee service, half day             1         $69.86        $69.86
+ Delivery and setup                   1         $68.92        $68.92
+-----------------------------------------------------------------------
+                                           Subtotal:            $960.07
+                                           Sales Tax (6%):       $57.60
+                                           TOTAL (USD):       $1,017.67
+
+Thank you for your business!
+
+Payment reference: DC-97740

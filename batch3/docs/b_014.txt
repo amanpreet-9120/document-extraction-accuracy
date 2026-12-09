@@ -1,0 +1,33 @@
+SALTMARSH LAB GLASS CO.
+654 Mill Lane
+Port Alder, WA 98991
+billing@saltmarsh-glass.example
+
+                                INVOICE
+
+Invoice Number:   SL-3832
+Invoice Date:     October 10, 2026
+Due Date:         December 9, 2026
+PO Number:        PO-51343
+Terms:            Net 60
+
+Bill To:
+  Amberline Robotics Inc.
+  881 Quarry Street
+  Stonebridge, CO 80989
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Safety goggles, anti-fog            18         $13.46       $242.28
+ Nitrile gloves, M (box of 100)      18         $13.46       $242.28
+ pH buffer solution, 500 mL           7         $20.85       $145.95
+ Microcentrifuge tubes (500)          7         $34.71       $242.97
+-----------------------------------------------------------------------
+                                           Subtotal:            $873.48
+                                           Sales Tax (8.875%):   $77.52
+                                           TOTAL (USD):         $951.00
+
+Thank you for your business!
+
+Payment reference: ACCT-62535

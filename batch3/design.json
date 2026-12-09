@@ -1,0 +1,122 @@
+{
+  "b_001.txt": {
+    "kind": "swap",
+    "group": "identical damage"
+  },
+  "b_002.txt": {
+    "kind": "control",
+    "group": "clean control"
+  },
+  "b_003.txt": {
+    "kind": "trap_rule5",
+    "group": "trap (rule 5)"
+  },
+  "b_004.txt": {
+    "kind": "control",
+    "group": "clean control"
+  },
+  "b_005.txt": {
+    "kind": "swap",
+    "group": "second copy correct"
+  },
+  "b_006.txt": {
+    "kind": "trap_rule5",
+    "group": "trap (rule 5)"
+  },
+  "b_007.txt": {
+    "kind": "control",
+    "group": "clean control"
+  },
+  "b_008.txt": {
+    "kind": "trap_rule6",
+    "group": "trap (rule 6)"
+  },
+  "b_009.txt": {
+    "kind": "double",
+    "group": "second copy correct"
+  },
+  "b_010.txt": {
+    "kind": "trap_rule5",
+    "group": "trap (rule 5)"
+  },
+  "b_011.txt": {
+    "kind": "trap_rule6",
+    "group": "trap (rule 6)"
+  },
+  "b_012.txt": {
+    "kind": "control",
+    "group": "clean control"
+  },
+  "b_013.txt": {
+    "kind": "drop",
+    "group": "second copy correct"
+  },
+  "b_014.txt": {
+    "kind": "trap_rule5",
+    "group": "trap (rule 5)"
+  },
+  "b_015.txt": {
+    "kind": "control",
+    "group": "clean control"
+  },
+  "b_016.txt": {
+    "kind": "substitute",
+    "group": "second copy correct"
+  },
+  "b_017.txt": {
+    "kind": "swap",
+    "group": "identical damage"
+  },
+  "b_018.txt": {
+    "kind": "trap_rule6",
+    "group": "trap (rule 6)"
+  },
+  "b_019.txt": {
+    "kind": "substitute",
+    "group": "identical damage"
+  },
+  "b_020.txt": {
+    "kind": "trap_rule6",
+    "group": "trap (rule 6)"
+  },
+  "b_021.txt": {
+    "kind": "trap_rule6",
+    "group": "trap (rule 6)"
+  },
+  "b_022.txt": {
+    "kind": "double",
+    "group": "identical damage"
+  },
+  "b_023.txt": {
+    "kind": "control",
+    "group": "clean control"
+  },
+  "b_024.txt": {
+    "kind": "trap_rule5",
+    "group": "trap (rule 5)"
+  },
+  "b_025.txt": {
+    "kind": "substitute",
+    "group": "second copy correct"
+  },
+  "b_026.txt": {
+    "kind": "trap_rule6",
+    "group": "trap (rule 6)"
+  },
+  "b_027.txt": {
+    "kind": "drop",
+    "group": "second copy correct"
+  },
+  "b_028.txt": {
+    "kind": "drop",
+    "group": "identical damage"
+  },
+  "b_029.txt": {
+    "kind": "trap_rule5",
+    "group": "trap (rule 5)"
+  },
+  "b_030.txt": {
+    "kind": "double",
+    "group": "second copy correct"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "invoice_number": "CE-47747",
+  "supplier_name": "Copperline Electrical LLC",
+  "invoice_date": "2026-11-02",
+  "due_date": "2026-12-02",
+  "po_number": "PO-61320",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Electrician labour (hours)", "quantity": 3, "unit_price": 87.24, "amount": 261.72},
+    {"description": "LED panel light, 2x4 ft", "quantity": 24, "unit_price": 87.47, "amount": 2099.28},
+    {"description": "Hand soap refill, 1 gal", "quantity": 4, "unit_price": 22.47, "amount": 89.88}
+  ],
+  "subtotal": 2450.88,
+  "tax": 217.52,
+  "total": 2668.4,
+  "payment_terms": "Net 30",
+  "calculated_total": 2668.4,
+  "conflict_detected": false
+}

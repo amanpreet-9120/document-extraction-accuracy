@@ -1,0 +1,20 @@
+{
+  "invoice_number": "OL-9407",
+  "supplier_name": "Osprey Lane Stationers",
+  "invoice_date": "2026-05-27",
+  "due_date": "2026-07-26",
+  "po_number": "PO-93787",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Filing cabinet, 3-drawer", "quantity": 2, "unit_price": 160.2, "amount": 320.4},
+    {"description": "Desk organiser, bamboo", "quantity": 8, "unit_price": 22.74, "amount": 181.92},
+    {"description": "Ballpoint pens, black (box of 50)", "quantity": 4, "unit_price": 21.21, "amount": 84.84},
+    {"description": "Whiteboard markers (set of 12)", "quantity": 1, "unit_price": 18.17, "amount": 18.17}
+  ],
+  "subtotal": 605.33,
+  "tax": 48.43,
+  "total": 653.76,
+  "payment_terms": "Net 60",
+  "calculated_total": 653.76,
+  "conflict_detected": false
+}

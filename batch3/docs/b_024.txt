@@ -1,0 +1,35 @@
+JUNIPER BOLT SOLUTIONS LLC
+854 Juniper Court
+Lakeport, OH 43974
+billing@juniperbolt.example
+
+                                INVOICE
+
+Invoice Number:   JB-9649
+Invoice Date:     October 27, 2026
+Due Date:         December 26, 2026
+PO Number:        PO-68915
+Terms:            Net 60
+
+Bill To:
+  Cobalt Ferry Brewing Co.
+  1042 Mill Lane
+  Stonebridge, CO 80920
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ On-site support (hours)              3        $124.99       $374.97
+ Cat6 patch cable, 3 ft (10)          5         $28.82       $144.10
+ 27-inch monitor                      6        $263.10     $1,578.60
+ Network switch, 24-port              1        $386.91       $386.91
+ Wireless keyboard and mouse          4         $74.70       $298.80
+ Software licence, annual seat       14        $148.12     $2,073.68
+-----------------------------------------------------------------------
+                                           Subtotal:          $4,857.06
+                                           Sales Tax (7%):      $339.99
+                                           TOTAL (USD):       $5,197.05
+
+Thank you for your business!
+
+Payment reference: AR-504-87

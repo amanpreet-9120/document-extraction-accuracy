@@ -1,0 +1,21 @@
+{
+  "invoice_number": "BI-2603",
+  "supplier_name": "Bluegill Industrial Supply Inc.",
+  "invoice_date": "2026-02-20",
+  "due_date": "2026-04-21",
+  "po_number": "PO-75777",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Stapler, heavy duty", "quantity": 6, "unit_price": 31.81, "amount": 190.86},
+    {"description": "Ballpoint pens, black (box of 50)", "quantity": 2, "unit_price": 20.05, "amount": 40.1},
+    {"description": "Ergonomic task chair", "quantity": 5, "unit_price": 319.87, "amount": 1599.35},
+    {"description": "Whiteboard markers (set of 12)", "quantity": 2, "unit_price": 16.99, "amount": 33.98},
+    {"description": "Desk organiser, bamboo", "quantity": 10, "unit_price": 20.25, "amount": 202.5}
+  ],
+  "subtotal": 2066.79,
+  "tax": 183.43,
+  "total": 2250.22,
+  "payment_terms": "Net 60",
+  "calculated_total": 2250.22,
+  "conflict_detected": false
+}

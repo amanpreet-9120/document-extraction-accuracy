@@ -1,0 +1,33 @@
+BLUEGILL INDUSTRIAL SUPPLY INC.
+2920 Juniper Court
+Red Mesa, AZ 85922
+billing@bluegill-supply.example
+
+                                INVOICE
+
+Invoice Number:   BI-764
+Invoice Date:     11/08/2026
+Due Date:         12/08/2026
+PO Number:        PO-19780
+Terms:            Net 30
+
+Bill To:
+  Amberline Robotics Inc.
+  1446 Orchard Way
+  Port Alder, WA 98946
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Filing cabinet, 3-drawer             2        $171.89       $343.78
+ Sticky notes, assorted (24 pads)     9         $13.22       $118.98
+ Ballpoint pens, black (box of 50)    5         $19.59        $97.95
+ Ergonomic task chair                 5        $254.31     $1,271.55
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,832.26
+                                           Sales Tax (8.25%):   $151.16
+                                           TOTAL (USD):       $1,983.42
+
+Thank you for your business!
+
+Payment reference: BI-764

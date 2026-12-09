@@ -1,0 +1,18 @@
+{
+  "invoice_number": "LB-2775",
+  "supplier_name": "Lodestone Building Services",
+  "invoice_date": "2026-05-27",
+  "due_date": "2026-07-26",
+  "po_number": "PO-83586",
+  "currency": "USD",
+  "line_items": [
+    {"description": "HVAC filter replacement", "quantity": 5, "unit_price": 31.59, "amount": 157.95},
+    {"description": "Electrician labour (hours)", "quantity": 5, "unit_price": 103.45, "amount": 517.25}
+  ],
+  "subtotal": 675.2,
+  "tax": 54.02,
+  "total": 729.22,
+  "payment_terms": "Net 60",
+  "calculated_total": 729.22,
+  "conflict_detected": false
+}

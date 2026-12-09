@@ -1,0 +1,20 @@
+{
+  "invoice_number": "GP-6531",
+  "supplier_name": "Granite Peak IT Services LLC",
+  "invoice_date": "2026-06-27",
+  "due_date": "2026-07-27",
+  "po_number": "PO-78832",
+  "currency": "USD",
+  "line_items": [
+    {"description": "On-site support (hours)", "quantity": 6, "unit_price": 120.81, "amount": 724.86},
+    {"description": "Software licence, annual seat", "quantity": 20, "unit_price": 110.37, "amount": 2207.4},
+    {"description": "27-inch monitor", "quantity": 4, "unit_price": 229.13, "amount": 916.52},
+    {"description": "Wireless keyboard and mouse", "quantity": 6, "unit_price": 64.48, "amount": 386.88}
+  ],
+  "subtotal": 4235.66,
+  "tax": 338.85,
+  "total": 4574.51,
+  "payment_terms": "Net 30",
+  "calculated_total": 4574.51,
+  "conflict_detected": false
+}

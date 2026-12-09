@@ -1,0 +1,32 @@
+COPPERLINE ELECTRICAL LLC
+2095 Kestrel Parkway
+Fairhaven Ridge, NC 28989
+billing@copperline-electric.example
+
+                                INVOICE
+
+Invoice Number:   CE-47747
+Invoice Date:     November 2, 2026
+Due Date:         December 2, 2026
+PO Number:        PO-61320
+Terms:            Net 30
+
+Bill To:
+  Wrenfield Middle School
+  2013 Juniper Court
+  Fairhaven Ridge, NC 28915
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Electrician labour (hours)           3         $87.24       $261.72
+ LED panel light, 2x4 ft             24         $87.47     $2,099.28
+ Hand soap refill, 1 gal              4         $22.47        $89.88
+-----------------------------------------------------------------------
+                                           Subtotal:          $2,450.88
+                                           Sales Tax (8.875%):  $217.52
+                                           TOTAL (USD):       $2,668.40
+
+Thank you for your business!
+
+Payment reference: CE-47747

@@ -1,0 +1,17 @@
+{
+  "invoice_number": "SL-8922",
+  "supplier_name": "Saltmarsh Lab Glass Co.",
+  "invoice_date": "2026-09-08",
+  "due_date": "2026-10-23",
+  "po_number": "PO-74618",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Lab coat, white, size L", "quantity": 12, "unit_price": 41.42, "amount": 497.04}
+  ],
+  "subtotal": 497.04,
+  "tax": 29.82,
+  "total": 526.86,
+  "payment_terms": "Net 45",
+  "calculated_total": 526.86,
+  "conflict_detected": false
+}

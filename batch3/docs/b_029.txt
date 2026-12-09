@@ -1,0 +1,30 @@
+MEADOWLARK SCIENTIFIC SUPPLY
+644 Foundry Avenue
+Millbrook Falls, MN 55928
+billing@meadowlark-sci.example
+
+                                INVOICE
+
+Invoice Number:   MS-4853
+Invoice Date:     05/31/2026
+Due Date:         07/30/2026
+PO Number:        PO-28865
+Terms:            Net 60
+
+Bill To:
+  Larkspur Design Studio
+  2255 Quarry Street
+  Port Alder, WA 98911
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Pipette tips 200uL (rack of 96)     10         $11.09       $110.90
+-----------------------------------------------------------------------
+                                           Subtotal:            $110.90
+                                           Sales Tax (6.5%):      $7.21
+                                           TOTAL (USD):         $118.11
+
+Thank you for your business!
+
+Payment reference: CUST6140

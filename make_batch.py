@@ -14,6 +14,21 @@ Options:
                    Every noisy_b document prints the number a second time ("Payment reference")
                    at the bottom: correctly in 5 documents, with the same damage in the other 5.
                    The key holds the true number.
+  --noisy-c        write ONLY a segment "noisy_c" of 30 US-layout documents (default seed 2027,
+                   default folder batch3) for testing rules 5 and 6 (frozen_rules_56.json):
+                     12 damaged invoice numbers (key = true number; "Payment reference" at the
+                        bottom is the correct number or the same damage):
+                        drop 3 (2 correct / 1 same), double 3 (2/1), swap 3 (1/2),
+                        substitute 3 (2/1; one digit replaced by a different digit)
+                      6 rule-5 traps: number correct, Payment reference is a different,
+                        legitimate string (customer/account reference)
+                      6 rule-6 traps: number correct and printed correctly, but 5 digits
+                        instead of the supplier's usual 4 (a supplier moving to longer numbers)
+                      6 clean controls: number correct, both copies identical, usual shape
+                   Suppliers come from US_SUPPLIERS except the two with no 'XX-NNNN' history in
+                   batch/ and batch2/ (NOISY_C_EXCLUDE). Also writes design.json
+                   {file: {"kind", "group"}} for check_batch_keys.py and rules56_test.py.
+                   The other segments are not generated, so the existing flags are unaffected.
 
 Segments (10 documents each, in this order):
   clean    b_001-b_010  US layout like docs/doc_01.txt, USD, sales tax, all fields present
@@ -687,19 +702,116 @@ def noisy_b_docs():
     return out
 
 
+# --------------------------------------------------------------------------- noisy_c (rules 5 and 6 test)
+
+NOISY_C_SEED = 2027
+# (kind, group, count); group says what the "Payment reference" copy holds
+NOISY_C_PLAN = [
+    ("drop", "second copy correct", 2), ("drop", "identical damage", 1),
+    ("double", "second copy correct", 2), ("double", "identical damage", 1),
+    ("swap", "second copy correct", 1), ("swap", "identical damage", 2),
+    ("substitute", "second copy correct", 2), ("substitute", "identical damage", 1),
+    ("trap_rule5", "trap (rule 5)", 6), ("trap_rule6", "trap (rule 6)", 6), ("control", "clean control", 6),
+]
+# no 'XX-NNNN' number in their batch/ + batch2/ history (see frozen_rules_56.json)
+NOISY_C_EXCLUDE = {"Hearthstone Janitorial Co.", "Kettle Creek Coffee Service"}
+
+
+def substitute_digit(number):
+    """Replace one digit of a PREFIX-NNNN number with a different digit."""
+    prefix, digits = number.split("-")
+    i = rng.randrange(len(digits))
+    new = rng.choice([c for c in "0123456789" if c != digits[i]])
+    return f"{prefix}-{digits[:i]}{new}{digits[i + 1:]}"
+
+
+def account_reference():
+    """A legitimate payment reference that is not the invoice number."""
+    form = rng.randrange(3)
+    if form == 0:
+        return f"ACCT-{rng.randint(10000, 99999)}"
+    if form == 1:
+        return f"CUST{rng.randint(1000, 9999)}"
+    return f"AR-{rng.randint(100, 999)}-{rng.randint(10, 99)}"
+
+
+def noisy_c_docs():
+    plan = [(kind, group) for kind, group, n in NOISY_C_PLAN for _ in range(n)]
+    rng.shuffle(plan)
+    pool = [i for i, s in enumerate(US_SUPPLIERS) if s[0] not in NOISY_C_EXCLUDE]
+    out, design = [], []
+    for kind, group in plan:
+        s = rng.choice(pool)
+        while True:
+            inv = us_invoice(s, conflict=False)
+            if kind in ("drop", "double", "swap"):
+                printed = damage_digits(inv["number"], kind)
+            elif kind == "substitute":
+                printed = substitute_digit(inv["number"])
+            else:
+                printed = inv["number"]
+            if printed:
+                break
+            used_numbers.discard(inv["number"])
+        if kind == "trap_rule6":
+            used_numbers.discard(inv["number"])
+            prefix = inv["number"].split("-")[0]
+            inv["number"] = printed = unique_number(lambda: f"{prefix}-{rng.randint(10000, 99999)}")
+        if kind == "trap_rule5":
+            ref = account_reference()
+        elif group == "second copy correct":
+            ref = inv["number"]
+        else:                       # identical damage, rule-6 trap, control: both copies the same
+            ref = printed
+        rows = render_us(inv, printed_number=printed, payment_ref=ref)
+        out.append(("noisy_c", "\n".join(t for _, t in rows) + "\n", us_key(inv)))
+        design.append({"kind": kind, "group": group})
+    return out, design
+
+
+def write_noisy_c(out_dir, seed):
+    results, design = noisy_c_docs()
+    docs_dir, exp_dir = out_dir / "docs", out_dir / "expected"
+    docs_dir.mkdir(parents=True, exist_ok=True)
+    exp_dir.mkdir(parents=True, exist_ok=True)
+    for old in list(docs_dir.glob("b_*.txt")) + list(exp_dir.glob("b_*.json")):
+        old.unlink()
+    segments, plan = {}, {}
+    for n, ((seg, text, key), d) in enumerate(zip(results, design), 1):
+        stem = f"b_{n:03d}"
+        (docs_dir / f"{stem}.txt").write_text(text, encoding="utf-8")
+        (exp_dir / f"{stem}.json").write_text(dump_key(key), encoding="utf-8")
+        segments[f"{stem}.txt"] = seg
+        plan[f"{stem}.txt"] = d
+    (out_dir / "segments.json").write_text(json.dumps(segments, indent=2) + "\n")
+    (out_dir / "design.json").write_text(json.dumps(plan, indent=2) + "\n")
+    shown = out_dir.relative_to(ROOT) if out_dir.is_relative_to(ROOT) else out_dir
+    print(f"Wrote {len(results)} noisy_c documents, keys and design.json to {shown}/ (seed {seed}).")
+
+
 # --------------------------------------------------------------------------- main
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Generate a stratified invoice batch with answer keys.")
-    ap.add_argument("--seed", type=int, default=SEED)
-    ap.add_argument("--out", default=str(BATCH))
+    ap.add_argument("--seed", type=int, default=None, help=f"default {SEED} ({NOISY_C_SEED} with --noisy-c)")
+    ap.add_argument("--out", default=None, help="default batch (batch3 with --noisy-c)")
     ap.add_argument("--extra-damage", action="store_true", help='add the "noisy_b" segment')
+    ap.add_argument("--noisy-c", action="store_true", help='write only the "noisy_c" segment (rules 5/6 test)')
     args = ap.parse_args(argv)
+    if args.noisy_c and args.extra_damage:
+        ap.error("--noisy-c cannot be combined with --extra-damage")
+    if args.seed is None:
+        args.seed = NOISY_C_SEED if args.noisy_c else SEED
+    if args.out is None:
+        args.out = str(ROOT / "batch3") if args.noisy_c else str(BATCH)
     rng.seed(args.seed)
     used_numbers.clear()
     out_dir = Path(args.out)
     if not out_dir.is_absolute():
         out_dir = ROOT / out_dir
+    if args.noisy_c:
+        write_noisy_c(out_dir, args.seed)
+        return
 
     docs_dir, exp_dir = out_dir / "docs", out_dir / "expected"
     docs_dir.mkdir(parents=True, exist_ok=True)

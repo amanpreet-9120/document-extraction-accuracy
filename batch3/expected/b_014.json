@@ -1,0 +1,20 @@
+{
+  "invoice_number": "SL-3832",
+  "supplier_name": "Saltmarsh Lab Glass Co.",
+  "invoice_date": "2026-10-10",
+  "due_date": "2026-12-09",
+  "po_number": "PO-51343",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Safety goggles, anti-fog", "quantity": 18, "unit_price": 13.46, "amount": 242.28},
+    {"description": "Nitrile gloves, M (box of 100)", "quantity": 18, "unit_price": 13.46, "amount": 242.28},
+    {"description": "pH buffer solution, 500 mL", "quantity": 7, "unit_price": 20.85, "amount": 145.95},
+    {"description": "Microcentrifuge tubes (500)", "quantity": 7, "unit_price": 34.71, "amount": 242.97}
+  ],
+  "subtotal": 873.48,
+  "tax": 77.52,
+  "total": 951.0,
+  "payment_terms": "Net 60",
+  "calculated_total": 951.0,
+  "conflict_detected": false
+}

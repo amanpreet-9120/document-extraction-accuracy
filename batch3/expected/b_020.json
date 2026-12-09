@@ -1,0 +1,17 @@
+{
+  "invoice_number": "JB-53091",
+  "supplier_name": "Juniper Bolt Solutions LLC",
+  "invoice_date": "2026-06-15",
+  "due_date": "2026-06-30",
+  "po_number": "PO-34507",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Laptop docking station", "quantity": 2, "unit_price": 241.43, "amount": 482.86}
+  ],
+  "subtotal": 482.86,
+  "tax": 35.01,
+  "total": 517.87,
+  "payment_terms": "Net 15",
+  "calculated_total": 517.87,
+  "conflict_detected": false
+}

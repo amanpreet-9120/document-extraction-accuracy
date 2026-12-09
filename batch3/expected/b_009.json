@@ -1,0 +1,18 @@
+{
+  "invoice_number": "SL-3637",
+  "supplier_name": "Silverpine Logistics Inc.",
+  "invoice_date": "2026-10-18",
+  "due_date": "2026-12-17",
+  "po_number": "PO-45036",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Vinyl banner, 3x8 ft", "quantity": 3, "unit_price": 92.35, "amount": 277.05},
+    {"description": "Business cards (box of 500)", "quantity": 7, "unit_price": 37.81, "amount": 264.67}
+  ],
+  "subtotal": 541.72,
+  "tax": 43.34,
+  "total": 585.06,
+  "payment_terms": "Net 60",
+  "calculated_total": 585.06,
+  "conflict_detected": false
+}

@@ -1,0 +1,31 @@
+LODESTONE BUILDING SERVICES
+814 Harbor View Road
+Fairhaven Ridge, NC 28951
+billing@lodestone-bldg.example
+
+                                INVOICE
+
+Invoice Number:   LB-2755
+Invoice Date:     May 27, 2026
+Due Date:         July 26, 2026
+PO Number:        PO-83586
+Terms:            Net 60
+
+Bill To:
+  Quillfeather Publishing Inc.
+  78 Juniper Court
+  Red Mesa, AZ 85961
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ HVAC filter replacement              5         $31.59       $157.95
+ Electrician labour (hours)           5        $103.45       $517.25
+-----------------------------------------------------------------------
+                                           Subtotal:            $675.20
+                                           Sales Tax (8%):       $54.02
+                                           TOTAL (USD):         $729.22
+
+Thank you for your business!
+
+Payment reference: LB-2775

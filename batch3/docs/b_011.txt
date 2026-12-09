@@ -1,0 +1,33 @@
+GOLDENROD BAKERY & EVENTS
+1834 Meridian Plaza
+Willow Bend, TX 79994
+billing@goldenrod-events.example
+
+                                INVOICE
+
+Invoice Number:   GB-11080
+Invoice Date:     June 20, 2026
+Due Date:         July 20, 2026
+PO Number:        PO-14983
+Terms:            Net 30
+
+Bill To:
+  Quillfeather Publishing Inc.
+  2000 Foundry Avenue
+  Millbrook Falls, MN 55996
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Delivery and setup                   1         $49.53        $49.53
+ Fruit tray, large                    4         $60.55       $242.20
+ Coffee service, half day             3         $74.54       $223.62
+ Bottled water (case of 24)           6         $10.19        $61.14
+-----------------------------------------------------------------------
+                                           Subtotal:            $576.49
+                                           Sales Tax (6.5%):     $37.47
+                                           TOTAL (USD):         $613.96
+
+Thank you for your business!
+
+Payment reference: GB-11080

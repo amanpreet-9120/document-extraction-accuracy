@@ -1,0 +1,30 @@
+NORTHBROOK TOOL & FASTENER CO.
+765 Foundry Avenue
+Cedar Hollow, OR 97982
+billing@northbrook-tool.example
+
+                                INVOICE
+
+Invoice Number:   NT-4265
+Invoice Date:     March 30, 2026
+Due Date:         April 29, 2026
+PO Number:        PO-19509
+Terms:            Net 30
+
+Bill To:
+  Amberline Robotics Inc.
+  2940 Kestrel Parkway
+  Lakeport, OH 43926
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Hand soap refill, 1 gal              9         $16.70       $150.30
+-----------------------------------------------------------------------
+                                           Subtotal:            $150.30
+                                           Sales Tax (7.25%):    $10.90
+                                           TOTAL (USD):         $161.20
+
+Thank you for your business!
+
+Payment reference: NT-4265

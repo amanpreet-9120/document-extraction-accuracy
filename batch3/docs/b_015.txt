@@ -1,0 +1,30 @@
+SALTMARSH LAB GLASS CO.
+2252 Harbor View Road
+Millbrook Falls, MN 55976
+billing@saltmarsh-glass.example
+
+                                INVOICE
+
+Invoice Number:   SL-8922
+Invoice Date:     8 September 2026
+Due Date:         23 October 2026
+PO Number:        PO-74618
+Terms:            Net 45
+
+Bill To:
+  Summit Hollow Credit Union
+  1593 Canal Street
+  Port Alder, WA 98919
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Lab coat, white, size L             12         $41.42       $497.04
+-----------------------------------------------------------------------
+                                           Subtotal:            $497.04
+                                           Sales Tax (6%):       $29.82
+                                           TOTAL (USD):         $526.86
+
+Thank you for your business!
+
+Payment reference: SL-8922

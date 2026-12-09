@@ -1,0 +1,22 @@
+{
+  "invoice_number": "IO-8619",
+  "supplier_name": "Ironbark Office Furniture Co.",
+  "invoice_date": "2026-01-29",
+  "due_date": "2026-02-28",
+  "po_number": "PO-59919",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Ballpoint pens, black (box of 50)", "quantity": 2, "unit_price": 20.33, "amount": 40.66},
+    {"description": "Filing cabinet, 3-drawer", "quantity": 3, "unit_price": 168.85, "amount": 506.55},
+    {"description": "Desk organiser, bamboo", "quantity": 1, "unit_price": 26.69, "amount": 26.69},
+    {"description": "Stapler, heavy duty", "quantity": 6, "unit_price": 28.86, "amount": 173.16},
+    {"description": "Whiteboard markers (set of 12)", "quantity": 7, "unit_price": 18.72, "amount": 131.04},
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 11, "unit_price": 45.46, "amount": 500.06}
+  ],
+  "subtotal": 1378.16,
+  "tax": 113.7,
+  "total": 1491.86,
+  "payment_terms": "Net 30",
+  "calculated_total": 1491.86,
+  "conflict_detected": false
+}

@@ -1,0 +1,35 @@
+ELM STREET PRINT WORKS
+2481 Mill Lane
+Fairhaven Ridge, NC 28929
+billing@elmstreet-print.example
+
+                                INVOICE
+
+Invoice Number:   ES-7460
+Invoice Date:     04/17/2026
+Due Date:         05/17/2026
+PO Number:        PO-55108
+Terms:            Net 30
+
+Bill To:
+  Ravenwood Veterinary Group
+  1146 Mill Lane
+  Willow Bend, TX 79946
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Design proof revision                2         $52.13       $104.26
+ Vinyl banner, 3x8 ft                 1        $135.47       $135.47
+ Tri-fold brochures (1,000)           4        $214.50       $858.00
+ Business cards (box of 500)          7         $45.51       $318.57
+ Foam board sign, 24x36               5         $56.21       $281.05
+ Window decal, custom                 5         $36.69       $183.45
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,880.80
+                                           Sales Tax (9.5%):    $178.68
+                                           TOTAL (USD):       $2,059.48
+
+Thank you for your business!
+
+Payment reference: ES-7468

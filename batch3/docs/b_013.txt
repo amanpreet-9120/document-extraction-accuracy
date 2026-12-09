@@ -1,0 +1,34 @@
+BLUEGILL INDUSTRIAL SUPPLY INC.
+683 Commerce Drive
+Willow Bend, TX 79998
+billing@bluegill-supply.example
+
+                                INVOICE
+
+Invoice Number:   BI-203
+Invoice Date:     February 20, 2026
+Due Date:         April 21, 2026
+PO Number:        PO-75777
+Terms:            Net 60
+
+Bill To:
+  Westbrook Youth Theatre
+  1498 Mill Lane
+  Willow Bend, TX 79971
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Stapler, heavy duty                  6         $31.81       $190.86
+ Ballpoint pens, black (box of 50)    2         $20.05        $40.10
+ Ergonomic task chair                 5        $319.87     $1,599.35
+ Whiteboard markers (set of 12)       2         $16.99        $33.98
+ Desk organiser, bamboo              10         $20.25       $202.50
+-----------------------------------------------------------------------
+                                           Subtotal:          $2,066.79
+                                           Sales Tax (8.875%):  $183.43
+                                           TOTAL (USD):       $2,250.22
+
+Thank you for your business!
+
+Payment reference: BI-2603

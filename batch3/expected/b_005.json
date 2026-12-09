@@ -1,0 +1,19 @@
+{
+  "invoice_number": "IO-7378",
+  "supplier_name": "Ironbark Office Furniture Co.",
+  "invoice_date": "2026-05-11",
+  "due_date": "2026-06-10",
+  "po_number": "PO-15270",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Desk organiser, bamboo", "quantity": 2, "unit_price": 22.29, "amount": 44.58},
+    {"description": "Whiteboard markers (set of 12)", "quantity": 5, "unit_price": 17.46, "amount": 87.3},
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 4, "unit_price": 38.15, "amount": 152.6}
+  ],
+  "subtotal": 284.48,
+  "tax": 27.03,
+  "total": 311.51,
+  "payment_terms": "Net 30",
+  "calculated_total": 311.51,
+  "conflict_detected": false
+}

@@ -1,0 +1,31 @@
+SILVERPINE LOGISTICS INC.
+1216 Mill Lane
+Willow Bend, TX 79930
+billing@silverpine-logistics.example
+
+                                INVOICE
+
+Invoice Number:   SL-33637
+Invoice Date:     18 October 2026
+Due Date:         17 December 2026
+PO Number:        PO-45036
+Terms:            Net 60
+
+Bill To:
+  Cobalt Ferry Brewing Co.
+  2709 Harbor View Road
+  Lakeport, OH 43917
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Vinyl banner, 3x8 ft                 3         $92.35       $277.05
+ Business cards (box of 500)          7         $37.81       $264.67
+-----------------------------------------------------------------------
+                                           Subtotal:            $541.72
+                                           Sales Tax (8%):       $43.34
+                                           TOTAL (USD):         $585.06
+
+Thank you for your business!
+
+Payment reference: SL-3637

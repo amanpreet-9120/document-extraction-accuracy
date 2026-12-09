@@ -1,0 +1,32 @@
+FOXGLOVE LAB SUPPLIES INC.
+712 Mill Lane
+Red Mesa, AZ 85960
+billing@foxglove-lab.example
+
+                                INVOICE
+
+Invoice Number:   FL-5180
+Invoice Date:     August 16, 2026
+Due Date:         September 15, 2026
+PO Number:        PO-35872
+Terms:            Net 30
+
+Bill To:
+  Marigold Legal Partners
+  850 Orchard Way
+  Red Mesa, AZ 85955
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Safety goggles, anti-fog            10         $12.39       $123.90
+ Lab coat, white, size L              4         $40.74       $162.96
+ Microcentrifuge tubes (500)          9         $32.92       $296.28
+-----------------------------------------------------------------------
+                                           Subtotal:            $583.14
+                                           Sales Tax (6%):       $34.99
+                                           TOTAL (USD):         $618.13
+
+Thank you for your business!
+
+Payment reference: FL-5180

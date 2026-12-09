@@ -1,0 +1,34 @@
+SALTMARSH LAB GLASS CO.
+80 Mill Lane
+Willow Bend, TX 79959
+billing@saltmarsh-glass.example
+
+                                INVOICE
+
+Invoice Number:   SL-35376
+Invoice Date:     18 July 2026
+Due Date:         17 August 2026
+PO Number:        PO-39455
+Terms:            Net 30
+
+Bill To:
+  Tidewater Community Clinic
+  1842 Harbor View Road
+  Red Mesa, AZ 85999
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Safety goggles, anti-fog             7         $13.43        $94.01
+ Lab coat, white, size L              8         $32.84       $262.72
+ Nitrile gloves, M (box of 100)       4         $13.66        $54.64
+ Microcentrifuge tubes (500)         10         $37.82       $378.20
+ pH buffer solution, 500 mL           5         $22.20       $111.00
+-----------------------------------------------------------------------
+                                           Subtotal:            $900.57
+                                           Sales Tax (6.5%):     $58.54
+                                           TOTAL (USD):         $959.11
+
+Thank you for your business!
+
+Payment reference: SL-35376

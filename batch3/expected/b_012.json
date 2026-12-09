@@ -1,0 +1,21 @@
+{
+  "invoice_number": "DC-9614",
+  "supplier_name": "Driftwood Catering Co.",
+  "invoice_date": "2026-04-06",
+  "due_date": "2026-05-06",
+  "po_number": "PO-27158",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Event staff (hours)", "quantity": 8, "unit_price": 28.71, "amount": 229.68},
+    {"description": "Pastry platter (serves 12)", "quantity": 3, "unit_price": 47.02, "amount": 141.06},
+    {"description": "Bottled water (case of 24)", "quantity": 9, "unit_price": 13.41, "amount": 120.69},
+    {"description": "Delivery and setup", "quantity": 1, "unit_price": 51.2, "amount": 51.2},
+    {"description": "Coffee service, half day", "quantity": 4, "unit_price": 66.03, "amount": 264.12}
+  ],
+  "subtotal": 806.75,
+  "tax": 48.41,
+  "total": 855.16,
+  "payment_terms": "Net 30",
+  "calculated_total": 855.16,
+  "conflict_detected": false
+}

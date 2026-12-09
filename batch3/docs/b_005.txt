@@ -1,0 +1,32 @@
+IRONBARK OFFICE FURNITURE CO.
+1658 Canal Street
+Port Alder, WA 98937
+billing@ironbark-furniture.example
+
+                                INVOICE
+
+Invoice Number:   IO-7738
+Invoice Date:     May 11, 2026
+Due Date:         June 10, 2026
+PO Number:        PO-15270
+Terms:            Net 30
+
+Bill To:
+  Westbrook Youth Theatre
+  2347 Orchard Way
+  Red Mesa, AZ 85978
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Desk organiser, bamboo               2         $22.29        $44.58
+ Whiteboard markers (set of 12)       5         $17.46        $87.30
+ A4 copy paper (box of 5 reams)       4         $38.15       $152.60
+-----------------------------------------------------------------------
+                                           Subtotal:            $284.48
+                                           Sales Tax (9.5%):     $27.03
+                                           TOTAL (USD):         $311.51
+
+Thank you for your business!
+
+Payment reference: IO-7378

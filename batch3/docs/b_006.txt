@@ -1,0 +1,32 @@
+ELM STREET PRINT WORKS
+1719 Juniper Court
+Fairhaven Ridge, NC 28927
+billing@elmstreet-print.example
+
+                                INVOICE
+
+Invoice Number:   ES-2374
+Invoice Date:     7 October 2026
+Due Date:         21 November 2026
+PO Number:        PO-90677
+Terms:            Net 45
+
+Bill To:
+  Harrow & Finch Architects
+  754 Harbor View Road
+  Port Alder, WA 98983
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Business cards (box of 500)          9         $55.06       $495.54
+ Tri-fold brochures (1,000)           3        $316.79       $950.37
+ Window decal, custom                 4         $29.97       $119.88
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,565.79
+                                           Sales Tax (6.5%):    $101.78
+                                           TOTAL (USD):       $1,667.57
+
+Thank you for your business!
+
+Payment reference: CUST9245
