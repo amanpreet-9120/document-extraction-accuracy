@@ -1,0 +1,28 @@
+{
+  "governing_law": {
+    "value": "Scotland",
+    "section": "13"
+  },
+  "termination": {
+    "for_convenience": null,
+    "notice_days": null,
+    "sections": []
+  },
+  "liability_cap": {
+    "has_cap": true,
+    "amount": 100000,
+    "currency": "GBP",
+    "basis": null,
+    "section": "10"
+  },
+  "auto_renewal": {
+    "auto_renews": false,
+    "renewal_term_months": null,
+    "opt_out_notice_days": null,
+    "section": null
+  },
+  "confidentiality": {
+    "term_years": 10,
+    "section": "6"
+  }
+}

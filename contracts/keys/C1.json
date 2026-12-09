@@ -1,0 +1,30 @@
+{
+  "governing_law": {
+    "value": "England and Wales",
+    "section": "14.1"
+  },
+  "termination": {
+    "for_convenience": true,
+    "notice_days": 60,
+    "sections": [
+      "11.2"
+    ]
+  },
+  "liability_cap": {
+    "has_cap": true,
+    "amount": 250000,
+    "currency": "GBP",
+    "basis": "aggregate",
+    "section": "9.1"
+  },
+  "auto_renewal": {
+    "auto_renews": true,
+    "renewal_term_months": 12,
+    "opt_out_notice_days": 90,
+    "section": "2.3"
+  },
+  "confidentiality": {
+    "term_years": 5,
+    "section": "8.1"
+  }
+}

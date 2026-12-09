@@ -1,0 +1,31 @@
+{
+  "governing_law": {
+    "value": "Republic of Ireland",
+    "section": "18"
+  },
+  "termination": {
+    "for_convenience": true,
+    "notice_days": 75,
+    "sections": [
+      "12.1",
+      "12.2"
+    ]
+  },
+  "liability_cap": {
+    "has_cap": true,
+    "amount": 1000000,
+    "currency": "EUR",
+    "basis": null,
+    "section": "10.3"
+  },
+  "auto_renewal": {
+    "auto_renews": false,
+    "renewal_term_months": null,
+    "opt_out_notice_days": null,
+    "section": "3"
+  },
+  "confidentiality": {
+    "term_years": 4,
+    "section": "9.2"
+  }
+}

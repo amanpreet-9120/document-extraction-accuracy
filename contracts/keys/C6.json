@@ -1,0 +1,30 @@
+{
+  "governing_law": {
+    "value": "State of New York",
+    "section": "16"
+  },
+  "termination": {
+    "for_convenience": true,
+    "notice_days": 120,
+    "sections": [
+      "13.1"
+    ]
+  },
+  "liability_cap": {
+    "has_cap": true,
+    "amount": 500000,
+    "currency": "USD",
+    "basis": null,
+    "section": "12.1"
+  },
+  "auto_renewal": {
+    "auto_renews": true,
+    "renewal_term_months": 12,
+    "opt_out_notice_days": 60,
+    "section": "3.2"
+  },
+  "confidentiality": {
+    "term_years": 7,
+    "section": "9.1"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "governing_law": {
+    "value": null,
+    "section": null
+  },
+  "termination": {
+    "for_convenience": true,
+    "notice_days": 30,
+    "sections": [
+      "10.1"
+    ]
+  },
+  "liability_cap": {
+    "has_cap": true,
+    "amount": null,
+    "currency": null,
+    "basis": "fees paid in the 6 months before the claim",
+    "section": "9.2"
+  },
+  "auto_renewal": {
+    "auto_renews": false,
+    "renewal_term_months": null,
+    "opt_out_notice_days": null,
+    "section": "3.1"
+  },
+  "confidentiality": {
+    "term_years": 3,
+    "section": "7.1"
+  }
+}

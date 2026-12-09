@@ -1,0 +1,67 @@
+SOFTWARE IMPLEMENTATION AGREEMENT
+
+Effective Date: 1 May 2026
+
+This Agreement is between:
+
+Fennick Software Ltd, 9 Rose Street, Edinburgh EH2 2PR ("Fennick"); and
+
+Cobalt Dental Group, 220 Sauchiehall Street, Glasgow G2 3EH ("Cobalt").
+
+Background: Cobalt operates fourteen dental practices and wishes to move its patient booking and records onto Fennick's cloud platform. Fennick has agreed to carry out that implementation on the terms below.
+
+1. Definitions
+1.1 "Services" means the implementation, data migration and staff training described in the Statement of Work.
+1.2 "Go-Live" means the date on which all practices use the platform for live bookings.
+
+2. Duration
+This Agreement starts on 1 May 2026 and continues until the Services are completed.
+
+3. Fennick's Obligations
+3.1 Fennick will deliver the Services with reasonable skill and care.
+3.2 Fennick will assign a named project manager and provide weekly progress reports.
+
+4. Cobalt's Obligations
+4.1 Cobalt will provide access to its existing systems and data exports.
+4.2 Cobalt will make practice staff available for training sessions.
+
+5. Fees
+5.1 The fixed fee for the Services is GBP 84,000 plus VAT.
+5.2 Fennick will invoice 40% on signature, 40% at Go-Live and 20% on completion of training. Invoices are payable within 30 days.
+
+6. Confidentiality
+Each party will keep the other's confidential information secret for 10 years after the date of disclosure. Patient data is subject to the data processing terms in Schedule 2.
+
+7. Data Protection
+7.1 Fennick processes patient data only on Cobalt's documented instructions.
+7.2 Fennick will notify Cobalt of any personal data breach without undue delay.
+
+8. Intellectual Property
+8.1 Fennick retains ownership of its platform. Cobalt owns its data.
+
+9. Warranties
+9.1 Fennick warrants that the platform will perform materially in line with its published documentation.
+
+10. Liability
+Fennick's total liability arising out of or in connection with this Agreement is capped at GBP 100,000.
+
+11. Changes
+11.1 Either party may request a change to the Services. No change is binding until both parties agree it in writing.
+
+12. Notices
+12.1 Notices must be sent by email to each party's project lead and copied to its registered address.
+
+13. Governing Law
+This Agreement is governed by the law of Scotland, and the Scottish courts have exclusive jurisdiction.
+
+Signed on behalf of Fennick Software Ltd
+
+______________________________
+Alasdair Fennick, Managing Director
+Date:
+
+Signed on behalf of Cobalt Dental Group
+
+______________________________
+Dr. Morag Keir, Clinical Director
+Date:

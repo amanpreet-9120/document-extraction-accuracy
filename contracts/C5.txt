@@ -1,0 +1,80 @@
+DATA ANALYTICS SERVICES AGREEMENT
+
+THIS AGREEMENT has effect from 2 February 2026 (the "Effective Date").
+
+BETWEEN:
+WEXCOMBE ANALYTICS LTD of 31 Fitzwilliam Place, Dublin 2 ("Wexcombe"); and
+NORTHGATE CREDIT UNION of 7 Main Street, Naas, Co. Kildare ("Northgate").
+
+BACKGROUND:
+(A) Wexcombe provides credit-risk analytics and reporting services.
+(B) Northgate wishes to use those services for its lending portfolio.
+
+IT IS AGREED:
+
+1. Interpretation
+1.1 "Reports" means the monthly portfolio risk reports described in Schedule 1.
+1.2 "Data" means member and loan data supplied by Northgate.
+
+2. Services
+2.1 Wexcombe will produce the Reports by the tenth working day of each month.
+2.2 Wexcombe will host the Data within the EEA.
+
+3. Term
+This Agreement has a fixed term of 36 months from the Effective Date and does not renew automatically.
+
+4. Fees
+4.1 Northgate will pay the fees in Schedule 2 quarterly in advance.
+
+5. Service Levels
+5.1 Service credits apply where a Report is delivered more than 5 working days late.
+
+6. Northgate Responsibilities
+6.1 Northgate will supply complete and accurate Data each month.
+
+7. Audit
+7.1 Northgate may audit Wexcombe on reasonable notice.
+
+8. Data Protection
+8.1 Wexcombe acts as processor of the Data on Northgate's behalf.
+
+9. Confidentiality
+9.1 Each party will protect the other's confidential information using reasonable security measures.
+9.2 The obligations in clause 9.1 continue for 4 years after this Agreement ends.
+
+10. Liability
+10.1 Neither party is liable for indirect or consequential loss.
+10.2 Nothing in this Agreement limits liability for fraud.
+10.3 Each party's total liability under this Agreement is capped at EUR 1,000,000.
+
+11. Insurance
+11.1 Wexcombe will maintain professional indemnity insurance throughout the term.
+
+12. Termination
+12.1 Either party may terminate this Agreement for convenience.
+12.2 Notice of termination under clause 12.1 must be given in writing at least 75 days before the termination date.
+12.3 Either party may terminate this Agreement if the other party commits a material breach and fails to remedy it within 30 days of written notice.
+
+13. Exit
+13.1 On exit, Wexcombe will return or delete the Data.
+
+14. Assignment
+14.1 Neither party may assign this Agreement without the other's written consent.
+
+15. Notices
+15.1 Notices must be in writing and sent to the registered or principal office.
+
+16. Entire Agreement
+16.1 This Agreement is the whole agreement between the parties.
+
+17. Counterparts
+17.1 This Agreement may be signed in counterparts.
+
+18. Governing Law
+This Agreement is governed by the laws of the Republic of Ireland.
+
+SIGNED by Ciaran Walsh, Chief Executive, for and on behalf of WEXCOMBE ANALYTICS LTD
+.......................................
+
+SIGNED by Aoife Brennan, General Manager, for and on behalf of NORTHGATE CREDIT UNION
+.......................................
