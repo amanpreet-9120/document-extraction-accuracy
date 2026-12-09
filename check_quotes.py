@@ -7,7 +7,8 @@ NOT-FOUND: the quote is not in the contract. WRONG-SECTION: it is in the contrac
 inside the cited section (or no section is cited). Null/empty quotes are counted as "no quote".
 
 Section citations are read as their number, so "Section 3.2", "Article 16", "clause 14.1"
-and "14.1." are read as 3.2, 16 and 14.1.
+and "14.1." are read as 3.2, 16 and 14.1. A lettered paragraph keeps its letter:
+"Article 8(c)" and "8 (C)" are read as 8(c); a quote in 8(c) is inside a citation of 8.
 
 Termination has lists: each quote must sit inside one of the cited termination sections.
 
@@ -30,8 +31,8 @@ def norm_section(s):
     """'Section 3.2' -> '3.2'; '14.1.' -> '14.1'; None stays None; no number -> stripped text."""
     if s is None:
         return None
-    m = re.search(r"\d+(?:\.\d+)*", str(s))
-    return m.group(0) if m else str(s).strip() or None
+    m = re.search(r"\d+(?:\.\d+)*(?:\s*\([a-zA-Z]\))?", str(s))
+    return re.sub(r"\s+", "", m.group(0)).lower() if m else str(s).strip() or None
 
 
 def collapse(text):
@@ -49,7 +50,7 @@ def collapse(text):
 
 
 def inside(found_at, cited):
-    return found_at is not None and (found_at == cited or found_at.startswith(cited + "."))
+    return found_at is not None and (found_at == cited or found_at.startswith((cited + ".", cited + "(")))
 
 
 def check_quote(text, marks, quote, cited_sections):
