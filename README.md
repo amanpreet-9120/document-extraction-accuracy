@@ -38,3 +38,39 @@ Runs (in `runs/`, gitignored): baseline `contracts-20261209-224329`, strict
   the examples were frozen (commit d3bec6a).
 - Scoring rules matter: governing-law values must match the key's wording (case-insensitive),
   and any value where the key says null / no clause counts as a fabrication.
+
+## Invoice routing: rules 5 and 6 on a fresh batch
+
+Rules frozen in `frozen_rules_56.json` (commit fb01141) before `batch3/` existed
+(`make_batch.py --noisy-c`, seed 2027: 12 damaged invoice numbers, 6 rule-5 traps,
+6 rule-6 traps, 6 controls). One extraction run (`runs/batch3/batch-20261209-232842.json`,
+$1.1785); report from `rules56_test.py` saved as `runs/rules56-20261209-233110.txt`
+(`runs/` is gitignored). Error = extracted invoice_number wrong, no adjudication.
+The model copied the damaged "Invoice Number" line in all 12 damaged documents, so there are 12 errors.
+
+| Combination | Caught | Escaped | invoice_number routed | False positives | All fields routed |
+|---|---|---|---|---|---|
+| rule 5 alone | 7/12 | 5 | 13 | 6 (all rule-5 traps) | 13/390 |
+| rule 6 alone | 6/12 | 6 | 12 | 6 (all rule-6 traps) | 12/390 |
+| frozen best (conf<70 + rule 3) | 0/12 | 12 | 0 | 0 | 0/390 |
+| frozen best + rule 5 | 7/12 | 5 | 13 | 6 | 13/390 |
+| frozen best + rule 6 | 6/12 | 6 | 12 | 6 | 12/390 |
+| frozen best + rules 5 and 6 | 9/12 | 3 | 21 | 12 | 21/390 |
+
+By design: rule 5 caught 7/7 damaged documents whose second copy was correct and 0/5 with
+identical damage; rule 6 caught every drop and double (6/6) and no swap or substitute (0/6).
+No clean control was routed. Escaped under best + 5 + 6: b_001 and b_017 (identical swap),
+b_019 (identical substitute), all with confidence 98.
+
+### Caveats
+- **Single run, one generator.** One extraction of 30 documents from one generator and seed.
+- **12 real damage cases.** Every catch rate above rests on 3 documents per damage type.
+- **Author-written traps.** The false positives come from traps the same author designed
+  (6 per rule, 12 of 30 documents), so the false-positive *count* reflects the design, not a
+  real-world rate; the clean controls (0 routed) are the only "normal" documents.
+- **Identical swaps and identical damage cannot be caught from the page.** When both copies
+  carry the same swapped or substituted digits, the number looks normal and consistent; only an
+  outside source (PO match, supplier statement, ERP lookup) could catch it. Identical drops and
+  doubles are caught only because the digit count changes.
+- Two US suppliers (Hearthstone Janitorial, Kettle Creek Coffee) have no "XX-NNNN" history, so
+  rule 6 would route all their normal invoices; they were left out of this batch by design.
