@@ -1,0 +1,22 @@
+{
+  "invoice_number": "IO-9533",
+  "supplier_name": "Ironbark Office Furniture Co.",
+  "invoice_date": "2026-02-02",
+  "due_date": "2026-02-17",
+  "po_number": "PO-33395",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Ergonomic task chair", "quantity": 1, "unit_price": 200.52, "amount": 200.52},
+    {"description": "Desk organiser, bamboo", "quantity": 2, "unit_price": 27.62, "amount": 55.24},
+    {"description": "Ballpoint pens, black (box of 50)", "quantity": 3, "unit_price": 16.99, "amount": 50.97},
+    {"description": "Filing cabinet, 3-drawer", "quantity": 3, "unit_price": 214.81, "amount": 644.43},
+    {"description": "Sticky notes, assorted (24 pads)", "quantity": 10, "unit_price": 12.85, "amount": 128.5},
+    {"description": "A4 copy paper (box of 5 reams)", "quantity": 18, "unit_price": 41.13, "amount": 740.34}
+  ],
+  "subtotal": 1820.0,
+  "tax": 131.95,
+  "total": 1951.95,
+  "payment_terms": "Net 15",
+  "calculated_total": 1951.95,
+  "conflict_detected": false
+}

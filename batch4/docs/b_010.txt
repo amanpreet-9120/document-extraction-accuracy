@@ -1,0 +1,35 @@
+IRONBARK OFFICE FURNITURE CO.
+190 Harbor View Road
+Lakeport, OH 43921
+billing@ironbark-furniture.example
+
+                                INVOICE
+
+Invoice Number:   IO-9533
+Invoice Date:     2 February 2026
+Due Date:         17 February 2026
+PO Number:        PO-33395
+Terms:            Net 15
+
+Bill To:
+  Harrow & Finch Architects
+  265 Juniper Court
+  Cedar Hollow, OR 97975
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Ergonomic task chair                 1        $200.52       $200.52
+ Desk organiser, bamboo               2         $27.62        $55.24
+ Ballpoint pens, black (box of 50)    3         $16.99        $50.97
+ Filing cabinet, 3-drawer             3        $214.81       $644.43
+ Sticky notes, assorted (24 pads)    10         $12.85       $128.50
+ A4 copy paper (box of 5 reams)      18         $41.13       $740.34
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,820.00
+                                           Sales Tax (7.25%):   $131.95
+                                           TOTAL (USD):       $1,951.95
+
+Thank you for your business!
+
+Payment reference: AR-825-15

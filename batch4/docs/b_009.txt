@@ -1,0 +1,32 @@
+MEADOWLARK SCIENTIFIC SUPPLY
+2702 Orchard Way
+Cedar Hollow, OR 97916
+billing@meadowlark-sci.example
+
+                                INVOICE
+
+Invoice Number:   MS-50022
+Invoice Date:     04/13/2026
+Due Date:         04/28/2026
+PO Number:        PO-60600
+Terms:            Net 15
+
+Bill To:
+  Westbrook Youth Theatre
+  1122 Foundry Avenue
+  Lakeport, OH 43918
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Microcentrifuge tubes (500)         10         $37.30       $373.00
+ pH buffer solution, 500 mL           3         $23.31        $69.93
+ Borosilicate beaker 500 mL          22          $8.54       $187.88
+-----------------------------------------------------------------------
+                                           Subtotal:            $630.81
+                                           Sales Tax (8%):       $50.46
+                                           TOTAL (USD):         $681.27
+
+Thank you for your business!
+
+Payment reference: MS-5002

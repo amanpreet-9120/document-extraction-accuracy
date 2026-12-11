@@ -1,0 +1,35 @@
+OSPREY LANE STATIONERS
+2447 Meridian Plaza
+Port Alder, WA 98927
+billing@ospreylane.example
+
+                                INVOICE
+
+Invoice Number:   OL-1962
+Invoice Date:     06/26/2026
+Due Date:         08/10/2026
+PO Number:        PO-21037
+Terms:            Net 45
+
+Bill To:
+  Larkspur Design Studio
+  1678 Kestrel Parkway
+  Lakeport, OH 43979
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ A4 copy paper (box of 5 reams)      10         $43.34       $433.40
+ Ballpoint pens, black (box of 50)    3         $17.31        $51.93
+ Desk organiser, bamboo               2         $27.15        $54.30
+ Whiteboard markers (set of 12)       3         $16.91        $50.73
+ Sticky notes, assorted (24 pads)     7         $14.92       $104.44
+ Filing cabinet, 3-drawer             2        $152.74       $305.48
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,000.28
+                                           Sales Tax (8.875%):   $88.77
+                                           TOTAL (USD):       $1,089.05
+
+Thank you for your business!
+
+Payment reference: OL-1962

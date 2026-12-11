@@ -1,0 +1,19 @@
+{
+  "invoice_number": "FL-7240",
+  "supplier_name": "Foxglove Lab Supplies Inc.",
+  "invoice_date": "2026-10-17",
+  "due_date": "2026-12-16",
+  "po_number": "PO-95817",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Safety goggles, anti-fog", "quantity": 16, "unit_price": 14.82, "amount": 237.12},
+    {"description": "Borosilicate beaker 500 mL", "quantity": 14, "unit_price": 8.66, "amount": 121.24},
+    {"description": "Microcentrifuge tubes (500)", "quantity": 8, "unit_price": 38.08, "amount": 304.64}
+  ],
+  "subtotal": 663.0,
+  "tax": 54.7,
+  "total": 717.7,
+  "payment_terms": "Net 60",
+  "calculated_total": 717.7,
+  "conflict_detected": false
+}

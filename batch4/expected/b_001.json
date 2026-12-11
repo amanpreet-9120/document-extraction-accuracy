@@ -1,0 +1,17 @@
+{
+  "invoice_number": "BD-12227",
+  "supplier_name": "Bristlecone Data Systems LLC",
+  "invoice_date": "2026-11-15",
+  "due_date": "2026-12-30",
+  "po_number": "PO-54458",
+  "currency": "USD",
+  "line_items": [
+    {"description": "On-site support (hours)", "quantity": 3, "unit_price": 128.7, "amount": 386.1}
+  ],
+  "subtotal": 386.1,
+  "tax": 34.27,
+  "total": 420.37,
+  "payment_terms": "Net 45",
+  "calculated_total": 420.37,
+  "conflict_detected": false
+}

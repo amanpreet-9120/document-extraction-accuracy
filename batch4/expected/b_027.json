@@ -1,0 +1,18 @@
+{
+  "invoice_number": "GB-55132",
+  "supplier_name": "Goldenrod Bakery & Events",
+  "invoice_date": "2026-03-31",
+  "due_date": "2026-04-30",
+  "po_number": "PO-41384",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Coffee service, half day", "quantity": 4, "unit_price": 84.14, "amount": 336.56},
+    {"description": "Bottled water (case of 24)", "quantity": 7, "unit_price": 11.22, "amount": 78.54}
+  ],
+  "subtotal": 415.1,
+  "tax": 24.91,
+  "total": 440.01,
+  "payment_terms": "Net 30",
+  "calculated_total": 440.01,
+  "conflict_detected": false
+}

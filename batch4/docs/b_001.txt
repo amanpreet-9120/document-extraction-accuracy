@@ -1,0 +1,30 @@
+BRISTLECONE DATA SYSTEMS LLC
+2315 Quarry Street
+Fairhaven Ridge, NC 28981
+billing@bristlecone-data.example
+
+                                INVOICE
+
+Invoice Number:   BD-12227
+Invoice Date:     November 15, 2026
+Due Date:         December 30, 2026
+PO Number:        PO-54458
+Terms:            Net 45
+
+Bill To:
+  Thistledown Dental Care
+  1533 Quarry Street
+  Lakeport, OH 43945
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ On-site support (hours)              3        $128.70       $386.10
+-----------------------------------------------------------------------
+                                           Subtotal:            $386.10
+                                           Sales Tax (8.875%):   $34.27
+                                           TOTAL (USD):         $420.37
+
+Thank you for your business!
+
+Payment reference: BD-12227

@@ -1,0 +1,33 @@
+MEADOWLARK SCIENTIFIC SUPPLY
+1913 Canal Street
+Lakeport, OH 43985
+billing@meadowlark-sci.example
+
+                                INVOICE
+
+Invoice Number:   MS-2869
+Invoice Date:     10/29/2026
+Due Date:         12/28/2026
+PO Number:        PO-88291
+Terms:            Net 60
+
+Bill To:
+  Tidewater Community Clinic
+  574 Quarry Street
+  Millbrook Falls, MN 55919
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Microcentrifuge tubes (500)          7         $33.38       $233.66
+ Lab coat, white, size L              5         $29.02       $145.10
+ pH buffer solution, 500 mL           7         $22.50       $157.50
+ Nitrile gloves, M (box of 100)      17         $12.76       $216.92
+-----------------------------------------------------------------------
+                                           Subtotal:            $753.18
+                                           Sales Tax (7.25%):    $54.61
+                                           TOTAL (USD):         $807.79
+
+Thank you for your business!
+
+Payment reference: MS-2869

@@ -1,0 +1,33 @@
+BRISTLECONE DATA SYSTEMS LLC
+1048 Harbor View Road
+Lakeport, OH 43923
+billing@bristlecone-data.example
+
+                                INVOICE
+
+Invoice Number:   BD-6252
+Invoice Date:     07/04/2026
+Due Date:         08/03/2026
+PO Number:        PO-64493
+Terms:            Net 30
+
+Bill To:
+  Harrow & Finch Architects
+  479 Meridian Plaza
+  Cedar Hollow, OR 97966
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ 27-inch monitor                      8        $258.42     $2,067.36
+ Laptop docking station               5        $253.37     $1,266.85
+ Cat6 patch cable, 3 ft (10)          2         $20.53        $41.06
+ Software licence, annual seat       25        $112.24     $2,806.00
+-----------------------------------------------------------------------
+                                           Subtotal:          $6,181.27
+                                           Sales Tax (8.25%):   $509.95
+                                           TOTAL (USD):       $6,691.22
+
+Thank you for your business!
+
+Payment reference: BD-6522

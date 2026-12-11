@@ -1,0 +1,33 @@
+FOXGLOVE LAB SUPPLIES INC.
+131 Kestrel Parkway
+Cedar Hollow, OR 97945
+billing@foxglove-lab.example
+
+                                INVOICE
+
+Invoice Number:   FL-7171
+Invoice Date:     August 28, 2026
+Due Date:         October 27, 2026
+PO Number:        PO-27950
+Terms:            Net 60
+
+Bill To:
+  Marigold Legal Partners
+  2542 Canal Street
+  Lakeport, OH 43970
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ pH buffer solution, 500 mL           2         $18.29        $36.58
+ Microcentrifuge tubes (500)          1         $38.28        $38.28
+ Nitrile gloves, M (box of 100)       5         $13.22        $66.10
+ Borosilicate beaker 500 mL          16         $10.91       $174.56
+-----------------------------------------------------------------------
+                                           Subtotal:            $315.52
+                                           Sales Tax (9.5%):     $29.97
+                                           TOTAL (USD):         $345.49
+
+Thank you for your business!
+
+Payment reference: FL-7171

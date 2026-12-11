@@ -1,0 +1,21 @@
+{
+  "invoice_number": "BD-3359",
+  "supplier_name": "Bristlecone Data Systems LLC",
+  "invoice_date": "2026-04-05",
+  "due_date": "2026-05-20",
+  "po_number": "PO-31481",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Cat6 patch cable, 3 ft (10)", "quantity": 3, "unit_price": 24.22, "amount": 72.66},
+    {"description": "Laptop docking station", "quantity": 6, "unit_price": 207.16, "amount": 1242.96},
+    {"description": "On-site support (hours)", "quantity": 8, "unit_price": 127.24, "amount": 1017.92},
+    {"description": "27-inch monitor", "quantity": 2, "unit_price": 239.32, "amount": 478.64},
+    {"description": "Software licence, annual seat", "quantity": 24, "unit_price": 126.49, "amount": 3035.76}
+  ],
+  "subtotal": 5847.94,
+  "tax": 467.84,
+  "total": 6315.78,
+  "payment_terms": "Net 45",
+  "calculated_total": 6315.78,
+  "conflict_detected": false
+}

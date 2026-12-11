@@ -1,0 +1,33 @@
+ELM STREET PRINT WORKS
+891 Commerce Drive
+Lakeport, OH 43937
+billing@elmstreet-print.example
+
+                                INVOICE
+
+Invoice Number:   ES-2958
+Invoice Date:     February 26, 2026
+Due Date:         April 12, 2026
+PO Number:        PO-72237
+Terms:            Net 45
+
+Bill To:
+  Marigold Legal Partners
+  2413 Quarry Street
+  Fairhaven Ridge, NC 28922
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Courier delivery, local              2         $27.15        $54.30
+ Tri-fold brochures (1,000)           2        $317.10       $634.20
+ Window decal, custom                 1         $44.34        $44.34
+ Business cards (box of 500)          5         $43.90       $219.50
+-----------------------------------------------------------------------
+                                           Subtotal:            $952.34
+                                           Sales Tax (8.875%):   $84.52
+                                           TOTAL (USD):       $1,036.86
+
+Thank you for your business!
+
+Payment reference: CUST6508

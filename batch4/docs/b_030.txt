@@ -1,0 +1,30 @@
+FOXGLOVE LAB SUPPLIES INC.
+372 Orchard Way
+Red Mesa, AZ 85959
+billing@foxglove-lab.example
+
+                                INVOICE
+
+Invoice Number:   FL-4294
+Invoice Date:     2 March 2026
+Due Date:         1 May 2026
+PO Number:        PO-84185
+Terms:            Net 60
+
+Bill To:
+  Tidewater Community Clinic
+  1252 Meridian Plaza
+  Cedar Hollow, OR 97944
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Safety goggles, anti-fog            15         $10.27       $154.05
+-----------------------------------------------------------------------
+                                           Subtotal:            $154.05
+                                           Sales Tax (8.25%):    $12.71
+                                           TOTAL (USD):         $166.76
+
+Thank you for your business!
+
+Payment reference: FL-4294

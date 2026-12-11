@@ -1,0 +1,19 @@
+{
+  "invoice_number": "ES-5161",
+  "supplier_name": "Elm Street Print Works",
+  "invoice_date": "2026-01-04",
+  "due_date": "2026-02-18",
+  "po_number": "PO-73512",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Design proof revision", "quantity": 3, "unit_price": 55.15, "amount": 165.45},
+    {"description": "Foam board sign, 24x36", "quantity": 7, "unit_price": 58.38, "amount": 408.66},
+    {"description": "Vinyl banner, 3x8 ft", "quantity": 1, "unit_price": 144.8, "amount": 144.8}
+  ],
+  "subtotal": 718.91,
+  "tax": 68.3,
+  "total": 787.21,
+  "payment_terms": "Net 45",
+  "calculated_total": 787.21,
+  "conflict_detected": false
+}

@@ -1,0 +1,17 @@
+{
+  "invoice_number": "FL-4254",
+  "supplier_name": "Foxglove Lab Supplies Inc.",
+  "invoice_date": "2026-03-02",
+  "due_date": "2026-05-01",
+  "po_number": "PO-84185",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Safety goggles, anti-fog", "quantity": 15, "unit_price": 10.27, "amount": 154.05}
+  ],
+  "subtotal": 154.05,
+  "tax": 12.71,
+  "total": 166.76,
+  "payment_terms": "Net 60",
+  "calculated_total": 166.76,
+  "conflict_detected": false
+}

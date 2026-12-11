@@ -1,0 +1,31 @@
+SALTMARSH LAB GLASS CO.
+2574 Canal Street
+Willow Bend, TX 79936
+billing@saltmarsh-glass.example
+
+                                INVOICE
+
+Invoice Number:   SL-97440
+Invoice Date:     2 September 2026
+Due Date:         2 October 2026
+PO Number:        PO-22502
+Terms:            Net 30
+
+Bill To:
+  Larkspur Design Studio
+  2697 Juniper Court
+  Red Mesa, AZ 85966
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Borosilicate beaker 500 mL          17          $9.13       $155.21
+ Safety goggles, anti-fog            20         $13.48       $269.60
+-----------------------------------------------------------------------
+                                           Subtotal:            $424.81
+                                           Sales Tax (7.25%):    $30.80
+                                           TOTAL (USD):         $455.61
+
+Thank you for your business!
+
+Payment reference: SL-97440

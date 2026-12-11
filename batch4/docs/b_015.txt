@@ -1,0 +1,32 @@
+IRONBARK OFFICE FURNITURE CO.
+1876 Harbor View Road
+Willow Bend, TX 79957
+billing@ironbark-furniture.example
+
+                                INVOICE
+
+Invoice Number:   IO-18962
+Invoice Date:     November 8, 2026
+Due Date:         January 7, 2027
+PO Number:        PO-52044
+Terms:            Net 60
+
+Bill To:
+  Harrow & Finch Architects
+  1842 Harbor View Road
+  Red Mesa, AZ 85913
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Whiteboard markers (set of 12)       5         $13.46        $67.30
+ Ergonomic task chair                 1        $225.38       $225.38
+ Desk organiser, bamboo               5         $27.15       $135.75
+-----------------------------------------------------------------------
+                                           Subtotal:            $428.43
+                                           Sales Tax (8.25%):    $35.35
+                                           TOTAL (USD):         $463.78
+
+Thank you for your business!
+
+Payment reference: IO-18962

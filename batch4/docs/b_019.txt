@@ -1,0 +1,32 @@
+ELM STREET PRINT WORKS
+1360 Canal Street
+Willow Bend, TX 79945
+billing@elmstreet-print.example
+
+                                INVOICE
+
+Invoice Number:   ES-5661
+Invoice Date:     January 4, 2026
+Due Date:         February 18, 2026
+PO Number:        PO-73512
+Terms:            Net 45
+
+Bill To:
+  Westbrook Youth Theatre
+  2454 Kestrel Parkway
+  Fairhaven Ridge, NC 28919
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Design proof revision                3         $55.15       $165.45
+ Foam board sign, 24x36               7         $58.38       $408.66
+ Vinyl banner, 3x8 ft                 1        $144.80       $144.80
+-----------------------------------------------------------------------
+                                           Subtotal:            $718.91
+                                           Sales Tax (9.5%):     $68.30
+                                           TOTAL (USD):         $787.21
+
+Thank you for your business!
+
+Payment reference: ES-5161

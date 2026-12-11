@@ -1,0 +1,17 @@
+{
+  "invoice_number": "BI-3632",
+  "supplier_name": "Bluegill Industrial Supply Inc.",
+  "invoice_date": "2026-07-08",
+  "due_date": "2026-09-06",
+  "po_number": "PO-38071",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Filing cabinet, 3-drawer", "quantity": 2, "unit_price": 166.55, "amount": 333.1}
+  ],
+  "subtotal": 333.1,
+  "tax": 24.15,
+  "total": 357.25,
+  "payment_terms": "Net 60",
+  "calculated_total": 357.25,
+  "conflict_detected": false
+}

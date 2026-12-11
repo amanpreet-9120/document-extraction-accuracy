@@ -1,0 +1,31 @@
+GRANITE PEAK IT SERVICES LLC
+510 Mill Lane
+Cedar Hollow, OR 97943
+billing@granitepeak-it.example
+
+                                INVOICE
+
+Invoice Number:   GP-9828
+Invoice Date:     07/07/2026
+Due Date:         08/21/2026
+PO Number:        PO-85893
+Terms:            Net 45
+
+Bill To:
+  Tidewater Community Clinic
+  2650 Quarry Street
+  Millbrook Falls, MN 55970
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Network switch, 24-port              1        $388.01       $388.01
+ On-site support (hours)              9        $142.11     $1,278.99
+-----------------------------------------------------------------------
+                                           Subtotal:          $1,667.00
+                                           Sales Tax (6.5%):    $108.36
+                                           TOTAL (USD):       $1,775.36
+
+Thank you for your business!
+
+Payment reference: GP-9828

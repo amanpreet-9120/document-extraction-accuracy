@@ -1,0 +1,30 @@
+GRANITE PEAK IT SERVICES LLC
+1821 Quarry Street
+Cedar Hollow, OR 97920
+billing@granitepeak-it.example
+
+                                INVOICE
+
+Invoice Number:   GP-9731
+Invoice Date:     23 February 2026
+Due Date:         9 April 2026
+PO Number:        PO-10781
+Terms:            Net 45
+
+Bill To:
+  Ravenwood Veterinary Group
+  2752 Canal Street
+  Willow Bend, TX 79958
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Wireless keyboard and mouse          1         $58.69        $58.69
+-----------------------------------------------------------------------
+                                           Subtotal:             $58.69
+                                           Sales Tax (7.25%):     $4.26
+                                           TOTAL (USD):          $62.95
+
+Thank you for your business!
+
+Payment reference: CUST9366

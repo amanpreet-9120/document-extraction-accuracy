@@ -1,0 +1,30 @@
+LODESTONE BUILDING SERVICES
+1409 Foundry Avenue
+Port Alder, WA 98942
+billing@lodestone-bldg.example
+
+                                INVOICE
+
+Invoice Number:   LB-6368
+Invoice Date:     July 17, 2026
+Due Date:         September 15, 2026
+PO Number:        PO-51614
+Terms:            Net 60
+
+Bill To:
+  Wrenfield Middle School
+  2141 Foundry Avenue
+  Stonebridge, CO 80926
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Service call-out fee                 1        $145.04       $145.04
+-----------------------------------------------------------------------
+                                           Subtotal:            $145.04
+                                           Sales Tax (8.25%):    $11.97
+                                           TOTAL (USD):         $157.01
+
+Thank you for your business!
+
+Payment reference: CUST4980

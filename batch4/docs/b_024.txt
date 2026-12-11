@@ -1,0 +1,35 @@
+GRANITE PEAK IT SERVICES LLC
+2532 Juniper Court
+Red Mesa, AZ 85961
+billing@granitepeak-it.example
+
+                                INVOICE
+
+Invoice Number:   GP-1097
+Invoice Date:     April 28, 2026
+Due Date:         May 13, 2026
+PO Number:        PO-76646
+Terms:            Net 15
+
+Bill To:
+  Quillfeather Publishing Inc.
+  1884 Juniper Court
+  Fairhaven Ridge, NC 28946
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Laptop docking station               7        $213.32     $1,493.24
+ Network switch, 24-port              3        $507.46     $1,522.38
+ On-site support (hours)              7        $131.07       $917.49
+ Software licence, annual seat        8        $115.53       $924.24
+ Wireless keyboard and mouse         15         $49.94       $749.10
+ Cat6 patch cable, 3 ft (10)          5         $23.92       $119.60
+-----------------------------------------------------------------------
+                                           Subtotal:          $5,726.05
+                                           Sales Tax (9.5%):    $543.97
+                                           TOTAL (USD):       $6,270.02
+
+Thank you for your business!
+
+Payment reference: GP-1097

@@ -1,0 +1,31 @@
+GOLDENROD BAKERY & EVENTS
+1800 Foundry Avenue
+Fairhaven Ridge, NC 28917
+billing@goldenrod-events.example
+
+                                INVOICE
+
+Invoice Number:   GB-55132
+Invoice Date:     03/31/2026
+Due Date:         04/30/2026
+PO Number:        PO-41384
+Terms:            Net 30
+
+Bill To:
+  Quillfeather Publishing Inc.
+  2279 Commerce Drive
+  Stonebridge, CO 80951
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Coffee service, half day             4         $84.14       $336.56
+ Bottled water (case of 24)           7         $11.22        $78.54
+-----------------------------------------------------------------------
+                                           Subtotal:            $415.10
+                                           Sales Tax (6%):       $24.91
+                                           TOTAL (USD):         $440.01
+
+Thank you for your business!
+
+Payment reference: GB-55132

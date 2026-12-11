@@ -1,0 +1,34 @@
+COPPERLINE ELECTRICAL LLC
+32 Foundry Avenue
+Willow Bend, TX 79952
+billing@copperline-electric.example
+
+                                INVOICE
+
+Invoice Number:   CE-58340
+Invoice Date:     03/27/2026
+Due Date:         05/11/2026
+PO Number:        PO-58006
+Terms:            Net 45
+
+Bill To:
+  Summit Hollow Credit Union
+  160 Quarry Street
+  Fairhaven Ridge, NC 28976
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Paper towels (case of 12)            3         $37.91       $113.73
+ Electrician labour (hours)           6        $103.38       $620.28
+ LED panel light, 2x4 ft             16         $80.78     $1,292.48
+ Hand soap refill, 1 gal              7         $16.67       $116.69
+ Hex bolts M10 (box of 100)           5         $21.23       $106.15
+-----------------------------------------------------------------------
+                                           Subtotal:          $2,249.33
+                                           Sales Tax (6%):      $134.96
+                                           TOTAL (USD):       $2,384.29
+
+Thank you for your business!
+
+Payment reference: CE-58340

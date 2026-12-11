@@ -1,0 +1,32 @@
+FOXGLOVE LAB SUPPLIES INC.
+2102 Kestrel Parkway
+Willow Bend, TX 79957
+billing@foxglove-lab.example
+
+                                INVOICE
+
+Invoice Number:   FL-7240
+Invoice Date:     17 October 2026
+Due Date:         16 December 2026
+PO Number:        PO-95817
+Terms:            Net 60
+
+Bill To:
+  Tidewater Community Clinic
+  905 Juniper Court
+  Lakeport, OH 43932
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Safety goggles, anti-fog            16         $14.82       $237.12
+ Borosilicate beaker 500 mL          14          $8.66       $121.24
+ Microcentrifuge tubes (500)          8         $38.08       $304.64
+-----------------------------------------------------------------------
+                                           Subtotal:            $663.00
+                                           Sales Tax (8.25%):    $54.70
+                                           TOTAL (USD):         $717.70
+
+Thank you for your business!
+
+Payment reference: FL-7240

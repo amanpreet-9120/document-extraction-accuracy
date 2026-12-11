@@ -1,0 +1,20 @@
+{
+  "invoice_number": "MS-2869",
+  "supplier_name": "Meadowlark Scientific Supply",
+  "invoice_date": "2026-10-29",
+  "due_date": "2026-12-28",
+  "po_number": "PO-88291",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Microcentrifuge tubes (500)", "quantity": 7, "unit_price": 33.38, "amount": 233.66},
+    {"description": "Lab coat, white, size L", "quantity": 5, "unit_price": 29.02, "amount": 145.1},
+    {"description": "pH buffer solution, 500 mL", "quantity": 7, "unit_price": 22.5, "amount": 157.5},
+    {"description": "Nitrile gloves, M (box of 100)", "quantity": 17, "unit_price": 12.76, "amount": 216.92}
+  ],
+  "subtotal": 753.18,
+  "tax": 54.61,
+  "total": 807.79,
+  "payment_terms": "Net 60",
+  "calculated_total": 807.79,
+  "conflict_detected": false
+}

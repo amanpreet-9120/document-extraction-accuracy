@@ -1,0 +1,32 @@
+SALTMARSH LAB GLASS CO.
+2672 Kestrel Parkway
+Willow Bend, TX 79937
+billing@saltmarsh-glass.example
+
+                                INVOICE
+
+Invoice Number:   SL-1701
+Invoice Date:     1 July 2026
+Due Date:         30 August 2026
+PO Number:        PO-14530
+Terms:            Net 60
+
+Bill To:
+  Larkspur Design Studio
+  33 Commerce Drive
+  Lakeport, OH 43937
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Microcentrifuge tubes (500)          6         $25.24       $151.44
+ Borosilicate beaker 500 mL          24         $11.52       $276.48
+ pH buffer solution, 500 mL           6         $18.56       $111.36
+-----------------------------------------------------------------------
+                                           Subtotal:            $539.28
+                                           Sales Tax (7.25%):    $39.10
+                                           TOTAL (USD):         $578.38
+
+Thank you for your business!
+
+Payment reference: SL-2701

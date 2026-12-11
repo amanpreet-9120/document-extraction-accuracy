@@ -1,0 +1,32 @@
+GOLDENROD BAKERY & EVENTS
+57 Commerce Drive
+Millbrook Falls, MN 55999
+billing@goldenrod-events.example
+
+                                INVOICE
+
+Invoice Number:   GB-22411
+Invoice Date:     10/27/2026
+Due Date:         12/11/2026
+PO Number:        PO-14092
+Terms:            Net 45
+
+Bill To:
+  Amberline Robotics Inc.
+  740 Harbor View Road
+  Millbrook Falls, MN 55942
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Delivery and setup                   1         $57.18        $57.18
+ Pastry platter (serves 12)           5         $39.78       $198.90
+ Event staff (hours)                  9         $33.34       $300.06
+-----------------------------------------------------------------------
+                                           Subtotal:            $556.14
+                                           Sales Tax (7.25%):    $40.32
+                                           TOTAL (USD):         $596.46
+
+Thank you for your business!
+
+Payment reference: GB-22411

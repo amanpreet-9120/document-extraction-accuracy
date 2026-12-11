@@ -1,0 +1,30 @@
+BLUEGILL INDUSTRIAL SUPPLY INC.
+2438 Harbor View Road
+Lakeport, OH 43969
+billing@bluegill-supply.example
+
+                                INVOICE
+
+Invoice Number:   BI-3632
+Invoice Date:     July 8, 2026
+Due Date:         September 6, 2026
+PO Number:        PO-38071
+Terms:            Net 60
+
+Bill To:
+  Harrow & Finch Architects
+  1274 Kestrel Parkway
+  Fairhaven Ridge, NC 28997
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Filing cabinet, 3-drawer             2        $166.55       $333.10
+-----------------------------------------------------------------------
+                                           Subtotal:            $333.10
+                                           Sales Tax (7.25%):    $24.15
+                                           TOTAL (USD):         $357.25
+
+Thank you for your business!
+
+Payment reference: BI-3632

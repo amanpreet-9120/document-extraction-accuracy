@@ -1,0 +1,19 @@
+{
+  "invoice_number": "MS-5002",
+  "supplier_name": "Meadowlark Scientific Supply",
+  "invoice_date": "2026-04-13",
+  "due_date": "2026-04-28",
+  "po_number": "PO-60600",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Microcentrifuge tubes (500)", "quantity": 10, "unit_price": 37.3, "amount": 373.0},
+    {"description": "pH buffer solution, 500 mL", "quantity": 3, "unit_price": 23.31, "amount": 69.93},
+    {"description": "Borosilicate beaker 500 mL", "quantity": 22, "unit_price": 8.54, "amount": 187.88}
+  ],
+  "subtotal": 630.81,
+  "tax": 50.46,
+  "total": 681.27,
+  "payment_terms": "Net 15",
+  "calculated_total": 681.27,
+  "conflict_detected": false
+}

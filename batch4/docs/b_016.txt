@@ -1,0 +1,35 @@
+GRANITE PEAK IT SERVICES LLC
+1336 Kestrel Parkway
+Cedar Hollow, OR 97997
+billing@granitepeak-it.example
+
+                                INVOICE
+
+Invoice Number:   GP-50099
+Invoice Date:     03/21/2026
+Due Date:         05/05/2026
+PO Number:        PO-12057
+Terms:            Net 45
+
+Bill To:
+  Harrow & Finch Architects
+  1074 Kestrel Parkway
+  Red Mesa, AZ 85929
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Network switch, 24-port              3        $503.74     $1,511.22
+ Wireless keyboard and mouse          5         $67.18       $335.90
+ On-site support (hours)              7        $112.15       $785.05
+ Laptop docking station               3        $247.88       $743.64
+ 27-inch monitor                     10        $235.61     $2,356.10
+ Cat6 patch cable, 3 ft (10)          2         $25.97        $51.94
+-----------------------------------------------------------------------
+                                           Subtotal:          $5,783.85
+                                           Sales Tax (7.25%):   $419.33
+                                           TOTAL (USD):       $6,203.18
+
+Thank you for your business!
+
+Payment reference: GP-50099

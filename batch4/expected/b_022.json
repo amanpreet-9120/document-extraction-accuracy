@@ -1,0 +1,18 @@
+{
+  "invoice_number": "GP-9828",
+  "supplier_name": "Granite Peak IT Services LLC",
+  "invoice_date": "2026-07-07",
+  "due_date": "2026-08-21",
+  "po_number": "PO-85893",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Network switch, 24-port", "quantity": 1, "unit_price": 388.01, "amount": 388.01},
+    {"description": "On-site support (hours)", "quantity": 9, "unit_price": 142.11, "amount": 1278.99}
+  ],
+  "subtotal": 1667.0,
+  "tax": 108.36,
+  "total": 1775.36,
+  "payment_terms": "Net 45",
+  "calculated_total": 1775.36,
+  "conflict_detected": false
+}

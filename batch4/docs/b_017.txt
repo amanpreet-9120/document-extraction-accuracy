@@ -1,0 +1,34 @@
+BRISTLECONE DATA SYSTEMS LLC
+1999 Meridian Plaza
+Willow Bend, TX 79943
+billing@bristlecone-data.example
+
+                                INVOICE
+
+Invoice Number:   BD-3359
+Invoice Date:     5 April 2026
+Due Date:         20 May 2026
+PO Number:        PO-31481
+Terms:            Net 45
+
+Bill To:
+  Larkspur Design Studio
+  2760 Juniper Court
+  Red Mesa, AZ 85997
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Cat6 patch cable, 3 ft (10)          3         $24.22        $72.66
+ Laptop docking station               6        $207.16     $1,242.96
+ On-site support (hours)              8        $127.24     $1,017.92
+ 27-inch monitor                      2        $239.32       $478.64
+ Software licence, annual seat       24        $126.49     $3,035.76
+-----------------------------------------------------------------------
+                                           Subtotal:          $5,847.94
+                                           Sales Tax (8%):      $467.84
+                                           TOTAL (USD):       $6,315.78
+
+Thank you for your business!
+
+Payment reference: ACCT-78057

@@ -1,0 +1,19 @@
+{
+  "invoice_number": "IO-18962",
+  "supplier_name": "Ironbark Office Furniture Co.",
+  "invoice_date": "2026-11-08",
+  "due_date": "2027-01-07",
+  "po_number": "PO-52044",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Whiteboard markers (set of 12)", "quantity": 5, "unit_price": 13.46, "amount": 67.3},
+    {"description": "Ergonomic task chair", "quantity": 1, "unit_price": 225.38, "amount": 225.38},
+    {"description": "Desk organiser, bamboo", "quantity": 5, "unit_price": 27.15, "amount": 135.75}
+  ],
+  "subtotal": 428.43,
+  "tax": 35.35,
+  "total": 463.78,
+  "payment_terms": "Net 60",
+  "calculated_total": 463.78,
+  "conflict_detected": false
+}

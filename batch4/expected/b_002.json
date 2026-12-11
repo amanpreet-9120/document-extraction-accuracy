@@ -1,0 +1,18 @@
+{
+  "invoice_number": "SL-97440",
+  "supplier_name": "Saltmarsh Lab Glass Co.",
+  "invoice_date": "2026-09-02",
+  "due_date": "2026-10-02",
+  "po_number": "PO-22502",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Borosilicate beaker 500 mL", "quantity": 17, "unit_price": 9.13, "amount": 155.21},
+    {"description": "Safety goggles, anti-fog", "quantity": 20, "unit_price": 13.48, "amount": 269.6}
+  ],
+  "subtotal": 424.81,
+  "tax": 30.8,
+  "total": 455.61,
+  "payment_terms": "Net 30",
+  "calculated_total": 455.61,
+  "conflict_detected": false
+}

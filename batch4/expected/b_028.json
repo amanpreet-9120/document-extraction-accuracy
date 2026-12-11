@@ -1,0 +1,19 @@
+{
+  "invoice_number": "GB-2411",
+  "supplier_name": "Goldenrod Bakery & Events",
+  "invoice_date": "2026-10-27",
+  "due_date": "2026-12-11",
+  "po_number": "PO-14092",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Delivery and setup", "quantity": 1, "unit_price": 57.18, "amount": 57.18},
+    {"description": "Pastry platter (serves 12)", "quantity": 5, "unit_price": 39.78, "amount": 198.9},
+    {"description": "Event staff (hours)", "quantity": 9, "unit_price": 33.34, "amount": 300.06}
+  ],
+  "subtotal": 556.14,
+  "tax": 40.32,
+  "total": 596.46,
+  "payment_terms": "Net 45",
+  "calculated_total": 596.46,
+  "conflict_detected": false
+}

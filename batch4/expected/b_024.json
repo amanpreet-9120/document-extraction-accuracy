@@ -1,0 +1,22 @@
+{
+  "invoice_number": "GP-1097",
+  "supplier_name": "Granite Peak IT Services LLC",
+  "invoice_date": "2026-04-28",
+  "due_date": "2026-05-13",
+  "po_number": "PO-76646",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Laptop docking station", "quantity": 7, "unit_price": 213.32, "amount": 1493.24},
+    {"description": "Network switch, 24-port", "quantity": 3, "unit_price": 507.46, "amount": 1522.38},
+    {"description": "On-site support (hours)", "quantity": 7, "unit_price": 131.07, "amount": 917.49},
+    {"description": "Software licence, annual seat", "quantity": 8, "unit_price": 115.53, "amount": 924.24},
+    {"description": "Wireless keyboard and mouse", "quantity": 15, "unit_price": 49.94, "amount": 749.1},
+    {"description": "Cat6 patch cable, 3 ft (10)", "quantity": 5, "unit_price": 23.92, "amount": 119.6}
+  ],
+  "subtotal": 5726.05,
+  "tax": 543.97,
+  "total": 6270.02,
+  "payment_terms": "Net 15",
+  "calculated_total": 6270.02,
+  "conflict_detected": false
+}

@@ -1,0 +1,33 @@
+FOXGLOVE LAB SUPPLIES INC.
+1541 Canal Street
+Millbrook Falls, MN 55986
+billing@foxglove-lab.example
+
+                                INVOICE
+
+Invoice Number:   FL-889
+Invoice Date:     July 26, 2026
+Due Date:         September 9, 2026
+PO Number:        PO-76885
+Terms:            Net 45
+
+Bill To:
+  Larkspur Design Studio
+  2656 Harbor View Road
+  Millbrook Falls, MN 55914
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Microcentrifuge tubes (500)          6         $36.12       $216.72
+ Nitrile gloves, M (box of 100)      11         $16.04       $176.44
+ Pipette tips 200uL (rack of 96)     13          $9.34       $121.42
+ Safety goggles, anti-fog             6         $15.23        $91.38
+-----------------------------------------------------------------------
+                                           Subtotal:            $605.96
+                                           Sales Tax (8.875%):   $53.78
+                                           TOTAL (USD):         $659.74
+
+Thank you for your business!
+
+Payment reference: FL-4889

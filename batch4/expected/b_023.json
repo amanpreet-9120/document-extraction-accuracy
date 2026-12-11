@@ -1,0 +1,20 @@
+{
+  "invoice_number": "LB-8469",
+  "supplier_name": "Lodestone Building Services",
+  "invoice_date": "2026-09-06",
+  "due_date": "2026-10-06",
+  "po_number": "PO-65860",
+  "currency": "USD",
+  "line_items": [
+    {"description": "Hex bolts M10 (box of 100)", "quantity": 5, "unit_price": 24.78, "amount": 123.9},
+    {"description": "LED panel light, 2x4 ft", "quantity": 10, "unit_price": 66.75, "amount": 667.5},
+    {"description": "Electrician labour (hours)", "quantity": 3, "unit_price": 105.94, "amount": 317.82},
+    {"description": "Floor cleaning, per visit", "quantity": 1, "unit_price": 174.9, "amount": 174.9}
+  ],
+  "subtotal": 1284.12,
+  "tax": 121.99,
+  "total": 1406.11,
+  "payment_terms": "Net 30",
+  "calculated_total": 1406.11,
+  "conflict_detected": false
+}

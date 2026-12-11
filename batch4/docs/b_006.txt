@@ -1,0 +1,33 @@
+ELM STREET PRINT WORKS
+804 Kestrel Parkway
+Fairhaven Ridge, NC 28954
+billing@elmstreet-print.example
+
+                                INVOICE
+
+Invoice Number:   ES-728
+Invoice Date:     05/26/2026
+Due Date:         06/10/2026
+PO Number:        PO-81202
+Terms:            Net 15
+
+Bill To:
+  Quillfeather Publishing Inc.
+  1687 Mill Lane
+  Port Alder, WA 98912
+
+-----------------------------------------------------------------------
+ Description                         Qty     Unit Price        Amount
+-----------------------------------------------------------------------
+ Courier delivery, local              3         $26.33        $78.99
+ Design proof revision                3         $70.37       $211.11
+ Foam board sign, 24x36               1         $54.53        $54.53
+ Vinyl banner, 3x8 ft                 2        $117.21       $234.42
+-----------------------------------------------------------------------
+                                           Subtotal:            $579.05
+                                           Sales Tax (8.25%):    $47.77
+                                           TOTAL (USD):         $626.82
+
+Thank you for your business!
+
+Payment reference: ES-728
