@@ -74,3 +74,39 @@ b_019 (identical substitute), all with confidence 98.
   doubles are caught only because the digit count changes.
 - Two US suppliers (Hearthstone Janitorial, Kettle Creek Coffee) have no "XX-NNNN" history, so
   rule 6 would route all their normal invoices; they were left out of this batch by design.
+
+## Invoice routing: confidence 90 on a fresh batch
+
+Question: does a confidence threshold of 90 on its own route the invoice numbers whose two printed
+copies disagree (they came back at confidence 80-92 in batch3), without the trap false positives of
+rules 5 and 6? Variants, predictions and the "held up" thresholds were frozen in `frozen_rules_90.json`
+(commit 709d7f7) before `batch4/` existed (`make_batch.py --noisy-c --seed 2028`, same design as
+batch3, commit 282725c). One extraction run (`runs/batch4/batch-20261211-160231.json`, $1.3373);
+report from `threshold90_test.py` saved as `runs/threshold90-20261211-160356.txt` (`runs/` is
+gitignored). Error = extracted value != key; only adjudication is `adjudication_rules_v2.json`
+total_only_no_lines (applied 0 times). 12 invoice_number errors, no other field wrong.
+
+| Variant | Caught (inv#) | 2nd copy correct | Identical damage | inv# false pos | All fields routed | All-fields false pos |
+|---|---|---|---|---|---|---|
+| T90 alone | 3/12 | 3/7 | 0/5 | 0 | 55/390 | 52 (all dates) |
+| T85 alone | 0/12 | 0/7 | 0/5 | 0 | 4/390 | 4 |
+| T90 + rule 3 | 3/12 | 3/7 | 0/5 | 0 | 55/390 | 52 |
+| T90 + rules 3, 5, 6 | 9/12 | 7/7 | 2/5 | 12 | 73/390 | 64 |
+| old best (T70 + r3) + rules 5, 6 | 9/12 | 7/7 | 2/5 | 12 | 21/390 | 12 |
+
+**The main prediction did not hold.** T90 alone routed 3 of 7 second-copy-correct errors (threshold:
+at least 5). Their confidences were 85, 85, 85, 92, 93, 95, 96 (batch3: 80, 85, 85, 85, 85, 85, 92):
+four came back at 92 or above. Identical-damage errors were again all 98 and none was routed, as
+predicted. The other predictions held: T85 caught almost nothing (0/7), rule 3 routed nothing, T90 +
+rules 3, 5, 6 escaped exactly the 3 identical swaps/substitute (b_007, b_023, b_030) with 12 trap false
+positives, the threshold added no catch on top of rules 5 and 6, and T90 on all fields routed about 50
+correct date fields (dates at 85-88). Rules 5 and 6 reproduced their batch3 result exactly (9/12, 12 FP).
+
+### Caveats
+- **Single run, one generator.** One extraction of 30 documents from one generator and seed; the
+  batch3 result (6/7 at T90) and this one (3/7) are two runs, which is enough to show the confidence
+  signal is unstable, not to estimate how often it works.
+- **12 real damage cases.** 7 second-copy-correct and 5 identical-damage documents per batch.
+- **Confidence is the model's self-report.** It is not calibrated; the same kind of damage came back
+  at 85 in one document and 96 in another.
+- **Author-written traps and controls**; the false-positive counts reflect the design.
