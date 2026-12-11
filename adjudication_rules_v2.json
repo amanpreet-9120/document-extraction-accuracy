@@ -1,0 +1,9 @@
+{
+  "note": "Pre-registered before batch4 was generated (session 5). Extends adjudication_rules.json, which is unchanged: the total_only_no_lines rule now also covers conflict_detected (with no lines the model's conflict check has nothing to compare, the same as calculated_total). Applied automatically; nothing else is adjudicated. po_prefix stays in adjudication_rules.json and is not applied in session 5 (frozen_rules_90.json 'judging').",
+  "rules": [
+    {"id": "total_only_no_lines",
+     "fields": ["line_items", "calculated_total", "conflict_detected"],
+     "accept_if": "the key has exactly one line item with quantity null and unit_price null (a total-only invoice) and the model returned no line items",
+     "decision": "accept_model_reading"}
+  ]
+}

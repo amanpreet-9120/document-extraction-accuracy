@@ -1,0 +1,89 @@
+{
+  "frozen_from": "runs/rules56-20261209-233110.txt (batch3 result) and a retrospective recount of the same batch3 run (runs/batch3/batch-20261209-232842.json) under the variants below",
+  "note": "Frozen before batch4/ was generated or extracted. Not to be changed after seeing batch4. frozen_rules.json (rules 1-4) and frozen_rules_56.json (rules 5 and 6) are unchanged and define the rules used here.",
+  "question": "Does a confidence threshold of 90 on its own route the invoice numbers whose two printed copies disagree (they came back at confidence 80-92 in batch3), without the trap false positives that rules 5 and 6 cause?",
+
+  "rules_under_test": {
+    "threshold": "rule 1 of frozen_rules.json: a field whose confidence is below T is routed. Field confidences as frozen_rules.json 'field_confidence' (line_items = lowest line confidence; calculated_total and conflict_detected = lowest of line, tax and total confidences; no confidence = cannot be routed by the threshold).",
+    "rule 3": "frozen_rules.json rule 3 (invoice_number only)",
+    "rule 5": "frozen_rules_56.json rule 5 (invoice_number only)",
+    "rule 6": "frozen_rules_56.json rule 6 (invoice_number only; history = batch/expected + batch2/expected true numbers)",
+    "variants": [
+      {"name": "T90 alone",                 "threshold": 90, "rules": []},
+      {"name": "T85 alone",                 "threshold": 85, "rules": []},
+      {"name": "T90 + rule 3",              "threshold": 90, "rules": [3]},
+      {"name": "T90 + rules 3, 5, 6",       "threshold": 90, "rules": [3, 5, 6]},
+      {"name": "old best (T70 + r3) + rules 5, 6 (comparison)", "threshold": 70, "rules": [3, 5, 6]}
+    ],
+    "scopes": {
+      "invoice_number": "only the invoice_number field of each document (30 fields): errors, routing and false positives are counted on invoice_number alone",
+      "all_fields": "all 13 scored fields of all 30 documents (390 fields): the threshold may route any field; rules 3, 5 and 6 route only invoice_number; errors and false positives counted over all fields"
+    }
+  },
+
+  "batch": {
+    "command": "python3 make_batch.py --noisy-c --seed 2028 --out batch4",
+    "design": "same as batch3: second copy correct 7 (drop 2, double 2, swap 1, substitute 2); identical damage 5 (drop 1, double 1, swap 2, substitute 1); rule-5 traps 6; rule-6 traps 6; clean controls 6",
+    "extraction": "python3 extract_batch_on.py batch4, once, 30 documents, no repeats (extract_batch.py unchanged)"
+  },
+
+  "last_time_batch3_retrospective": {
+    "invoice_number confidences": "second copy correct: 80, 92, 85, 85, 85, 85, 85; identical damage: 98 x5; traps and controls: 97-98",
+    "invoice_number scope": {
+      "T90 alone":           {"caught": "6/12", "second copy correct": "6/7", "identical damage": "0/5", "routed": 6,  "false positives": 0},
+      "T85 alone":           {"caught": "1/12", "second copy correct": "1/7", "identical damage": "0/5", "routed": 1,  "false positives": 0},
+      "T90 + rule 3":        {"caught": "6/12", "second copy correct": "6/7", "identical damage": "0/5", "routed": 6,  "false positives": 0},
+      "T90 + rules 3, 5, 6": {"caught": "9/12", "second copy correct": "7/7", "identical damage": "2/5", "routed": 21, "false positives": 12},
+      "old best + rules 5, 6": {"caught": "9/12", "second copy correct": "7/7", "identical damage": "2/5", "routed": 21, "false positives": 12}
+    },
+    "all_fields scope": {
+      "errors": "12 of 390 (all invoice_number)",
+      "T90 alone":           {"caught": "6/12", "routed": "62/390", "false positives": 56, "why": "invoice_date and due_date came back at 80-88 in almost every document"},
+      "T85 alone":           {"caught": "1/12", "routed": "7/390",  "false positives": 6},
+      "T90 + rule 3":        {"caught": "6/12", "routed": "62/390", "false positives": 56},
+      "T90 + rules 3, 5, 6": {"caught": "9/12", "routed": "77/390", "false positives": 68},
+      "old best + rules 5, 6": {"caught": "9/12", "routed": "21/390", "false positives": 12}
+    }
+  },
+
+  "predictions": {
+    "errors": "12 invoice_number errors (the model copies the damaged 'Invoice Number' line in every damaged document); no other field wrong. Fewer errors would mean the model read some numbers from the Payment reference.",
+    "T90 alone": {
+      "invoice_number": "routes most second-copy-correct errors (expected 6/7, confidence 80-92) and none of the identical-damage errors (confidence 98). Expected escapes: second copy correct 1, identical damage 5. False positives on invoice_number: 0 (traps and controls at 97-98).",
+      "all_fields": "same catches; about 50-70 fields routed, almost all of them correct invoice_date / due_date fields (false positives about 56). The threshold is not usable on all fields at 90 unless dates are excluded; this is expected, not a surprise."
+    },
+    "T85 alone": {
+      "invoice_number": "catches at most 2 of 7 second-copy-correct errors (expected 1: only confidence below 85), 0/5 identical damage. Expected escapes: second copy correct 6, identical damage 5. False positives 0.",
+      "all_fields": "about 5-10 fields routed, a handful of them correct dates."
+    },
+    "T90 + rule 3": "identical to T90 alone in both scopes: rule 3 is expected to route nothing ('XX-NNNN' numbers have no group mixing letters and digits).",
+    "T90 + rules 3, 5, 6": {
+      "invoice_number": "7/7 second copy correct (rule 5 catches all), 2/5 identical damage (the identical drop and double, by rule 6). Expected escapes: second copy correct 0, identical damage 3 (2 identical swaps + 1 identical substitute). False positives 12 (6 rule-5 traps + 6 rule-6 traps), controls 0.",
+      "all_fields": "about 75 fields routed, about 68 false positives (traps + dates)."
+    },
+    "old best + rules 5, 6 (comparison)": {
+      "invoice_number": "same catches as T90 + rules 3, 5, 6 (9/12, escapes 0 + 3), 12 false positives: the extra threshold adds no catch when rules 5 and 6 are on.",
+      "all_fields": "about 21 fields routed, 12 false positives."
+    },
+    "may_not_replicate": "The 80-92 confidences are the model's self-report on one run. On a fresh batch they may come back at 95+ (T90 then catches nothing) or lower; the finding may not replicate, and one run cannot show how often it does."
+  },
+
+  "held_up_threshold": {
+    "T90 alone (the main claim)": "held up if, in the invoice_number scope, at least 5 of the 7 second-copy-correct errors are routed AND invoice_number false positives are no higher than last time (0). Escapes in the identical-damage group are expected (5) and do not count against it.",
+    "T85 alone": "held up if it catches at most 2 of 7 second-copy-correct errors (i.e. the drop from 90 to 85 loses most of the catch, as in batch3).",
+    "T90 + rule 3": "held up if its results equal T90 alone (rule 3 routes nothing).",
+    "T90 + rules 3, 5, 6": "held up if escapes are no more than 3, all in the identical-damage group (identical swap / substitute), and invoice_number false positives no higher than last time (12).",
+    "all_fields T90": "held up if false positives are no higher than last time (56) give or take 10, and almost all are dates; a much larger number would mean the threshold behaves differently on this batch.",
+    "comparison": "If T90 alone holds up, it catches most of what rule 5 catches on invoice_number with 0 trap false positives instead of 6; it still cannot catch identical damage. Stated as a single-run observation, not a general result."
+  },
+
+  "judging": {
+    "error": "a field is an error when the extracted value != the key, by score_batch's outcome (the same comparison rules56_test.py used; for invoice_number it is checked against exact string comparison and both are reported). No adjudication except the total_only_no_lines rule in adjudication_rules_v2.json.",
+    "adjudication": "adjudication_rules_v2.json, rule total_only_no_lines only (fields line_items, calculated_total, conflict_detected), applied automatically. adjudication.json and adjudication_rules.json (po_prefix) are not applied. On US-layout noisy_c documents (all with lines) the rule is expected to apply 0 times.",
+    "caught": "an error whose field is routed by the variant",
+    "escaped": "an error whose field is not routed (each listed with extracted vs expected and confidence)",
+    "false positive": "a routed field whose extracted value is correct (each listed)",
+    "breakdown": "by design group from batch4/design.json: second copy correct / identical damage / trap (rule 5) / trap (rule 6) / clean control; plus the invoice_number confidence of every damaged document",
+    "report": "threshold90_test.py (no model), saved to runs/threshold90-<timestamp>.txt"
+  }
+}
