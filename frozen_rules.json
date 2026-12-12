@@ -1,5 +1,5 @@
 {
-  "frozen_from": "analyze_batch.py at commit 3158904 (batch 1 run runs/batch-20261209-113924.json)",
+  "frozen_from": "analyze_batch.py at commit c1627ad (batch 1 run runs/batch-20261209-113924.json)",
   "note": "Frozen before batch2 was generated or extracted. Not to be changed after seeing batch2.",
   "routing_unit": "each of the 13 scored fields of each document",
   "field_confidence": {

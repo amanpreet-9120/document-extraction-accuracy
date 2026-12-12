@@ -3,13 +3,13 @@
 No model is called. Every check is plain text matching on the document.
 
 Usage:
-    python3 audit_keys.py                 # the older keys (created in commit f065158)
+    python3 audit_keys.py                 # the older keys (created in commit 3eb9fbf)
     python3 audit_keys.py --others        # every other invoice key in expected/
     python3 audit_keys.py --all           # both
     python3 audit_keys.py --key K.json --doc D.txt   # one key against one document
 
 "Older" keys: `git log --follow` shows that expected/doc_01, 02, 04, 05, 06, 08, 09 and 10
-were created in f065158 (session 1). Commit 53b51e5 only added calculated_total and
+were created in 3eb9fbf. Commit 04ce5d9 only added calculated_total and
 conflict_detected to them and reformatted numbers (42.50 -> 42.5); no extracted value changed.
 check_keys.py checks internal arithmetic only, never the document text.
 
@@ -454,9 +454,9 @@ def main(argv):
     if a.all:
         names, label = invoices, "all invoice keys"
     elif a.others:
-        names, label = [n for n in invoices if n not in OLDER], "other keys (not in f065158)"
+        names, label = [n for n in invoices if n not in OLDER], "other keys (not in 3eb9fbf)"
     else:
-        names, label = OLDER, "older keys (created in f065158)"
+        names, label = OLDER, "older keys (created in 3eb9fbf)"
 
     totals = {"PASS": 0, "PASS~": 0, "FAIL": 0}
     per_key = []

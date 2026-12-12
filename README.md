@@ -110,13 +110,13 @@ Runs (in `runs/`, gitignored): baseline `contracts-20261209-224329`, strict
 - **The C1-C6 regression is not independent.** The examples instruction was written after
   seeing the C1-C6 strict errors (convenience-only termination sections; jurisdiction
   without a country suffix), so 90/90 there is expected. The held-out set was written after
-  the examples were frozen (commit d3bec6a).
+  the examples were frozen (commit c75070a).
 - Scoring rules matter: governing-law values must match the key's wording (case-insensitive),
   and any value where the key says null / no clause counts as a fabrication.
 
 ## Invoice routing: rules 5 and 6 on a fresh batch
 
-Rules frozen in `frozen_rules_56.json` (commit fb01141) before `batch3/` existed
+Rules frozen in `frozen_rules_56.json` (commit 90bda9b) before `batch3/` existed
 (`make_batch.py --noisy-c`, seed 2027: 12 damaged invoice numbers, 6 rule-5 traps,
 6 rule-6 traps, 6 controls). One extraction run (`runs/batch3/batch-20261209-232842.json`,
 $1.1785); report from `rules56_test.py` saved as `runs/rules56-20261209-233110.txt`
@@ -155,8 +155,8 @@ b_019 (identical substitute), all with confidence 98.
 Question: does a confidence threshold of 90 on its own route the invoice numbers whose two printed
 copies disagree (they came back at confidence 80-92 in batch3), without the trap false positives of
 rules 5 and 6? Variants, predictions and the "held up" thresholds were frozen in `frozen_rules_90.json`
-(commit 709d7f7) before `batch4/` existed (`make_batch.py --noisy-c --seed 2028`, same design as
-batch3, commit 282725c). One extraction run (`runs/batch4/batch-20261211-160231.json`, $1.3373);
+(commit 12de5a0) before `batch4/` existed (`make_batch.py --noisy-c --seed 2028`, same design as
+batch3, commit 737a2d0). One extraction run (`runs/batch4/batch-20261211-160231.json`, $1.3373);
 report from `threshold90_test.py` saved as `runs/threshold90-20261211-160356.txt` (`runs/` is
 gitignored). Error = extracted value != key; only adjudication is `adjudication_rules_v2.json`
 total_only_no_lines (applied 0 times). 12 invoice_number errors, no other field wrong.
