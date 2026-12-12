@@ -3,6 +3,8 @@
 Invoice extraction (`extract.py`, `docs/`, `batch*/`) and contract key-term extraction
 (`contract_extract.py`, `contracts/`, `contracts_heldout/`). Scoring is plain Python, no model.
 
+All invoices, contracts and company names are invented for practice.
+
 ## Contract extraction results
 
 15 fields per contract, scored by `score_contracts.py` against author-written keys;
