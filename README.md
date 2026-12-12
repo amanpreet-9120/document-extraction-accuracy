@@ -95,7 +95,7 @@ Runs (in `runs/`, gitignored): baseline `contracts-20261209-224329`, strict
 - **Four unseen contracts.** The held-out set is C7-C10 only (60 fields). 100% there
   is a small sample, not evidence of 100% in general.
 - **Author-written keys and examples.** The contracts, keys and worked examples were
-  all written by the same author (Claude, from the user's facts), so they share
+  all written by the same author with AI assistance, so they share
   assumptions about what a "correct" answer is.
 - **The C1-C6 regression is not independent.** The examples instruction was written after
   seeing the C1-C6 strict errors (convenience-only termination sections; jurisdiction
@@ -175,3 +175,8 @@ correct date fields (dates at 85-88). Rules 5 and 6 reproduced their batch3 resu
 - **Confidence is the model's self-report.** It is not calibrated; the same kind of damage came back
   at 85 in one document and 96 in another.
 - **Author-written traps and controls**; the false-positive counts reflect the design.
+
+## Built by
+
+Amanpreet. Questions or a similar project in mind: [github.com/amanpreet-9120](https://github.com/amanpreet-9120).
+Licensed under the MIT License (see `LICENSE`).
