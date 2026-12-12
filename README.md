@@ -20,6 +20,25 @@ the test documents are created, so they cannot be tuned to the answers.
 These are small samples written by one author, and each row is a single run. The caveats under each table
 say so. All invoices, contracts and company names are invented.
 
+## Where this applies
+
+Any workflow that turns documents into data people will rely on:
+
+- **Law firms:** key terms from contracts, such as governing law, termination and notice periods, with the clause cited so a lawyer can check it.
+- **Finance and accounts payable:** invoice numbers, totals and dates, with doubtful ones sent to a person before payment.
+- **Insurance claims and onboarding:** fields from forms and statements, where an invented value is worse than a blank.
+
+The same structure carries over: allow empty fields, score fabrications apart from misses, verify each quote against the source, and route doubtful values to a human.
+
+## What production would add
+
+- Real documents in the client's formats: scans, tables, several languages.
+- A larger test set written by someone other than the builder, and answer keys approved by the client's own experts.
+- Repeated runs, so a one- or two-field difference is not mistaken for progress.
+- A matching step against outside sources (purchase orders, supplier records), because some errors cannot be caught from the page alone.
+- A review screen for routed items, and tracking of how often reviewers overrule the model.
+- Privacy handling for sensitive documents.
+
 ---
 
 
