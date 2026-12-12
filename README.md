@@ -1,9 +1,32 @@
-# Project 3: document extraction with `claude -p`
+# Document extraction with accuracy checks
+
+**The problem.** A model that reads invoices and contracts will sometimes invent a value when the document
+does not say it, and a plain accuracy score hides this. Inventing a clause is worse than missing one.
+
+**The approach.** Fields that may be absent are allowed to be empty. Every field is scored on its own,
+separating fabrications (an invented value) from misses (a missing one). Each quoted clause is checked word
+for word against the contract. Rules for routing doubtful invoices to a human are frozen in a commit before
+the test documents are created, so they cannot be tuned to the answers.
+
+**Results.**
+- On four contracts the model had never seen, a strict instruction scored 58 of 60 fields (one invented
+  clause reference, one wrongly worded answer). Adding worked examples fixed both: 60 of 60, with every
+  quote found in the contract.
+- On 12 invoices with damaged invoice numbers, two simple routing rules together caught 9 of 12. The other 3
+  carry identical damage in both printed copies and cannot be caught from the page alone. The rules also
+  flagged 12 correct invoices that were traps built to test them.
+- A confidence threshold of 90 did not do the job: its result did not repeat on a second batch.
+
+These are small samples written by one author, and each row is a single run. The caveats under each table
+say so. All invoices, contracts and company names are invented.
+
+---
+
+
+## What is in this repo
 
 Invoice extraction (`extract.py`, `docs/`, `batch*/`) and contract key-term extraction
 (`contract_extract.py`, `contracts/`, `contracts_heldout/`). Scoring is plain Python, no model.
-
-All invoices, contracts and company names are invented for practice.
 
 ## Contract extraction results
 
