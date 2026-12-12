@@ -1,5 +1,7 @@
 # Document extraction with accuracy checks
 
+![Architecture: extraction, checks in code, human review, and offline scoring](docs/architecture.svg)
+
 **The problem.** A model that reads invoices and contracts will sometimes invent a value when the document
 does not say it, and a plain accuracy score hides this. Inventing a clause is worse than missing one.
 
@@ -19,18 +21,6 @@ the test documents are created, so they cannot be tuned to the answers.
 
 These are small samples written by one author, and each row is a single run. The caveats under each table
 say so. All invoices, contracts and company names are invented.
-
-## How it works
-
-```mermaid
-flowchart LR
-    D["Document"] --> E["Extract<br/>empty allowed"]
-    E --> Q["Check quotes<br/>in code"]
-    Q --> H["Human review<br/>doubtful values"]
-    Q -.-> S["Scoring, offline<br/>fabrication, miss, correct<br/>counted apart"]
-```
-
-Fields may come back empty, every quote is checked against the document, and doubtful values are routed to a person.
 
 ## Where this applies
 
