@@ -54,6 +54,25 @@ The same structure carries over: allow empty fields, score fabrications apart fr
 ---
 
 
+## Sample: one field, two instructions
+
+Contract C8 (invented, held out from the examples) has no clause allowing termination for convenience. It has
+one clause about termination for cause:
+
+> § 15 Termination for Cause. Either party may terminate this Agreement for cause without notice. [...]
+> Ordinary termination is excluded during the fixed term.
+
+The answer key for the `termination` field says: no convenience termination, no sections.
+
+| Instruction | What the model returned for `termination` | Score |
+|---|---|---|
+| Strict | `for_convenience: false`, `sections: ["15"]`, with two quotes from § 15 | Fabrication: it cited the for-cause clause as the termination section |
+| With worked examples | `for_convenience: false`, `sections: []`, no quotes | Correct |
+
+The quotes were real and found word for word, so the quote check passed. The mistake was in what the
+quotes were used for, which is why fabrications are scored apart from misses. This single field is the one
+fabrication in the held-out run (58 of 60 fields with the strict instruction, 60 of 60 with examples).
+
 ## What is in this repo
 
 Invoice extraction (`extract.py`, `docs/`, `batch*/`) and contract key-term extraction
